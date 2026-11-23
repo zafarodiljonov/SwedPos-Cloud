@@ -40,6 +40,9 @@ msgstr "Barcha xodimlar"
 msgid "an_amount"
 msgstr "Summa"
 
+msgid "an_avg_price"
+msgstr "O'rtacha narx (1 birlik)"
+
 msgid "an_bln"
 msgstr "mlrd"
 
@@ -229,6 +232,12 @@ msgstr "Bu davrda ma'lumot yo'q."
 msgid "an_no_table"
 msgstr "Stolsiz (olib ketish, yetkazish)"
 
+msgid "an_no_tech_card"
+msgstr "Texnologik kartasiz taomlar"
+
+msgid "an_no_tech_card_note"
+msgstr "sotilganda ombor kamaymaydi"
+
 msgid "an_not_sold"
 msgstr "Sotilmagan taomlar"
 
@@ -337,6 +346,18 @@ msgstr "Oldingi"
 msgid "an_previous_period"
 msgstr "Oldingi davr"
 
+msgid "an_purchases"
+msgstr "Xaridlar"
+
+msgid "an_purchases_by_item"
+msgstr "Nima sotib olindi"
+
+msgid "an_purchases_by_supplier"
+msgstr "Yetkazib beruvchilar bo'yicha xaridlar"
+
+msgid "an_purchases_note"
+msgstr "davr ichida, {0} ta kirim"
+
 msgid "an_reason"
 msgstr "Sabab"
 
@@ -418,6 +439,9 @@ msgstr "Jami"
 msgid "an_value"
 msgstr "Qiymati"
 
+msgid "an_value_by_warehouse"
+msgstr "Omborlar bo'yicha qiymat (hozir)"
+
 msgid "an_vs_previous"
 msgstr "oldingi davrga"
 
@@ -451,6 +475,153 @@ msgstr "SwedPos allaqachon ochilmoqda. Bir necha soniya kuting. Oyna umuman chiq
 msgid "app_name"
 msgstr "SwedPos"
 
+msgid "arrival_all_statuses"
+msgstr "Barcha holatlar"
+
+msgid "arrival_all_suppliers"
+msgstr "Barcha yetkazib beruvchilar"
+
+msgid "arrival_bad_date"
+msgstr "Sanani kun.oy.yil soat:daqiqa ko'rinishida yozing (masalan 15.11.2026 10:30)"
+
+msgid "arrival_bad_period"
+msgstr "Sanalarni kun.oy.yil ko'rinishida yozing (masalan 01.11.2026)"
+
+msgid "arrival_bad_qty"
+msgstr "\"{0}\": miqdorni to'g'ri yozing (0 dan katta)"
+
+msgid "arrival_bad_sum"
+msgstr "\"{0}\": summani raqam bilan yozing"
+
+msgid "arrival_cancel"
+msgstr "Kirimni bekor qilish"
+
+msgid "arrival_cancel_hint"
+msgstr "mahsulotlar ombordan qaytib chiqadi"
+
+msgid "arrival_cancelled"
+msgstr "Bekor qilingan"
+
+msgid "arrival_cancelled_done"
+msgstr "Kirim bekor qilindi: mahsulotlar ombordan chiqarildi."
+
+msgid "arrival_copied"
+msgstr "Yangi qoralama yaratildi. Tekshirib, kirim qiling."
+
+msgid "arrival_copy"
+msgstr "Nusxa olish"
+
+msgid "arrival_count"
+msgstr "{0} ta kirim, {1} tasi qoralama"
+
+msgid "arrival_date"
+msgstr "Sana"
+
+msgid "arrival_delete"
+msgstr "Qoralamani o'chirish"
+
+msgid "arrival_delete_confirm"
+msgstr "Qoralama o'chirilsinmi? Ombor o'zgarmaydi."
+
+msgid "arrival_draft"
+msgstr "Qoralama"
+
+msgid "arrival_empty"
+msgstr "Hali hech narsa yo'q. \"Xomashyo tanlash\" tugmasini bosib, sotib olingan mahsulotlarni belgilang."
+
+msgid "arrival_from"
+msgstr "Dan"
+
+msgid "arrival_invoice"
+msgstr "Hujjat raqami"
+
+msgid "arrival_items"
+msgstr "Kelgan mahsulotlar"
+
+msgid "arrival_leave"
+msgstr "Saqlanmagan o'zgarishlar yo'qoladi. Chiqamizmi?"
+
+msgid "arrival_line_total"
+msgstr "Summa"
+
+msgid "arrival_lines"
+msgstr "Pozitsiya"
+
+msgid "arrival_month"
+msgstr "30 kun"
+
+msgid "arrival_new"
+msgstr "Yangi kirim"
+
+msgid "arrival_no_supplier"
+msgstr "Yetkazib beruvchisiz (bozor)"
+
+msgid "arrival_open"
+msgstr "Ochish"
+
+msgid "arrival_pick"
+msgstr "Xomashyo tanlash"
+
+msgid "arrival_post"
+msgstr "Omborga kirim qilish"
+
+msgid "arrival_post_confirm"
+msgstr "{0} ta pozitsiya, jami {1} so'm \"{2}\" omboriga kirim qilinsinmi?\\nKirim qilingandan keyin o'zgartirib bo'lmaydi, faqat bekor qilish mumkin."
+
+msgid "arrival_posted"
+msgstr "Kirim qilingan"
+
+msgid "arrival_posted_done"
+msgstr "Kirim qilindi: mahsulotlar omborga qo'shildi, tannarx yangilandi."
+
+msgid "arrival_posted_sum"
+msgstr "Kirim qilingan jami"
+
+msgid "arrival_price"
+msgstr "1 birlik narxi"
+
+msgid "arrival_qty"
+msgstr "Miqdori"
+
+msgid "arrival_reason_price"
+msgstr "Noto'g'ri narx"
+
+msgid "arrival_reason_qty"
+msgstr "Noto'g'ri miqdor"
+
+msgid "arrival_reason_returned"
+msgstr "Yetkazib beruvchiga qaytarildi"
+
+msgid "arrival_save_draft"
+msgstr "Qoralamani saqlash"
+
+msgid "arrival_saved"
+msgstr "Qoralama saqlandi. Ombor hali o'zgarmadi."
+
+msgid "arrival_status"
+msgstr "Holati"
+
+msgid "arrival_supplier"
+msgstr "Yetkazib beruvchi"
+
+msgid "arrival_title"
+msgstr "Kirim"
+
+msgid "arrival_to"
+msgstr "Gacha"
+
+msgid "arrival_today"
+msgstr "Bugun"
+
+msgid "arrival_total"
+msgstr "Jami"
+
+msgid "arrival_unpriced"
+msgstr "{0} ta qatorda narx yo'q: ularning tannarxi o'zgarmaydi."
+
+msgid "arrival_week"
+msgstr "7 kun"
+
 msgid "backup_auto_hint"
 msgstr "Server kompyuter yoqilganda kuniga bir marta o'zi nusxa oladi, oxirgi 14 tasi saqlanadi. Muhim: nusxalarni flesh-xotiraga yoki boshqa kompyuterga ham ko'chirib turing."
 
@@ -477,6 +648,9 @@ msgstr "Tiklandi. Oldingi holat shu yerga saqlandi: "
 
 msgid "backup_title"
 msgstr "Zaxira nusxa"
+
+msgid "btn_apply"
+msgstr "Bajarish"
 
 msgid "btn_back"
 msgstr "Orqaga"
@@ -553,6 +727,39 @@ msgstr "Cloud manzili"
 msgid "cloud_waiting"
 msgstr "Ulangan, birinchi yuborish kutilmoqda."
 
+msgid "combo_add_dish"
+msgstr "+ Taom qo'shish…"
+
+msgid "combo_contents"
+msgstr "Kombo tarkibi"
+
+msgid "combo_dearer"
+msgstr "Kombo narxi alohida narxdan yuqori"
+
+msgid "combo_form_edit"
+msgstr "Kombo o'zgartirish"
+
+msgid "combo_form_new"
+msgstr "Yangi kombo"
+
+msgid "combo_hint"
+msgstr "Kombo — bitta narxdagi bir nechta taom. Kassir bir marta bosadi, hisobda bitta qator chiqadi, oshxonaga esa har bir taom o'z printeriga ketadi."
+
+msgid "combo_new"
+msgstr "Yangi kombo"
+
+msgid "combo_remove_dish"
+msgstr "Kombodan olib tashlash"
+
+msgid "combo_saves"
+msgstr "Mehmon {0} tejaydi"
+
+msgid "combo_separate"
+msgstr "Alohida narxi: {0}"
+
+msgid "combo_tag"
+msgstr "KOMBO"
+
 msgid "coming_soon"
 msgstr "Bu bo'lim keyingi versiyada."
 
@@ -591,6 +798,9 @@ msgstr "Ko'rsatish"
 
 msgid "connect_title"
 msgstr "Boshqa kompyuterlarni ulash"
+
+msgid "currency"
+msgstr "so'm"
 
 msgid "db_no_database"
 msgstr "Serverda SwedPos bazasi topilmadi. Server kompyuterda SwedPos'ni bir marta ochib, sozlashni tugating."
@@ -637,6 +847,30 @@ msgstr "Tayyorlanmoqda"
 msgid "delivery_status"
 msgstr "Holati"
 
+msgid "dish_bulk_add"
+msgstr "Hammasiga qo'shish"
+
+msgid "dish_bulk_all"
+msgstr "Butun menyu (barcha kategoriyalar)"
+
+msgid "dish_bulk_confirm_all"
+msgstr "Butun menyudagi barcha taomlar o'zgaradi. Davom etasizmi?"
+
+msgid "dish_bulk_done"
+msgstr "Tayyor: {0} ta taom o'zgardi."
+
+msgid "dish_bulk_hint"
+msgstr "Printerni tanlang va tanlangan kategoriyaning barcha taomlariga qo'shing yoki olib tashlang. Boshqa printerlar o'zgarmaydi."
+
+msgid "dish_bulk_pick"
+msgstr "Printerni tanlang…"
+
+msgid "dish_bulk_remove"
+msgstr "Hammasidan olib tashlash"
+
+msgid "dish_bulk_title"
+msgstr "Printerni ko'p taomga birdan qo'yish"
+
 msgid "dish_hidden"
 msgstr "Taom buyurtmalarda ishlatilgan, shuning uchun yashirildi."
 
@@ -655,14 +889,23 @@ msgstr "Taom rasmi"
 msgid "dish_photo_hint"
 msgstr "Rasm avtomatik kichraytiriladi (taxminan 20 KB), shuning uchun tez ishlaydi. Buyurtma ekranida taom kartasida ko'rinadi."
 
+msgid "dish_printer_add"
+msgstr "+ Printer qo'shish…"
+
+msgid "dish_printer_gone"
+msgstr "(printer o'chirilgan)"
+
 msgid "dish_printer_none"
-msgstr "Printer tanlanmagan: bu taom oshxonada chiqmaydi."
+msgstr "Hech qaysi printer tanlanmagan: bu taom oshxonaga chiqmaydi (faqat to'lovda mijoz chekida)."
+
+msgid "dish_printer_remove"
+msgstr "Bu printerdan olib tashlash"
 
 msgid "dish_printers"
 msgstr "Qaysi oshxona printerida chiqadi"
 
 msgid "dish_printers_hint"
-msgstr "Taom faqat tanlangan printer(lar)da chop etiladi. Hech biri tanlanmasa, taom oshxona printerlarida chiqmaydi (oshxona ekranida ko'rinadi)."
+msgstr "Ro'yxatdan printerni tanlang: taom shu printerda chiqadi. Pastdagi ro'yxat taom chiqadigan printerlardir. Ro'yxat bo'sh bo'lsa, taom oshxonada chiqmaydi (oshxona ekranida va mijoz chekida bor)."
 
 msgid "dish_vat"
 msgstr "QQS, %"
@@ -748,6 +991,12 @@ msgstr "Bo'sh qoldirsangiz, eski PIN saqlanadi."
 msgid "f_price"
 msgstr "Narx (so'm)"
 
+msgid "f_priority"
+msgstr "Tartib raqami"
+
+msgid "f_priority_hint"
+msgstr "Kichik raqam birinchi chiqadi (0, 1, 2...). Raqamlar bir xil bo'lsa, nomi bo'yicha: Stol 2 dan keyin Stol 10."
+
 msgid "f_restaurant"
 msgstr "Restoran nomi"
 
@@ -826,6 +1075,18 @@ msgstr "Zallar va ulardagi stollar. Zal ekranida shu tartibda ko'rinadi."
 msgid "floor_new_table"
 msgstr "Yangi stol"
 
+msgid "floor_renumber_confirm"
+msgstr "Tartib raqamlari nomi bo'yicha qayta beriladi (1, 2, 3...). Davom etamizmi?"
+
+msgid "floor_renumber_halls"
+msgstr "Zallarga nomi bo'yicha 1, 2, 3... raqam berish"
+
+msgid "floor_renumber_tables"
+msgstr "Tartiblash"
+
+msgid "floor_renumber_tables_tip"
+msgstr "Zaldagi stollarga nomi bo'yicha 1, 2, 3... raqam berish"
+
 msgid "hall_busy"
 msgstr "Band"
 
@@ -876,6 +1137,18 @@ msgstr "Chapdagi ro'yxatdan mavzuni tanlang yoki yuqoridagi qidiruvga so'z yozin
 
 msgid "help_welcome_title"
 msgstr "Nimani bilmoqchisiz?"
+
+msgid "item_kind_ingredient"
+msgstr "Xomashyo"
+
+msgid "item_kind_ingredient_hint"
+msgstr "Taom tayyorlashda ishlatiladi (guruch, go'sht, yog'). Taomning texnologik kartasida necha gramm ketishini yozing."
+
+msgid "item_kind_product"
+msgstr "Tayyor mahsulot"
+
+msgid "item_kind_product_hint"
+msgstr "Qanday sotib olingan bo'lsa, shunday sotiladi (Coca-Cola, suv, paket). Menyuda shu nomli taomga bir tugma bilan bog'lanadi: 1 ta sotilsa, ombordan 1 ta chiqadi."
 
 msgid "kitchen_all_ready"
 msgstr "Hammasi tayyor"
@@ -961,14 +1234,107 @@ msgstr "tayyor"
 msgid "line_sent"
 msgstr "oshxonada"
 
+msgid "login_caption"
+msgstr "Restoran avtomatlashtirish tizimi"
+
 msgid "login_db"
 msgstr "Bazaga ulanib bo'lmadi"
+
+msgid "login_tagline"
+msgstr "Buyurtmalar, oshxona, to'lov, ombor va hisobotlar: bitta tizimda, tarmoqdagi har qanday kompyuterda."
 
 msgid "login_title"
 msgstr "PIN-kodni kiriting"
 
 msgid "login_wrong"
 msgstr "PIN noto'g'ri"
+
+msgid "master_call"
+msgstr "PIN-kodni bilmasangiz, dasturchiga qo'ng'iroq qiling: {0}"
+
+msgid "master_card_hint"
+msgstr "8 raqamli kod. Uni faqat dasturchi biladi va o'rnatadi. Dastur uni saqlamaydi, faqat tekshirish belgisini (hash) saqlaydi. 5 marta xato kiritilsa, 15 daqiqaga bloklanadi."
+
+msgid "master_card_title"
+msgstr "Dasturchi PIN-kodi"
+
+msgid "master_change"
+msgstr "PIN-kodni o'zgartirish"
+
+msgid "master_change_title"
+msgstr "Dasturchi PIN-kodini o'zgartirish"
+
+msgid "master_create"
+msgstr "PIN-kodni o'rnatish"
+
+msgid "master_create_title"
+msgstr "Dasturchi PIN-kodini o'rnatish"
+
+msgid "master_current"
+msgstr "Hozirgi PIN-kod"
+
+msgid "master_dev_only"
+msgstr "Bu amal faqat dasturchi uchun."
+
+msgid "master_new"
+msgstr "Yangi PIN-kod (8 raqam)"
+
+msgid "master_pin"
+msgstr "PIN-kod (8 raqam)"
+
+msgid "master_repeat"
+msgstr "Yangi PIN-kodni takrorlang"
+
+msgid "master_saved"
+msgstr "PIN-kod saqlandi."
+
+msgid "master_state_set"
+msgstr "O'rnatilgan"
+
+msgid "master_state_unset"
+msgstr "O'rnatilmagan: himoyalangan amallar yopiq"
+
+msgid "master_title"
+msgstr "Dasturchi PIN-kodi"
+
+msgid "master_unlock"
+msgstr "Ochish"
+
+msgid "master_why_backup_now"
+msgstr "Zaxira nusxa olish."
+
+msgid "master_why_change"
+msgstr "Avval hozirgi kodni, so'ng yangisini kiriting."
+
+msgid "master_why_cloud_save"
+msgstr "SwedPos Cloud sozlamalarini o'zgartirish."
+
+msgid "master_why_cloud_sync"
+msgstr "SwedPos Cloudga ma'lumot yuborish."
+
+msgid "master_why_create"
+msgstr "Yangi kod o'ylab toping va hech kimga aytmang."
+
+msgid "master_why_folder"
+msgstr "Zaxira nusxalar papkasini o'zgartirish."
+
+msgid "master_why_reset_all"
+msgstr "HAMMASINI o'chirish (noldan boshlash, 2-daraja). Veb-saytdagi nusxa ham tozalanadi."
+
+msgid "master_why_reset_sales"
+msgstr "Savdolar tarixini o'chirish (noldan boshlash, 1-daraja)."
+
+msgid "master_why_restore"
+msgstr "Zaxira nusxadan tiklash barcha joriy ma'lumotlarni almashtiradi."
+
+msgid "master_why_soliq"
+msgstr "Soliq sozlamalarini o'zgartirish."
+
+msgid "master_why_update_install"
+msgstr "Dasturni yangilash (o'rnatish)."
+
+msgid "master_why_update_load"
+msgstr "Yangi dastur versiyasini serverga yuklash."
 
 msgid "menu_categories"
 msgstr "Kategoriyalar"
@@ -1273,6 +1639,24 @@ msgstr "Buyurtmani tanlang yoki yangisini yarating"
 msgid "phone_type"
 msgstr "Buyurtma turi"
 
+msgid "picker_add"
+msgstr "Qo'shish"
+
+msgid "picker_all"
+msgstr "Hammasini belgilash"
+
+msgid "picker_chosen"
+msgstr "Tanlandi: {0}"
+
+msgid "picker_empty"
+msgstr "Hech narsa topilmadi. Yangi xomashyoni \"Xomashyo va mahsulotlar\" bo'limida qo'shing."
+
+msgid "picker_hint"
+msgstr "Bir nechtasini belgilang: qatorni bosish kifoya"
+
+msgid "picker_title"
+msgstr "Xomashyo tanlash"
+
 msgid "print_failed"
 msgstr "Chop etilmadi: "
 
@@ -1453,6 +1837,9 @@ msgstr "Manzil va telefon"
 msgid "rd_show_date"
 msgstr "Sana va vaqt"
 
+msgid "rd_show_done_by"
+msgstr "Kim bajargani (ism)"
+
 msgid "rd_show_logo"
 msgstr "Chekda ko'rsatish"
 
@@ -1472,7 +1859,7 @@ msgid "rd_show_title"
 msgstr "Nimani ko'rsatish"
 
 msgid "rd_show_waiter"
-msgstr "Ofitsiant ismi"
+msgstr "Kassir ismi"
 
 msgid "rd_size"
 msgstr "O'lchami"
@@ -1642,9 +2029,6 @@ msgstr "Tayyor. Eski ma'lumotlarning zaxira nusxasi: "
 msgid "reset_failed"
 msgstr "Hech narsa o'chirilmadi: "
 
-msgid "reset_owner_pin"
-msgstr "Egasining PIN-kodi"
-
 msgid "reset_sales"
 msgstr "Faqat savdolar"
 
@@ -1738,11 +2122,23 @@ msgstr "Tez izohlar oshxona uchun (har qatorga bittasi)"
 msgid "settings_restaurant"
 msgstr "Restoran ma'lumotlari"
 
+msgid "settings_tax_data_hint"
+msgstr "STIR va yetkazib berish IKPU kodi oddiy sozlama. Har bir taomning IKPU, qadoq kodi va QQS (NDS) foizi Menyu > taom > soliq bo'limida yoziladi."
+
 msgid "settings_this_pc"
 msgstr "Shu kompyuter"
 
 msgid "settings_tin"
 msgstr "STIR (soliq to'lovchi raqami, 9 raqam)"
+
+msgid "setup_active"
+msgstr "Faol (ro'yxatlarda ko'rinadi)"
+
+msgid "setup_base"
+msgstr "Nimani o'lchaydi"
+
+msgid "setup_categories_hint"
+msgstr "Xomashyoni guruhlash uchun: Osh, Ichimliklar, Paketlar..."
 
 msgid "setup_choose"
 msgstr "Bu kompyuter qanday ishlaydi?"
@@ -1750,11 +2146,68 @@ msgstr "Bu kompyuter qanday ishlaydi?"
 msgid "setup_existing_data"
 msgstr "Bu bazada avvalgi ma'lumotlar va xodimlar bor (qayta o'rnatish). Ular saqlandi: avvalgi PIN-kodlar bilan kiring. Yangi egasi qo'shilmadi."
 
+msgid "setup_factor"
+msgstr "Qiymati"
+
+msgid "setup_factor_hint"
+msgstr "Masalan: kg = 1000 g, litr = 1000 ml, 12 talik quti = 12 dona. Ishlatilayotgan birlikning faqat nomini o'zgartirish mumkin."
+
+msgid "setup_factor_label"
+msgstr "Bitta shu birlikda nechta {0}"
+
+msgid "setup_main"
+msgstr "Asosiy ombor"
+
+msgid "setup_main_hint"
+msgstr "Faqat bitta ombor asosiy bo'ladi. Boshqasini asosiy qilsangiz, eskisi oddiy omborga aylanadi."
+
+msgid "setup_main_short"
+msgstr "Asosiy"
+
+msgid "setup_new_category"
+msgstr "Yangi kategoriya"
+
+msgid "setup_new_supplier"
+msgstr "Yangi yetkazib beruvchi"
+
+msgid "setup_new_unit"
+msgstr "Yangi o'lchov birligi"
+
+msgid "setup_new_warehouse"
+msgstr "Yangi ombor"
+
+msgid "setup_off"
+msgstr "O'chirilgan"
+
+msgid "setup_on"
+msgstr "Faol"
+
+msgid "setup_phone"
+msgstr "Telefon"
+
 msgid "setup_private_db"
 msgstr "SwedPos ma'lumotlar bazasi shu kompyuterga o'rnatuvchi tomonidan o'rnatildi (port {0}). PostgreSQL haqida hech narsa yozish shart emas: restoran nomini va egasini kiriting."
 
+msgid "setup_role"
+msgstr "Vazifasi"
+
+msgid "setup_state"
+msgstr "Holati"
+
+msgid "setup_supplier_hidden"
+msgstr "Bu yetkazib beruvchining kirimlari bor: u o'chirilmadi, faqat yashirildi."
+
+msgid "setup_suppliers_hint"
+msgstr "Kimdan sotib olinadi: bozordagi sotuvchi, ichimlik distribyutori..."
+
 msgid "setup_title"
 msgstr "Birinchi sozlash"
+
+msgid "setup_units_hint"
+msgstr "kg, litr, dona, quti... Miqdor ichkarida gramm/millilitr/donada saqlanadi, shuning uchun yaxlitlash xatosi bo'lmaydi."
+
+msgid "setup_warehouses_hint"
+msgstr "Masalan: Asosiy ombor, Oshxona, Bar. Asosiy ombordan omborini tanlamagan taomlar oladi."
 
 msgid "shift_cash_in"
 msgstr "Kirim"
@@ -1831,23 +2284,77 @@ msgstr "Sotuv"
 msgid "shift_subtotal"
 msgstr "Chegirmasiz summa"
 
+msgid "soliq_hint"
+msgstr "Soliqqa yuborishni yoqish/o'chirish. Restoran Soliqdan foydalanmasa, o'chiq turadi; funksiya dasturda saqlangan. STIR va mahsulot kodlari (IKPU) oddiy sozlama: ular yuqoridagi \"Restoran ma'lumotlari\"da va menyudagi taomda, PIN-kodsiz."
+
+msgid "soliq_off"
+msgstr "O'chiq: restoran ishlatmaydi"
+
+msgid "soliq_on"
+msgstr "Yoqilgan"
+
+msgid "soliq_open"
+msgstr "Soliq navbatini ochish"
+
+msgid "soliq_title"
+msgstr "Soliq (fiskal kassa)"
+
 msgid "status_active"
 msgstr "Faol"
 
 msgid "status_inactive"
 msgstr "Nofaol"
 
+msgid "stock_all_categories"
+msgstr "Barcha kategoriyalar"
+
+msgid "stock_all_kinds"
+msgstr "Barcha turlar"
+
+msgid "stock_all_warehouses"
+msgstr "Barcha omborlar"
+
+msgid "stock_arrivals"
+msgstr "Kirimlar"
+
+msgid "stock_avg_cost"
+msgstr "O'rtacha tannarx"
+
 msgid "stock_balance"
 msgstr "Qoldiqlar"
+
+msgid "stock_categories"
+msgstr "Kategoriyalar"
+
+msgid "stock_category"
+msgstr "Kategoriya"
 
 msgid "stock_cost"
 msgstr "Narxi (1 kg/l/dona)"
 
+msgid "stock_count_hint"
+msgstr "Sanab chiqilgan haqiqiy miqdorni yozing: farq avtomatik yoziladi."
+
+msgid "stock_count_rows"
+msgstr "{0} ta qator, {1} tasi kam qolgan"
+
 msgid "stock_form_new"
-msgstr "Yangi xomashyo"
+msgstr "Yangi pozitsiya"
+
+msgid "stock_group_setup"
+msgstr "MA'LUMOTNOMALAR"
+
+msgid "stock_group_work"
+msgstr "ISH"
+
+msgid "stock_hidden"
+msgstr "yashirin"
+
+msgid "stock_hidden_tip"
+msgstr "Yashirin pozitsiya: ro'yxatlarda ko'rinmaydi"
 
 msgid "stock_hint"
-msgstr "Xomashyo qoldig'i, kirim-chiqim va taomlarning retseptlari."
+msgstr "Qoldiqlar, kirimlar, xomashyo va omborlar. Taomning texnologik kartasi Menyuda."
 
 msgid "stock_history"
 msgstr "Harakatlar tarixi"
@@ -1855,14 +2362,47 @@ msgstr "Harakatlar tarixi"
 msgid "stock_ingredients"
 msgstr "Xomashyo"
 
+msgid "stock_item_active"
+msgstr "Faol (ro'yxatlarda ko'rinadi). Belgini olib tashlasangiz, pozitsiya yashiriladi."
+
+msgid "stock_item_facts"
+msgstr "Jami qoldiq: {0}\\nO'rtacha tannarx: {1} / {2}\\nOmbor qiymati: {3}"
+
+msgid "stock_item_hidden_done"
+msgstr "Bu pozitsiyada tarix bor (kirim, sotuv), shuning uchun o'chirilmadi, yashirildi. U ro'yxatlarda ko'rinmaydi, tarix va hisobotlar to'g'ri qoladi. Qaytarish: \"Yashirinlarni ko'rsatish\"."
+
+msgid "stock_items"
+msgstr "Xomashyo va mahsulotlar"
+
+msgid "stock_items_count"
+msgstr "{0} ta pozitsiya; {1} tasining tannarxi yo'q (kirim qilinmagan)"
+
+msgid "stock_kind"
+msgstr "Turi"
+
 msgid "stock_low"
 msgstr "Kam qolgan"
+
+msgid "stock_low_only"
+msgstr "Faqat kam qolganlar"
 
 msgid "stock_min"
 msgstr "Minimal qoldiq"
 
+msgid "stock_min_hint"
+msgstr "Qoldiq shu miqdordan kam bo'lsa, ro'yxatda qizil belgi chiqadi."
+
 msgid "stock_new_item"
-msgstr "Yangi xomashyo"
+msgstr "Yangi pozitsiya"
+
+msgid "stock_no_category"
+msgstr "Kategoriyasiz"
+
+msgid "stock_no_cost"
+msgstr "Tannarx yo'q: hali kirim qilinmagan"
+
+msgid "stock_off"
+msgstr "o'chirilgan"
 
 msgid "stock_onhand"
 msgstr "Qoldiq"
@@ -1870,11 +2410,74 @@ msgstr "Qoldiq"
 msgid "stock_op"
 msgstr "Amal"
 
+msgid "stock_pick_line"
+msgstr "Ro'yxatdan qatorni tanlang"
+
 msgid "stock_recipes"
 msgstr "Retseptlar"
 
+msgid "stock_search"
+msgstr "Nomi yoki shtrix-kod bo'yicha qidirish"
+
+msgid "stock_show_hidden"
+msgstr "Yashirinlarni ko'rsatish"
+
+msgid "stock_suppliers"
+msgstr "Yetkazib beruvchilar"
+
 msgid "stock_unit"
 msgstr "O'lchov birligi"
+
+msgid "stock_units"
+msgstr "O'lchov birliklari"
+
+msgid "stock_value"
+msgstr "Ombor qiymati"
+
+msgid "stock_warehouse"
+msgstr "Ombor"
+
+msgid "stock_warehouses"
+msgstr "Omborlar"
+
+msgid "stock_waste_hint"
+msgstr "Buzilgan, sinib ketgan yoki tashlab yuborilgan miqdor shu ombordan chiqariladi."
+
+msgid "tech_add"
+msgstr "Qo'shish"
+
+msgid "tech_empty"
+msgstr "Texnologik karta bo'sh: bu taom sotilganda ombordan hech narsa chiqmaydi."
+
+msgid "tech_hint"
+msgstr "Bir porsiya ombordan nima oladi. Taom sotilganda (to'langanda) shu miqdor ombordan chiqadi."
+
+msgid "tech_link_ready"
+msgstr "Ombordagi \"{0}\" bilan bog'lash: 1 ta sotilsa, ombordan 1 ta chiqadi"
+
+msgid "tech_main_warehouse"
+msgstr "Asosiy ombor"
+
+msgid "tech_missing"
+msgstr "Texnologik karta yo'q: sotilganda ombordan hech narsa chiqmaydi"
+
+msgid "tech_pick_item"
+msgstr "+ Xomashyo tanlang…"
+
+msgid "tech_remove"
+msgstr "Texnologik kartadan olib tashlash"
+
+msgid "tech_save_first"
+msgstr "Avval taomni saqlang, keyin texnologik kartani to'ldirasiz."
+
+msgid "tech_summary"
+msgstr "Tannarx: {0} so'm · Foyda: {1} so'm · Marja: {2} %"
+
+msgid "tech_title"
+msgstr "Texnologik karta"
+
+msgid "tech_warehouse"
+msgstr "Qaysi ombordan olinadi"
 
 msgid "tk_cooking"
 msgstr "Tayyorlanmoqda"
@@ -1890,6 +2493,15 @@ msgstr "Birinchi taom qo'shilganda buyurtma ochiladi"
 
 msgid "tk_not_sent"
 msgstr "Oshxonaga yuborilmagan"
+
+msgid "unit_base_gram"
+msgstr "Og'irlik (gramm)"
+
+msgid "unit_base_milliliter"
+msgstr "Hajm (millilitr)"
+
+msgid "unit_base_piece"
+msgstr "Dona"
 
 msgid "unit_gram"
 msgstr "Og'irlik (g/kg)"
@@ -1984,14 +2596,38 @@ msgstr "Bu shtrix-kod boshqa taomda bor."
 msgid "v_cannot_deactivate_self"
 msgstr "O'zingizni o'chirib bo'lmaydi."
 
+msgid "v_category_duplicate"
+msgstr "Bunday kategoriya bor"
+
 msgid "v_category_not_empty"
 msgstr "Avval bu kategoriyadagi taomlarni o'chiring."
+
+msgid "v_combo_duplicate_part"
+msgstr "Bir taom kombo ichida ikki marta bo'lmasin"
+
+msgid "v_combo_nested"
+msgstr "Kombo ichiga boshqa kombo qo'shib bo'lmaydi"
+
+msgid "v_combo_not_a_combo"
+msgstr "Bu oddiy taom, kombo emas"
+
+msgid "v_combo_part_inactive"
+msgstr "Kombodagi taomlardan biri menyuda yo'q (yashirilgan). Uni qaytaring yoki kombo tarkibini o'zgartiring"
+
+msgid "v_combo_quantity"
+msgstr "Taom soni 1 dan 20 gacha bo'lishi kerak"
+
+msgid "v_combo_too_small"
+msgstr "Kombo kamida ikkita porsiyadan iborat bo'lishi kerak"
 
 msgid "v_courier_required"
 msgstr "Avval kuryerni tayinlang."
 
 msgid "v_discount_range"
 msgstr "Chegirma 0 dan 100 gacha bo'lishi kerak."
+
+msgid "v_dish_in_combo"
+msgstr "Bu taom kombo tarkibida. Avval kombodan olib tashlang"
 
 msgid "v_dish_inactive"
 msgstr "Bu taom menyuda yo'q."
@@ -2011,8 +2647,14 @@ msgstr "IKPU kodi aniq 17 ta raqam bo'lishi kerak."
 msgid "v_ingredient_duplicate"
 msgstr "Bunday xomashyo bor."
 
-msgid "v_ingredient_in_use"
-msgstr "Xomashyo retsept yoki harakatlarda ishlatilgan, o'chirib bo'lmaydi."
+msgid "v_ingredient_duplicate_hidden"
+msgstr "Bunday nomli YASHIRILGAN pozitsiya bor. \"Yashirinlarni ko'rsatish\"ni belgilab, uni qayta faol qiling yoki boshqa nom bering."
+
+msgid "v_ingredient_in_draft"
+msgstr "Bu pozitsiya tugallanmagan kirim (qoralama)da bor. Avval qoralamadan olib tashlang yoki qoralamani o'chiring."
+
+msgid "v_ingredient_in_recipe"
+msgstr "Bu pozitsiya taomning texnologik kartasida ishlatilgan. Avval Menyu > taom > Texnologik kartadan olib tashlang, keyin o'chiring."
 
 msgid "v_last_owner"
 msgstr "Oxirgi Egani o'chirib yoki pasaytirib bo'lmaydi."
@@ -2023,8 +2665,29 @@ msgstr "Oshxonaga yuborilgan, o'zgartirish uchun ruxsat kerak."
 msgid "v_logo_too_big"
 msgstr "Rasm juda katta. Kichikroq rasm tanlang."
 
+msgid "v_master_pin_format"
+msgstr "PIN-kod aniq 8 ta raqamdan iborat bo'lishi kerak."
+
+msgid "v_master_pin_locked"
+msgstr "Juda ko'p xato urinish. 15 daqiqadan keyin qayta urinib ko'ring."
+
+msgid "v_master_pin_mismatch"
+msgstr "Yangi PIN-kod ikki marta bir xil yozilmadi."
+
+msgid "v_master_pin_not_set"
+msgstr "Dasturchi PIN-kodi hali o'rnatilmagan. Avval \"Himoyalangan zona\"da o'rnating."
+
+msgid "v_master_pin_simple"
+msgstr "Juda oson kod (11111111 yoki 12345678 kabi). Boshqasini tanlang."
+
+msgid "v_master_pin_wrong"
+msgstr "PIN-kod noto'g'ri."
+
 msgid "v_name_required"
 msgstr "Nomini kiriting."
+
+msgid "v_name_too_long"
+msgstr "Nom juda uzun (80 belgigacha)"
 
 msgid "v_names_required"
 msgstr "O'zbekcha va ruscha nomlarni kiriting."
@@ -2110,17 +2773,35 @@ msgstr "Printer tanlanmagan."
 msgid "v_printer_target_required"
 msgstr "Ulanish turini tanlang va IP manzilni yoki printer nomini kiriting."
 
+msgid "v_priority_range"
+msgstr "Tartib raqami 0 dan 9999 gacha bo'lishi kerak"
+
 msgid "v_quantity_invalid"
 msgstr "Miqdor noto'g'ri."
 
 msgid "v_reason_required"
 msgstr "Sababni kiriting."
 
+msgid "v_receipt_changed"
+msgstr "Bu kirimni boshqa kompyuterda o'zgartirishdi. Qayta oching."
+
+msgid "v_receipt_duplicate_line"
+msgstr "Bitta mahsulot ikki marta yozilgan: miqdorini bitta qatorda yozing"
+
+msgid "v_receipt_empty"
+msgstr "Kirimda birorta ham mahsulot yo'q"
+
+msgid "v_receipt_not_draft"
+msgstr "Bu kirim allaqachon kirim qilingan yoki bekor qilingan"
+
+msgid "v_receipt_not_posted"
+msgstr "Faqat kirim qilingan hujjatni bekor qilish mumkin"
+
 msgid "v_receipt_text_long"
 msgstr "Matn juda uzun (500 belgigacha)."
 
-msgid "v_reset_owner_pin"
-msgstr "Bu Egasining PIN-kodi emas."
+msgid "v_receipt_too_many_lines"
+msgstr "Bitta kirimda 300 tadan ko'p qator bo'lmasin"
 
 msgid "v_reset_word"
 msgstr "Tasdiqlash so'zi noto'g'ri: TOZALASH (yoki ОЧИСТИТЬ) deb yozing."
@@ -2137,6 +2818,9 @@ msgstr "O'rinlar soni 1 dan 50 gacha."
 msgid "v_shift_already_open"
 msgstr "Smena allaqachon ochiq."
 
+msgid "v_supplier_duplicate"
+msgstr "Bunday yetkazib beruvchi bor"
+
 msgid "v_system_role_locked"
 msgstr "Standart rolni o'chirib yoki nomini o'zgartirib bo'lmaydi."
 
@@ -2149,8 +2833,23 @@ msgstr "Bu stolda buyurtmalar tarixi bor, o'chirib bo'lmaydi."
 msgid "v_tin_invalid"
 msgstr "STIR 9 ta raqamdan iborat bo'lishi kerak."
 
+msgid "v_unit_duplicate"
+msgstr "Bunday nomli birlik bor"
+
+msgid "v_unit_factor"
+msgstr "Qiymat 0 dan katta son bo'lishi kerak"
+
+msgid "v_unit_in_use"
+msgstr "Bu birlik ishlatilmoqda: faqat nomini o'zgartirish mumkin"
+
 msgid "v_unit_locked"
 msgstr "Harakat tarixi bor, o'lchov birligini o'zgartirib bo'lmaydi."
+
+msgid "v_unit_mismatch"
+msgstr "Bu birlik shu mahsulotga mos emas (masalan, donani kg da yozib bo'lmaydi)"
+
+msgid "v_unit_missing"
+msgstr "O'lchov birligini tanlang"
 
 msgid "v_update_file_invalid"
 msgstr "Bu SwedPos o'rnatish fayli emas yoki versiyasi aniqlanmadi."
@@ -2163,6 +2862,18 @@ msgstr "Bu versiya serverdagidan yangi emas."
 
 msgid "v_vat_invalid"
 msgstr "QQS 0 dan 100 gacha bo'lishi kerak."
+
+msgid "v_warehouse_duplicate"
+msgstr "Bunday nomli ombor bor"
+
+msgid "v_warehouse_in_use"
+msgstr "Ombor ishlatilgan (harakatlar, kirimlar yoki taomlar): o'chirib bo'lmaydi, faqat \"Faol\" belgisini olib tashlang"
+
+msgid "v_warehouse_main_needed"
+msgstr "Asosiy ombor doim bo'lishi kerak: avval boshqasini asosiy qiling"
+
+msgid "v_warehouse_required"
+msgstr "Omborni tanlang (faol ombor bo'lishi kerak)"
 
 msgid "web_admin"
 msgstr "Boshqaruv"
@@ -2223,3 +2934,9 @@ msgstr "SwedPos Cloud"
 
 msgid "working"
 msgstr "Bajarilmoqda..."
+
+msgid "zone_hint"
+msgstr "Bu amallar faqat dasturchining PIN-kodi (8 raqam) bilan bajariladi: Soliqni yoqish/o'chirish, noldan boshlash, zaxira nusxa olish va tiklash, yangilanish, SwedPos Cloud. Tugmani bossangiz, dastur o'zi PIN-kodni so'raydi. Kerak bo'lsa, dasturchiga qo'ng'iroq qiling."
+
+msgid "zone_title"
+msgstr "Himoyalangan zona"

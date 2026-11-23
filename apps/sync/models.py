@@ -40,6 +40,12 @@ class StockMovementType(models.IntegerChoices):
     ADJUSTMENT = 3
 
 
+class ReceiptStatus(models.IntegerChoices):
+    DRAFT = 0
+    POSTED = 1
+    CANCELLED = 2
+
+
 class Unit(models.IntegerChoices):
     PIECE = 0, "Piece"
     GRAM = 1, "Gram"
@@ -110,6 +116,7 @@ class Dish(Synced):
     name_ru = models.CharField(max_length=160)
     price = models.DecimalField(**MONEY)
     is_active = models.BooleanField(default=True)
+    is_combo = models.BooleanField(default=False)
 
     class Meta:
         constraints = [Synced.unique("uniq_dish")]
@@ -121,9 +128,64 @@ class Ingredient(Synced):
     quantity_on_hand = models.DecimalField(**QTY)
     min_quantity = models.DecimalField(**QTY)
     cost_per_unit = models.DecimalField(**COST)
+    is_active = models.BooleanField(default=True)       # False = hidden in the restaurant (it has history, so it was not deleted)
+    kind = models.IntegerField(default=0)               # 0 ingredient, 1 ready product
 
     class Meta:
         constraints = [Synced.unique("uniq_ingredient")]
+
+
+class Warehouse(Synced):
+    name = models.CharField(max_length=80)
+    is_main = models.BooleanField(default=False)
+    is_active = models.BooleanField(default=True)
+
+    class Meta:
+        constraints = [Synced.unique("uniq_warehouse")]
+
+
+class Supplier(Synced):
+    name = models.CharField(max_length=80)
+    is_active = models.BooleanField(default=True)
+
+    class Meta:
+        constraints = [Synced.unique("uniq_supplier")]
+
+
+class StockBalance(models.Model):
+    """How much of one item lies in one warehouse (base unit). Sent whole every time, like the recipes."""
+    restaurant = models.ForeignKey(Restaurant, on_delete=models.CASCADE)
+    warehouse_sid = models.IntegerField()
+    ingredient_sid = models.IntegerField()
+    quantity = models.DecimalField(**QTY)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=["restaurant", "warehouse_sid", "ingredient_sid"], name="uniq_balance")]
+
+
+class StockReceipt(Synced):
+    """An arrival (prixod). Only posted and cancelled ones are sent."""
+    date = models.DateTimeField()
+    warehouse_sid = models.IntegerField()
+    supplier_sid = models.IntegerField(null=True)
+    invoice = models.CharField(max_length=60, null=True, blank=True)
+    status = models.IntegerField(choices=ReceiptStatus.choices)
+    posted_at = models.DateTimeField(null=True)
+    cancelled_at = models.DateTimeField(null=True)
+
+    class Meta:
+        constraints = [Synced.unique("uniq_receipt")]
+        indexes = [models.Index(fields=["restaurant", "status", "date"], name="receipt_date_idx")]
+
+
+class StockReceiptLine(Synced):
+    receipt = models.ForeignKey(StockReceipt, on_delete=models.CASCADE, related_name="lines")
+    ingredient_sid = models.IntegerField()
+    quantity = models.DecimalField(**QTY)
+    total = models.DecimalField(**MONEY)
+
+    class Meta:
+        constraints = [Synced.unique("uniq_receipt_line")]
 
 
 class RecipeLine(Synced):
@@ -218,6 +280,8 @@ class StockMovement(Synced):
     unit_cost = models.DecimalField(**COST)
     created_at = models.DateTimeField()
     order_sid = models.IntegerField(null=True)
+    warehouse_sid = models.IntegerField(default=0)
+    receipt_sid = models.IntegerField(null=True)
 
     class Meta:
         constraints = [Synced.unique("uniq_stock")]

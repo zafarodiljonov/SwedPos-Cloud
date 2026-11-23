@@ -40,6 +40,9 @@ msgstr "Все сотрудники"
 msgid "an_amount"
 msgstr "Сумма"
 
+msgid "an_avg_price"
+msgstr "Средняя цена (за ед.)"
+
 msgid "an_bln"
 msgstr "млрд"
 
@@ -229,6 +232,12 @@ msgstr "За этот период данных нет."
 msgid "an_no_table"
 msgstr "Без стола (с собой, доставка)"
 
+msgid "an_no_tech_card"
+msgstr "Блюда без тех. карты"
+
+msgid "an_no_tech_card_note"
+msgstr "при продаже склад не уменьшается"
+
 msgid "an_not_sold"
 msgstr "Непроданные блюда"
 
@@ -337,6 +346,18 @@ msgstr "Ранее"
 msgid "an_previous_period"
 msgstr "Прошлый период"
 
+msgid "an_purchases"
+msgstr "Закупки"
+
+msgid "an_purchases_by_item"
+msgstr "Что закуплено"
+
+msgid "an_purchases_by_supplier"
+msgstr "Закупки по поставщикам"
+
+msgid "an_purchases_note"
+msgstr "за период, приходов: {0}"
+
 msgid "an_reason"
 msgstr "Причина"
 
@@ -418,6 +439,9 @@ msgstr "Итого"
 msgid "an_value"
 msgstr "Стоимость"
 
+msgid "an_value_by_warehouse"
+msgstr "Стоимость по складам (сейчас)"
+
 msgid "an_vs_previous"
 msgstr "к прошлому периоду"
 
@@ -451,6 +475,153 @@ msgstr "SwedPos уже запускается. Подождите несколь
 msgid "app_name"
 msgstr "SwedPos"
 
+msgid "arrival_all_statuses"
+msgstr "Все статусы"
+
+msgid "arrival_all_suppliers"
+msgstr "Все поставщики"
+
+msgid "arrival_bad_date"
+msgstr "Введите дату как дд.мм.гггг чч:мм (например 15.11.2026 10:30)"
+
+msgid "arrival_bad_period"
+msgstr "Введите даты как дд.мм.гггг (например 01.11.2026)"
+
+msgid "arrival_bad_qty"
+msgstr "«{0}»: введите количество больше 0"
+
+msgid "arrival_bad_sum"
+msgstr "«{0}»: введите сумму числом"
+
+msgid "arrival_cancel"
+msgstr "Отменить приход"
+
+msgid "arrival_cancel_hint"
+msgstr "товары будут списаны со склада"
+
+msgid "arrival_cancelled"
+msgstr "Отменён"
+
+msgid "arrival_cancelled_done"
+msgstr "Приход отменён: товары списаны со склада."
+
+msgid "arrival_copied"
+msgstr "Создан новый черновик. Проверьте и оприходуйте."
+
+msgid "arrival_copy"
+msgstr "Копировать"
+
+msgid "arrival_count"
+msgstr "{0} приходов, черновиков: {1}"
+
+msgid "arrival_date"
+msgstr "Дата"
+
+msgid "arrival_delete"
+msgstr "Удалить черновик"
+
+msgid "arrival_delete_confirm"
+msgstr "Удалить черновик? Склад не изменится."
+
+msgid "arrival_draft"
+msgstr "Черновик"
+
+msgid "arrival_empty"
+msgstr "Пока пусто. Нажмите «Выбрать ингредиенты» и отметьте купленные товары."
+
+msgid "arrival_from"
+msgstr "С"
+
+msgid "arrival_invoice"
+msgstr "Номер накладной"
+
+msgid "arrival_items"
+msgstr "Поступившие товары"
+
+msgid "arrival_leave"
+msgstr "Несохранённые изменения пропадут. Выйти?"
+
+msgid "arrival_line_total"
+msgstr "Сумма"
+
+msgid "arrival_lines"
+msgstr "Позиций"
+
+msgid "arrival_month"
+msgstr "30 дней"
+
+msgid "arrival_new"
+msgstr "Новый приход"
+
+msgid "arrival_no_supplier"
+msgstr "Без поставщика (базар)"
+
+msgid "arrival_open"
+msgstr "Открыть"
+
+msgid "arrival_pick"
+msgstr "Выбрать ингредиенты"
+
+msgid "arrival_post"
+msgstr "Оприходовать на склад"
+
+msgid "arrival_post_confirm"
+msgstr "Оприходовать {0} позиций на {1} сум на склад «{2}»?\\nПосле этого изменить нельзя, только отменить."
+
+msgid "arrival_posted"
+msgstr "Оприходован"
+
+msgid "arrival_posted_done"
+msgstr "Оприходовано: товары добавлены на склад, себестоимость обновлена."
+
+msgid "arrival_posted_sum"
+msgstr "Оприходовано на сумму"
+
+msgid "arrival_price"
+msgstr "Цена за единицу"
+
+msgid "arrival_qty"
+msgstr "Количество"
+
+msgid "arrival_reason_price"
+msgstr "Неверная цена"
+
+msgid "arrival_reason_qty"
+msgstr "Неверное количество"
+
+msgid "arrival_reason_returned"
+msgstr "Возвращено поставщику"
+
+msgid "arrival_save_draft"
+msgstr "Сохранить черновик"
+
+msgid "arrival_saved"
+msgstr "Черновик сохранён. Склад ещё не изменился."
+
+msgid "arrival_status"
+msgstr "Статус"
+
+msgid "arrival_supplier"
+msgstr "Поставщик"
+
+msgid "arrival_title"
+msgstr "Приход"
+
+msgid "arrival_to"
+msgstr "По"
+
+msgid "arrival_today"
+msgstr "Сегодня"
+
+msgid "arrival_total"
+msgstr "Итого"
+
+msgid "arrival_unpriced"
+msgstr "В {0} строках нет цены: их себестоимость не изменится."
+
+msgid "arrival_week"
+msgstr "7 дней"
+
 msgid "backup_auto_hint"
 msgstr "Серверный компьютер сам делает копию раз в день при запуске, хранятся последние 14. Важно: периодически копируйте их на флешку или другой компьютер."
 
@@ -477,6 +648,9 @@ msgstr "Восстановлено. Прежнее состояние сохра
 
 msgid "backup_title"
 msgstr "Резервные копии"
+
+msgid "btn_apply"
+msgstr "Выполнить"
 
 msgid "btn_back"
 msgstr "Назад"
@@ -553,6 +727,39 @@ msgstr "Адрес Cloud"
 msgid "cloud_waiting"
 msgstr "Подключено, ждёт первой отправки."
 
+msgid "combo_add_dish"
+msgstr "+ Добавить блюдо…"
+
+msgid "combo_contents"
+msgstr "Состав комбо"
+
+msgid "combo_dearer"
+msgstr "Цена комбо выше, чем по отдельности"
+
+msgid "combo_form_edit"
+msgstr "Изменение комбо"
+
+msgid "combo_form_new"
+msgstr "Новый комбо"
+
+msgid "combo_hint"
+msgstr "Комбо — несколько блюд по одной цене. Кассир нажимает один раз, в счёте одна строка, а на кухню каждое блюдо уходит на свой принтер."
+
+msgid "combo_new"
+msgstr "Новый комбо"
+
+msgid "combo_remove_dish"
+msgstr "Убрать из комбо"
+
+msgid "combo_saves"
+msgstr "Гость экономит {0}"
+
+msgid "combo_separate"
+msgstr "По отдельности: {0}"
+
+msgid "combo_tag"
+msgstr "КОМБО"
+
 msgid "coming_soon"
 msgstr "Этот раздел появится в следующей версии."
 
@@ -591,6 +798,9 @@ msgstr "Показать"
 
 msgid "connect_title"
 msgstr "Подключение других компьютеров"
+
+msgid "currency"
+msgstr "сум"
 
 msgid "db_no_database"
 msgstr "На сервере нет базы SwedPos. Откройте SwedPos на сервере и завершите настройку."
@@ -637,6 +847,30 @@ msgstr "Готовится"
 msgid "delivery_status"
 msgstr "Статус"
 
+msgid "dish_bulk_add"
+msgstr "Добавить всем"
+
+msgid "dish_bulk_all"
+msgstr "Всё меню (все категории)"
+
+msgid "dish_bulk_confirm_all"
+msgstr "Будут изменены все блюда всего меню. Продолжить?"
+
+msgid "dish_bulk_done"
+msgstr "Готово: изменено блюд: {0}."
+
+msgid "dish_bulk_hint"
+msgstr "Выберите принтер и добавьте или уберите его у всех блюд выбранной категории. Остальные принтеры не меняются."
+
+msgid "dish_bulk_pick"
+msgstr "Выберите принтер…"
+
+msgid "dish_bulk_remove"
+msgstr "Убрать у всех"
+
+msgid "dish_bulk_title"
+msgstr "Принтер сразу для многих блюд"
+
 msgid "dish_hidden"
 msgstr "Блюдо есть в заказах, поэтому оно скрыто, а не удалено."
 
@@ -655,14 +889,23 @@ msgstr "Фото блюда"
 msgid "dish_photo_hint"
 msgstr "Фото автоматически уменьшается (около 20 КБ), поэтому всё работает быстро. Показывается на карточке блюда в заказе."
 
+msgid "dish_printer_add"
+msgstr "+ Добавить принтер…"
+
+msgid "dish_printer_gone"
+msgstr "(принтер удалён)"
+
 msgid "dish_printer_none"
-msgstr "Принтер не выбран: это блюдо на кухне не печатается."
+msgstr "Принтер не выбран: это блюдо на кухню не печатается (только в чеке клиента при оплате)."
+
+msgid "dish_printer_remove"
+msgstr "Убрать с этого принтера"
 
 msgid "dish_printers"
 msgstr "На каком кухонном принтере печатается"
 
 msgid "dish_printers_hint"
-msgstr "Блюдо печатается только на выбранных принтерах. Если не выбран ни один, блюдо не печатается на кухне (на экране кухни видно)."
+msgstr "Выберите принтер из списка: блюдо печатается на нём. Список ниже — принтеры, на которых печатается блюдо. Если список пуст, блюдо не печатается на кухне (на экране кухни и в чеке клиента оно есть)."
 
 msgid "dish_vat"
 msgstr "НДС, %"
@@ -748,6 +991,12 @@ msgstr "Если оставить пустым, PIN не изменится."
 msgid "f_price"
 msgstr "Цена (сум)"
 
+msgid "f_priority"
+msgstr "Приоритет"
+
+msgid "f_priority_hint"
+msgstr "Меньшее число идёт первым (0, 1, 2...). При равных числах по названию: Стол 2 раньше Стола 10."
+
 msgid "f_restaurant"
 msgstr "Название ресторана"
 
@@ -826,6 +1075,18 @@ msgstr "Залы и их столы. В таком порядке они вид�
 msgid "floor_new_table"
 msgstr "Новый стол"
 
+msgid "floor_renumber_confirm"
+msgstr "Приоритеты будут заново расставлены по названию (1, 2, 3...). Продолжить?"
+
+msgid "floor_renumber_halls"
+msgstr "Пронумеровать залы по названию: 1, 2, 3..."
+
+msgid "floor_renumber_tables"
+msgstr "Упорядочить"
+
+msgid "floor_renumber_tables_tip"
+msgstr "Пронумеровать столы зала по названию: 1, 2, 3..."
+
 msgid "hall_busy"
 msgstr "Занят"
 
@@ -876,6 +1137,18 @@ msgstr "Выберите тему слева или введите слово в
 
 msgid "help_welcome_title"
 msgstr "Что вы хотите узнать?"
+
+msgid "item_kind_ingredient"
+msgstr "Ингредиент"
+
+msgid "item_kind_ingredient_hint"
+msgstr "Используется для приготовления (рис, мясо, масло). В тех. карте блюда укажите, сколько уходит."
+
+msgid "item_kind_product"
+msgstr "Готовый товар"
+
+msgid "item_kind_product_hint"
+msgstr "Продаётся как куплен (Coca-Cola, вода, пакет). В меню одной кнопкой связывается с блюдом того же названия: продан 1 — со склада ушёл 1."
 
 msgid "kitchen_all_ready"
 msgstr "Всё готово"
@@ -961,14 +1234,107 @@ msgstr "готово"
 msgid "line_sent"
 msgstr "на кухне"
 
+msgid "login_caption"
+msgstr "Система автоматизации ресторана"
+
 msgid "login_db"
 msgstr "Нет связи с базой данных"
+
+msgid "login_tagline"
+msgstr "Заказы, кухня, оплата, склад и отчёты: в одной системе, на любом компьютере вашей сети."
 
 msgid "login_title"
 msgstr "Введите PIN-код"
 
 msgid "login_wrong"
 msgstr "Неверный PIN"
+
+msgid "master_call"
+msgstr "Если вы не знаете PIN-код, позвоните разработчику: {0}"
+
+msgid "master_card_hint"
+msgstr "8-значный код. Его знает и устанавливает только разработчик. Программа не хранит сам код, только его проверочный отпечаток (хеш). После 5 ошибок блокируется на 15 минут."
+
+msgid "master_card_title"
+msgstr "PIN-код разработчика"
+
+msgid "master_change"
+msgstr "Сменить PIN-код"
+
+msgid "master_change_title"
+msgstr "Смена PIN-кода разработчика"
+
+msgid "master_create"
+msgstr "Установить PIN-код"
+
+msgid "master_create_title"
+msgstr "Установка PIN-кода разработчика"
+
+msgid "master_current"
+msgstr "Текущий PIN-код"
+
+msgid "master_dev_only"
+msgstr "Это действие только для разработчика."
+
+msgid "master_new"
+msgstr "Новый PIN-код (8 цифр)"
+
+msgid "master_pin"
+msgstr "PIN-код (8 цифр)"
+
+msgid "master_repeat"
+msgstr "Повторите новый PIN-код"
+
+msgid "master_saved"
+msgstr "PIN-код сохранён."
+
+msgid "master_state_set"
+msgstr "Установлен"
+
+msgid "master_state_unset"
+msgstr "Не установлен: защищённые действия закрыты"
+
+msgid "master_title"
+msgstr "PIN-код разработчика"
+
+msgid "master_unlock"
+msgstr "Открыть"
+
+msgid "master_why_backup_now"
+msgstr "Создание резервной копии."
+
+msgid "master_why_change"
+msgstr "Сначала введите текущий код, затем новый."
+
+msgid "master_why_cloud_save"
+msgstr "Изменение настроек SwedPos Cloud."
+
+msgid "master_why_cloud_sync"
+msgstr "Отправка данных в SwedPos Cloud."
+
+msgid "master_why_create"
+msgstr "Придумайте новый код и никому не говорите."
+
+msgid "master_why_folder"
+msgstr "Смена папки резервных копий."
+
+msgid "master_why_reset_all"
+msgstr "Удаление ВСЕГО (начать с нуля, уровень 2). Копия на сайте тоже очищается."
+
+msgid "master_why_reset_sales"
+msgstr "Удаление истории продаж (начать с нуля, уровень 1)."
+
+msgid "master_why_restore"
+msgstr "Восстановление из копии заменяет все текущие данные."
+
+msgid "master_why_soliq"
+msgstr "Изменение настроек Soliq."
+
+msgid "master_why_update_install"
+msgstr "Обновление программы (установка)."
+
+msgid "master_why_update_load"
+msgstr "Загрузка новой версии программы на сервер."
 
 msgid "menu_categories"
 msgstr "Категории"
@@ -1273,6 +1639,24 @@ msgstr "Выберите заказ или создайте новый"
 msgid "phone_type"
 msgstr "Тип заказа"
 
+msgid "picker_add"
+msgstr "Добавить"
+
+msgid "picker_all"
+msgstr "Выбрать все"
+
+msgid "picker_chosen"
+msgstr "Выбрано: {0}"
+
+msgid "picker_empty"
+msgstr "Ничего не найдено. Новое сырьё добавьте в разделе «Сырьё и товары»."
+
+msgid "picker_hint"
+msgstr "Отметьте несколько: достаточно нажать на строку"
+
+msgid "picker_title"
+msgstr "Выбор ингредиентов"
+
 msgid "print_failed"
 msgstr "Не напечатано: "
 
@@ -1453,6 +1837,9 @@ msgstr "Адрес и телефон"
 msgid "rd_show_date"
 msgstr "Дата и время"
 
+msgid "rd_show_done_by"
+msgstr "Кто выполнил (имя)"
+
 msgid "rd_show_logo"
 msgstr "Показывать на чеке"
 
@@ -1472,7 +1859,7 @@ msgid "rd_show_title"
 msgstr "Что показывать"
 
 msgid "rd_show_waiter"
-msgstr "Имя официанта"
+msgstr "Имя кассира"
 
 msgid "rd_size"
 msgstr "Размер"
@@ -1642,9 +2029,6 @@ msgstr "Готово. Резервная копия старых данных: "
 msgid "reset_failed"
 msgstr "Ничего не удалено: "
 
-msgid "reset_owner_pin"
-msgstr "PIN-код владельца"
-
 msgid "reset_sales"
 msgstr "Только продажи"
 
@@ -1738,11 +2122,23 @@ msgstr "Быстрые комментарии для кухни (по одном
 msgid "settings_restaurant"
 msgstr "Данные ресторана"
 
+msgid "settings_tax_data_hint"
+msgstr "ИНН и код ИКПУ доставки — обычные настройки. ИКПУ, код упаковки и НДС каждого блюда вводятся в Меню > блюдо > налоговый раздел."
+
 msgid "settings_this_pc"
 msgstr "Этот компьютер"
 
 msgid "settings_tin"
 msgstr "ИНН / СТИР (9 цифр)"
+
+msgid "setup_active"
+msgstr "Активен (виден в списках)"
+
+msgid "setup_base"
+msgstr "Что измеряет"
+
+msgid "setup_categories_hint"
+msgstr "Для группировки сырья: Плов, Напитки, Пакеты..."
 
 msgid "setup_choose"
 msgstr "Как будет работать этот компьютер?"
@@ -1750,11 +2146,68 @@ msgstr "Как будет работать этот компьютер?"
 msgid "setup_existing_data"
 msgstr "В этой базе уже есть прежние данные и сотрудники (переустановка). Они сохранены: входите прежними PIN-кодами. Новый владелец не добавлен."
 
+msgid "setup_factor"
+msgstr "Значение"
+
+msgid "setup_factor_hint"
+msgstr "Например: кг = 1000 г, литр = 1000 мл, коробка по 12 = 12 шт. У используемой единицы можно менять только название."
+
+msgid "setup_factor_label"
+msgstr "Сколько {0} в одной такой единице"
+
+msgid "setup_main"
+msgstr "Основной склад"
+
+msgid "setup_main_hint"
+msgstr "Основным может быть только один склад. Если сделать основным другой, старый станет обычным."
+
+msgid "setup_main_short"
+msgstr "Основной"
+
+msgid "setup_new_category"
+msgstr "Новая категория"
+
+msgid "setup_new_supplier"
+msgstr "Новый поставщик"
+
+msgid "setup_new_unit"
+msgstr "Новая единица"
+
+msgid "setup_new_warehouse"
+msgstr "Новый склад"
+
+msgid "setup_off"
+msgstr "Отключён"
+
+msgid "setup_on"
+msgstr "Активен"
+
+msgid "setup_phone"
+msgstr "Телефон"
+
 msgid "setup_private_db"
 msgstr "База данных SwedPos уже установлена на этот компьютер установщиком (порт {0}). Про PostgreSQL ничего вводить не нужно: укажите название ресторана и владельца."
 
+msgid "setup_role"
+msgstr "Роль"
+
+msgid "setup_state"
+msgstr "Состояние"
+
+msgid "setup_supplier_hidden"
+msgstr "У поставщика есть приходы: он не удалён, а скрыт."
+
+msgid "setup_suppliers_hint"
+msgstr "У кого покупаете: продавец на базаре, дистрибьютор напитков..."
+
 msgid "setup_title"
 msgstr "Первоначальная настройка"
+
+msgid "setup_units_hint"
+msgstr "кг, литр, шт, коробка... Внутри количество хранится в граммах/миллилитрах/штуках, без ошибок округления."
+
+msgid "setup_warehouses_hint"
+msgstr "Например: Основной, Кухня, Бар. Блюда без своего склада берут с основного."
 
 msgid "shift_cash_in"
 msgstr "Внести"
@@ -1831,23 +2284,77 @@ msgstr "Продажи"
 msgid "shift_subtotal"
 msgstr "Сумма без скидок"
 
+msgid "soliq_hint"
+msgstr "Включение/выключение отправки в Soliq. Если ресторан не пользуется Soliq, выключено; функция сохранена в программе. ИНН и коды товара (ИКПУ) — обычные настройки: они в «Данных ресторана» выше и в блюде в меню, без PIN-кода."
+
+msgid "soliq_off"
+msgstr "Выключено: ресторан не использует"
+
+msgid "soliq_on"
+msgstr "Включено"
+
+msgid "soliq_open"
+msgstr "Открыть очередь Soliq"
+
+msgid "soliq_title"
+msgstr "Soliq (фискальная касса)"
+
 msgid "status_active"
 msgstr "Активен"
 
 msgid "status_inactive"
 msgstr "Отключён"
 
+msgid "stock_all_categories"
+msgstr "Все категории"
+
+msgid "stock_all_kinds"
+msgstr "Все типы"
+
+msgid "stock_all_warehouses"
+msgstr "Все склады"
+
+msgid "stock_arrivals"
+msgstr "Приходы"
+
+msgid "stock_avg_cost"
+msgstr "Средняя себестоимость"
+
 msgid "stock_balance"
 msgstr "Остатки"
+
+msgid "stock_categories"
+msgstr "Категории"
+
+msgid "stock_category"
+msgstr "Категория"
 
 msgid "stock_cost"
 msgstr "Цена (за кг/л/шт)"
 
+msgid "stock_count_hint"
+msgstr "Введите фактическое количество после пересчёта: разница запишется сама."
+
+msgid "stock_count_rows"
+msgstr "{0} строк, из них мало: {1}"
+
 msgid "stock_form_new"
-msgstr "Новое сырьё"
+msgstr "Новая позиция"
+
+msgid "stock_group_setup"
+msgstr "СПРАВОЧНИКИ"
+
+msgid "stock_group_work"
+msgstr "РАБОТА"
+
+msgid "stock_hidden"
+msgstr "скрыта"
+
+msgid "stock_hidden_tip"
+msgstr "Скрытая позиция: не видна в списках"
 
 msgid "stock_hint"
-msgstr "Остатки сырья, приход и списание, рецептуры блюд."
+msgstr "Остатки, приходы, сырьё и склады. Тех. карта блюда — в Меню."
 
 msgid "stock_history"
 msgstr "История движений"
@@ -1855,14 +2362,47 @@ msgstr "История движений"
 msgid "stock_ingredients"
 msgstr "Сырьё"
 
+msgid "stock_item_active"
+msgstr "Активна (видна в списках). Если снять галочку, позиция скроется."
+
+msgid "stock_item_facts"
+msgstr "Общий остаток: {0}\\nСредняя себестоимость: {1} / {2}\\nСтоимость на складе: {3}"
+
+msgid "stock_item_hidden_done"
+msgstr "У позиции есть история (приходы, продажи), поэтому она не удалена, а скрыта. Её нет в списках, история и отчёты остаются верными. Вернуть: «Показать скрытые»."
+
+msgid "stock_items"
+msgstr "Сырьё и товары"
+
+msgid "stock_items_count"
+msgstr "{0} позиций; без себестоимости (не было прихода): {1}"
+
+msgid "stock_kind"
+msgstr "Тип"
+
 msgid "stock_low"
 msgstr "Мало"
+
+msgid "stock_low_only"
+msgstr "Только с малым остатком"
 
 msgid "stock_min"
 msgstr "Мин. остаток"
 
+msgid "stock_min_hint"
+msgstr "Если остаток меньше, в списке появится красная отметка."
+
 msgid "stock_new_item"
-msgstr "Новое сырьё"
+msgstr "Новая позиция"
+
+msgid "stock_no_category"
+msgstr "Без категории"
+
+msgid "stock_no_cost"
+msgstr "Нет себестоимости: ещё не было прихода"
+
+msgid "stock_off"
+msgstr "отключён"
 
 msgid "stock_onhand"
 msgstr "Остаток"
@@ -1870,11 +2410,74 @@ msgstr "Остаток"
 msgid "stock_op"
 msgstr "Операция"
 
+msgid "stock_pick_line"
+msgstr "Выберите строку в списке"
+
 msgid "stock_recipes"
 msgstr "Рецептуры"
 
+msgid "stock_search"
+msgstr "Поиск по названию или штрихкоду"
+
+msgid "stock_show_hidden"
+msgstr "Показать скрытые"
+
+msgid "stock_suppliers"
+msgstr "Поставщики"
+
 msgid "stock_unit"
 msgstr "Единица"
+
+msgid "stock_units"
+msgstr "Единицы измерения"
+
+msgid "stock_value"
+msgstr "Стоимость склада"
+
+msgid "stock_warehouse"
+msgstr "Склад"
+
+msgid "stock_warehouses"
+msgstr "Склады"
+
+msgid "stock_waste_hint"
+msgstr "Испорченное, разбитое или выброшенное количество списывается с этого склада."
+
+msgid "tech_add"
+msgstr "Добавить"
+
+msgid "tech_empty"
+msgstr "Тех. карта пуста: при продаже со склада ничего не списывается."
+
+msgid "tech_hint"
+msgstr "Что одна порция берёт со склада. При продаже (оплате) это количество списывается."
+
+msgid "tech_link_ready"
+msgstr "Связать со складом «{0}»: продан 1 — со склада списан 1"
+
+msgid "tech_main_warehouse"
+msgstr "Основной склад"
+
+msgid "tech_missing"
+msgstr "Нет тех. карты: при продаже ничего не списывается"
+
+msgid "tech_pick_item"
+msgstr "+ Выберите сырьё…"
+
+msgid "tech_remove"
+msgstr "Убрать из тех. карты"
+
+msgid "tech_save_first"
+msgstr "Сначала сохраните блюдо, затем заполните тех. карту."
+
+msgid "tech_summary"
+msgstr "Себестоимость: {0} сум · Прибыль: {1} сум · Маржа: {2} %"
+
+msgid "tech_title"
+msgstr "Технологическая карта"
+
+msgid "tech_warehouse"
+msgstr "С какого склада списывать"
 
 msgid "tk_cooking"
 msgstr "Готовится"
@@ -1890,6 +2493,15 @@ msgstr "Заказ откроется, когда добавите первое 
 
 msgid "tk_not_sent"
 msgstr "Не отправлен на кухню"
+
+msgid "unit_base_gram"
+msgstr "Вес (граммы)"
+
+msgid "unit_base_milliliter"
+msgstr "Объём (миллилитры)"
+
+msgid "unit_base_piece"
+msgstr "Штуки"
 
 msgid "unit_gram"
 msgstr "Вес (г/кг)"
@@ -1984,14 +2596,38 @@ msgstr "Этот штрих-код уже у другого блюда."
 msgid "v_cannot_deactivate_self"
 msgstr "Нельзя отключить самого себя."
 
+msgid "v_category_duplicate"
+msgstr "Такая категория уже есть"
+
 msgid "v_category_not_empty"
 msgstr "Сначала удалите блюда этой категории."
+
+msgid "v_combo_duplicate_part"
+msgstr "Одно блюдо не должно повторяться в комбо"
+
+msgid "v_combo_nested"
+msgstr "Нельзя добавлять комбо внутрь комбо"
+
+msgid "v_combo_not_a_combo"
+msgstr "Это обычное блюдо, а не комбо"
+
+msgid "v_combo_part_inactive"
+msgstr "Одно из блюд комбо скрыто в меню. Верните его или измените состав комбо"
+
+msgid "v_combo_quantity"
+msgstr "Количество блюда — от 1 до 20"
+
+msgid "v_combo_too_small"
+msgstr "В комбо должно быть минимум две порции"
 
 msgid "v_courier_required"
 msgstr "Сначала назначьте курьера."
 
 msgid "v_discount_range"
 msgstr "Скидка должна быть от 0 до 100."
+
+msgid "v_dish_in_combo"
+msgstr "Это блюдо входит в комбо. Сначала уберите его из комбо"
 
 msgid "v_dish_inactive"
 msgstr "Этого блюда нет в меню."
@@ -2011,8 +2647,14 @@ msgstr "Код ИКПУ должен состоять ровно из 17 циф�
 msgid "v_ingredient_duplicate"
 msgstr "Такое сырьё уже есть."
 
-msgid "v_ingredient_in_use"
-msgstr "Сырьё используется в рецептах или движениях, удалить нельзя."
+msgid "v_ingredient_duplicate_hidden"
+msgstr "Позиция с таким названием уже есть, но она СКРЫТА. Включите «Показать скрытые» и сделайте её снова активной, либо дайте другое название."
+
+msgid "v_ingredient_in_draft"
+msgstr "Эта позиция есть в неоформленном приходе (черновике). Сначала уберите её из черновика или удалите черновик."
+
+msgid "v_ingredient_in_recipe"
+msgstr "Эта позиция используется в технологической карте блюда. Сначала уберите её в Меню > блюдо > Технологическая карта, затем удалите."
 
 msgid "v_last_owner"
 msgstr "Нельзя отключить или понизить последнего владельца."
@@ -2023,8 +2665,29 @@ msgstr "Уже отправлено на кухню, нужно разрешен
 msgid "v_logo_too_big"
 msgstr "Фото слишком большое. Выберите поменьше."
 
+msgid "v_master_pin_format"
+msgstr "PIN-код должен состоять ровно из 8 цифр."
+
+msgid "v_master_pin_locked"
+msgstr "Слишком много неверных попыток. Попробуйте через 15 минут."
+
+msgid "v_master_pin_mismatch"
+msgstr "Новый PIN-код введён дважды по-разному."
+
+msgid "v_master_pin_not_set"
+msgstr "PIN-код разработчика ещё не установлен. Сначала установите его в «Защищённой зоне»."
+
+msgid "v_master_pin_simple"
+msgstr "Слишком простой код (как 11111111 или 12345678). Выберите другой."
+
+msgid "v_master_pin_wrong"
+msgstr "Неверный PIN-код."
+
 msgid "v_name_required"
 msgstr "Введите название."
+
+msgid "v_name_too_long"
+msgstr "Слишком длинное название (до 80 символов)"
 
 msgid "v_names_required"
 msgstr "Введите названия на узбекском и русском."
@@ -2110,17 +2773,35 @@ msgstr "Принтер не выбран."
 msgid "v_printer_target_required"
 msgstr "Выберите тип подключения и укажите IP-адрес или имя принтера."
 
+msgid "v_priority_range"
+msgstr "Приоритет должен быть от 0 до 9999"
+
 msgid "v_quantity_invalid"
 msgstr "Неверное количество."
 
 msgid "v_reason_required"
 msgstr "Укажите причину."
 
+msgid "v_receipt_changed"
+msgstr "Этот приход изменили на другом компьютере. Откройте заново."
+
+msgid "v_receipt_duplicate_line"
+msgstr "Один товар записан дважды: укажите количество в одной строке"
+
+msgid "v_receipt_empty"
+msgstr "В приходе нет ни одного товара"
+
+msgid "v_receipt_not_draft"
+msgstr "Этот приход уже оприходован или отменён"
+
+msgid "v_receipt_not_posted"
+msgstr "Отменить можно только оприходованный приход"
+
 msgid "v_receipt_text_long"
 msgstr "Текст слишком длинный (до 500 символов)."
 
-msgid "v_reset_owner_pin"
-msgstr "Это не PIN-код владельца."
+msgid "v_receipt_too_many_lines"
+msgstr "В одном приходе не больше 300 строк"
 
 msgid "v_reset_word"
 msgstr "Неверное слово подтверждения: напишите ОЧИСТИТЬ (или TOZALASH)."
@@ -2137,6 +2818,9 @@ msgstr "Количество мест от 1 до 50."
 msgid "v_shift_already_open"
 msgstr "Смена уже открыта."
 
+msgid "v_supplier_duplicate"
+msgstr "Такой поставщик уже есть"
+
 msgid "v_system_role_locked"
 msgstr "Встроенную роль нельзя удалить или переименовать."
 
@@ -2149,8 +2833,23 @@ msgstr "У стола есть история заказов, удалить н�
 msgid "v_tin_invalid"
 msgstr "ИНН должен состоять из 9 цифр."
 
+msgid "v_unit_duplicate"
+msgstr "Такая единица уже есть"
+
+msgid "v_unit_factor"
+msgstr "Значение должно быть числом больше 0"
+
+msgid "v_unit_in_use"
+msgstr "Единица используется: можно менять только название"
+
 msgid "v_unit_locked"
 msgstr "Есть движения, единицу менять нельзя."
+
+msgid "v_unit_mismatch"
+msgstr "Единица не подходит этому товару (например, штуки нельзя в кг)"
+
+msgid "v_unit_missing"
+msgstr "Выберите единицу измерения"
 
 msgid "v_update_file_invalid"
 msgstr "Это не установщик SwedPos, или версия не определена."
@@ -2163,6 +2862,18 @@ msgstr "Эта версия не новее той, что на сервере."
 
 msgid "v_vat_invalid"
 msgstr "НДС должен быть от 0 до 100."
+
+msgid "v_warehouse_duplicate"
+msgstr "Склад с таким названием уже есть"
+
+msgid "v_warehouse_in_use"
+msgstr "Склад используется: удалить нельзя, только снимите «Активен»"
+
+msgid "v_warehouse_main_needed"
+msgstr "Основной склад нужен всегда: сначала сделайте основным другой"
+
+msgid "v_warehouse_required"
+msgstr "Выберите склад (активный)"
 
 msgid "web_admin"
 msgstr "Управление"
@@ -2223,3 +2934,9 @@ msgstr "SwedPos Cloud"
 
 msgid "working"
 msgstr "Выполняется..."
+
+msgid "zone_hint"
+msgstr "Эти действия выполняются только с PIN-кодом разработчика (8 цифр): включение/выключение Soliq, начать с нуля, создание и восстановление копии, обновление, SwedPos Cloud. При нажатии на кнопку программа сама спросит PIN-код. Если нужно — позвоните разработчику."
+
+msgid "zone_title"
+msgstr "Защищённая зона"

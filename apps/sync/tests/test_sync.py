@@ -103,6 +103,11 @@ class PagesTests(TestCase):
                     self.assertEqual(response.status_code, 200)
             response = self.client.get(f"/r/{self.restaurant.pk}/overview/{week}")
             self.assertContains(response, "1 577 000")   # the week's revenue, same as the desktop
+        stock = self.client.get(f"/r/{self.restaurant.pk}/stock/{week}")
+        for text in ("Distributor", "Cola 0.5", "Bar"):          # purchases by supplier / by item, value by warehouse
+            self.assertContains(stock, text)
+        self.assertNotContains(stock, "Eski mahsulot")           # the hidden item is not shown
+        self.assertEqual(self.client.get(f"/r/{self.restaurant.pk}/stock/export/{week}").status_code, 200)
         export = self.client.get(f"/r/{self.restaurant.pk}/waiters/export/{week}")
         self.assertEqual(export["Content-Type"], "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
         waiter = m.Staff.objects.get(restaurant=self.restaurant, full_name="Aziz").sid
@@ -122,3 +127,40 @@ class PagesTests(TestCase):
         response = self.client.get("/lang/ru/?next=https://evil.example/")
         self.assertRedirects(response, "/", fetch_redirect_response=False)
         self.assertEqual(response.cookies[settings.LANGUAGE_COOKIE_NAME].value, "ru")
+
+
+class ReceiptSyncTests(TestCase):
+    """An arrival is sent when it is posted and again when it is cancelled; a cancelled one no longer counts as a purchase."""
+
+    def setUp(self):
+        self.restaurant = Restaurant(name="Marokand")
+        self.key = self.restaurant.renew_key()
+        self.restaurant.save()
+
+    def send(self, receipts):
+        import json
+        body = {"Protocol": 1, "AppVersion": "1.4.15", "Receipts": receipts, "Reference": {
+            "Ingredients": [{"Id": 1, "Name": "Rice", "Unit": 1, "QuantityOnHand": 1000, "MinQuantity": 0, "CostPerUnit": 10}],
+            "Warehouses": [{"Id": 1, "Name": "Main", "IsMain": True}], "Suppliers": [{"Id": 1, "Name": "Bozor"}]}}
+        response = self.client.post("/api/sync", data=json.dumps(body), content_type="application/json", HTTP_X_SWEDPOS_KEY=self.key)
+        self.assertEqual(response.status_code, 200, response.content)
+
+    def receipt(self, status):
+        return {"Id": 7, "Date": "2026-11-03T05:00:00Z", "WarehouseId": 1, "SupplierId": 1, "Status": status,
+                "PostedAt": "2026-11-03T05:00:01Z", "CancelledAt": "2026-11-03T08:00:00Z" if status == 2 else None,
+                "Lines": [{"Id": 11, "IngredientId": 1, "Quantity": 1000, "Total": 12000}]}
+
+    def test_cancelling_an_arrival_removes_it_from_the_purchases(self):
+        from datetime import date
+        from apps.analytics.services import Analytics, Filter
+        f = Filter(date(2026, 11, 1), date(2026, 11, 7), None, None, None)
+        self.send([self.receipt(1)])
+        a = Analytics(self.restaurant)
+        self.assertEqual(a.purchases(f)["total"], 12000)
+        self.assertEqual(a.purchases(f)["by_supplier"][0]["supplier"], "Bozor")
+
+        self.send([self.receipt(2)])                       # the same arrival, now cancelled: stored in place, lines not doubled
+        self.assertEqual(m.StockReceipt.objects.filter(restaurant=self.restaurant).count(), 1)
+        self.assertEqual(m.StockReceiptLine.objects.filter(restaurant=self.restaurant).count(), 1)
+        self.assertEqual(a.purchases(f)["total"], 0)
+        self.assertEqual(a.purchases(f)["arrivals"], 0)

@@ -26,6 +26,8 @@ Login with phone + password (owners/managers; SwedPos staff = superusers in `/ad
 **Backups (2026-11-17):** `apps/backups`: /admin/ > Backups > Database backup = frequency (off/daily/weekly/monthly/yearly, default weekly), how many to keep (default 8), **Back up now**, list + download. A daily cron (`manage.py backup_db --if-due`) makes the backup only when due; pg_dump to `~/backups`. 39 tests. Cron line is in the deploy guide, step 13.
 Restaurants on the site: the owner's test PC (rename to "TEST - Zafar PC"); the real Maroqand is created at the restaurant (desktop repo `SwedPos_USB` guide, section 11). Never paste old terminal output back into the SSH window: it re-runs the commands (it emptied `.env` once).
 
+**Purchases and warehouses (2026-11-23, branch `feature/desktop-1.4.14-sync`, not deployed):** the stock page now also shows purchases of the period (tile), value by warehouse, purchases by supplier and by item, and how many dishes have no tech card (`Analytics.purchases` = port of the desktop's `ReportService.PurchasesAsync`; `builder.py` `stock`). New synced data: warehouses, suppliers, stock balances (reference, sent whole), arrivals with lines (`Receipts`, only posted/cancelled, sent again when cancelled), `StockMovement.warehouse_sid/receipt_sid`, `Dish.is_combo`, `Ingredient.is_active/kind`; hidden items are not listed. Migration `sync/0002`: **run `migrate` when deploying**. Golden fixtures regenerated (they now include `purchases`). Needs desktop 1.4.15+ to send arrivals. 40 tests.
+
 ### Next
 1. Set the daily check in the panel Cron (step 13), then Back up now once. Connect the real Maroqand restaurant at the opening.
 2. Admin page for restaurants/accounts instead of Django admin; password reset (SMS via Eskiz.uz).

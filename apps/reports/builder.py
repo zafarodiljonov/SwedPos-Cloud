@@ -441,13 +441,24 @@ class Builder:
             if big and abs(v) >= size:
                 return f"{number(Decimal(v) / size)} {big}"
             return f"{number(v)} {small}".strip()
+        p = self.a.purchases(f)
         t = Table(T("nav_stock")).col(T("recipe_ingredient")).col(T("stock_onhand")).col(T("stock_min")).col(T("an_value"), MONEY).col(T("stock_low"))
         for r in sorted(s["stock"], key=lambda r: (not r["is_low"], r["name"])):
             t.row(r["name"], qty(r["on_hand"], r["unit"]), qty(r["min"], r["unit"]), round(r["value"]), "!" if r["is_low"] else "")
+        bought = Table(T("an_purchases_by_item")).col(T("f_name")).col(T("arrival_qty")).col(T("arrival_line_total"), MONEY)
+        for x in p["by_item"]:
+            bought.row(x["name"], qty(x["quantity"], x["unit"]), round(x["total"]))
+        no_supplier = T("arrival_no_supplier")
         return [
             tiles(tile(T("report_stock_value"), money(s["stock_value"]), note=T("an_now"), accent=True),
+                  tile(T("an_purchases"), money(p["total"]), note=T("an_purchases_note").format(p["arrivals"])),
+                  tile(T("op_waste"), money(s["waste_cost"]), note=T("an_in_period")),
                   tile(T("stock_low"), money(sum(1 for r in s["stock"] if r["is_low"])), note=T("an_low_note")),
-                  tile(T("op_waste"), money(s["waste_cost"]), note=T("an_in_period"))),
+                  tile(T("an_no_tech_card"), money(p["dishes_without_tech_card"]), note=T("an_no_tech_card_note"))),
+            columns(card(T("an_value_by_warehouse"), bars([(w["warehouse"], w["value"], money(w["value"])) for w in p["warehouses"]][:8])),
+                    card(T("an_purchases_by_supplier"), bars([((x["supplier"] or no_supplier) + f" · {x['arrivals']}", x["total"], money(x["total"]))
+                                                             for x in p["by_supplier"]][:8]))),
+            card(T("an_purchases_by_item"), table_block(self.keep(bought))),
             card(T("nav_stock"), table_block(self.keep(t))),
         ]
 

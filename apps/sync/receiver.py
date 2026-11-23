@@ -109,8 +109,23 @@ def apply_batch(restaurant, data: dict) -> int:
                       created_at=_dt(p["CreatedAt"]), shift_sid=p.get("ShiftId"))
             for o in orders for p in o.get("Payments") or []], batch_size=1000)
 
+    # An arrival comes with all its lines: replace what was stored.
+    receipts = data.get("Receipts") or []
+    if receipts:
+        rows = [dict(sid=r["Id"], date=_dt(r["Date"]), warehouse_sid=r["WarehouseId"], supplier_sid=r.get("SupplierId"),
+                     invoice=r.get("Invoice"), status=r["Status"], posted_at=_dt(r.get("PostedAt")), cancelled_at=_dt(r.get("CancelledAt")))
+                for r in receipts]
+        _upsert(m.StockReceipt, restaurant, rows, _fields(rows))
+        ids = dict(m.StockReceipt.objects.filter(restaurant=restaurant, sid__in=[r["Id"] for r in receipts]).values_list("sid", "id"))
+        m.StockReceiptLine.objects.filter(restaurant=restaurant, receipt_id__in=ids.values()).delete()
+        m.StockReceiptLine.objects.bulk_create([
+            m.StockReceiptLine(restaurant=restaurant, sid=l["Id"], receipt_id=ids[r["Id"]], ingredient_sid=l["IngredientId"],
+                               quantity=_d(l["Quantity"]), total=_d(l["Total"]))
+            for r in receipts for l in r.get("Lines") or []], batch_size=1000)
+
     stock = [dict(sid=s["Id"], ingredient_sid=s["IngredientId"], quantity=_d(s["Quantity"]), type=s["Type"],
-                  unit_cost=_d(s.get("UnitCost")), created_at=_dt(s["CreatedAt"]), order_sid=s.get("OrderId"))
+                  unit_cost=_d(s.get("UnitCost")), created_at=_dt(s["CreatedAt"]), order_sid=s.get("OrderId"),
+                  warehouse_sid=s.get("WarehouseId", 0), receipt_sid=s.get("ReceiptId"))
              for s in data.get("StockMovements") or []]
     _upsert(m.StockMovement, restaurant, stock, _fields(stock))
     cash = [dict(sid=c["Id"], shift_sid=c["ShiftId"], amount=_d(c["Amount"]), created_at=_dt(c["CreatedAt"]))
@@ -131,8 +146,8 @@ def wipe(restaurant, everything=False):
     "sales": orders, payments, shifts, cash/stock history, kitchen notices.
     "all": also menu, recipes, ingredients, customers and staff (the restaurant sends the remaining owners,
     halls and tables again right after, because its cursor starts over)."""
-    sales = (m.KitchenNotice, m.Payment, m.OrderLine, m.StockMovement, m.CashMovement, m.Order, m.Shift)
-    more = (m.Customer, m.RecipeLine, m.Dish, m.Category, m.Ingredient, m.Staff) if everything else ()
+    sales = (m.KitchenNotice, m.Payment, m.OrderLine, m.StockReceiptLine, m.StockReceipt, m.StockMovement, m.CashMovement, m.Order, m.Shift)
+    more = (m.Customer, m.RecipeLine, m.StockBalance, m.Supplier, m.Dish, m.Category, m.Ingredient, m.Staff) if everything else ()
     for model in sales + more:
         model.objects.filter(restaurant=restaurant).delete()
 
@@ -150,13 +165,28 @@ def _apply_reference(restaurant, ref):
     categories = [dict(sid=c["Id"], name_uz=c.get("NameUz", ""), name_ru=c.get("NameRu", ""), sort_order=c.get("SortOrder", 0))
                   for c in ref.get("Categories") or []]
     dishes = [dict(sid=d["Id"], category_sid=d["CategoryId"], name_uz=d.get("NameUz", ""), name_ru=d.get("NameRu", ""),
-                   price=_d(d.get("Price")), is_active=d.get("IsActive", True)) for d in ref.get("Dishes") or []]
+                   price=_d(d.get("Price")), is_active=d.get("IsActive", True), is_combo=d.get("IsCombo", False))
+              for d in ref.get("Dishes") or []]
     ingredients = [dict(sid=i["Id"], name=i["Name"], unit=i.get("Unit", 0), quantity_on_hand=_d(i.get("QuantityOnHand")),
-                        min_quantity=_d(i.get("MinQuantity")), cost_per_unit=_d(i.get("CostPerUnit")))
+                        min_quantity=_d(i.get("MinQuantity")), cost_per_unit=_d(i.get("CostPerUnit")),
+                        is_active=i.get("IsActive", True), kind=i.get("Kind", 0))
                    for i in ref.get("Ingredients") or []]
+    warehouses = [dict(sid=w["Id"], name=w.get("Name", ""), is_main=w.get("IsMain", False), is_active=w.get("IsActive", True))
+                  for w in ref.get("Warehouses") or []]
+    suppliers = [dict(sid=s["Id"], name=s.get("Name", ""), is_active=s.get("IsActive", True)) for s in ref.get("Suppliers") or []]
     for model, rows in ((m.Role, roles), (m.Staff, staff), (m.Hall, halls), (m.DiningTable, tables),
-                        (m.Category, categories), (m.Dish, dishes), (m.Ingredient, ingredients)):
+                        (m.Category, categories), (m.Dish, dishes), (m.Ingredient, ingredients),
+                        (m.Warehouse, warehouses), (m.Supplier, suppliers)):
         _upsert(model, restaurant, rows, _fields(rows))
+
+    # How much lies where is sent whole: replace it.
+    m.StockBalance.objects.filter(restaurant=restaurant).delete()
+    m.StockBalance.objects.bulk_create([
+        m.StockBalance(restaurant=restaurant, warehouse_sid=b["WarehouseId"], ingredient_sid=b["IngredientId"], quantity=_d(b["Quantity"]))
+        for b in ref.get("StockBalances") or []])
+    # Warehouses and suppliers deleted in the restaurant (only possible while unused) go here too.
+    m.Warehouse.objects.filter(restaurant=restaurant).exclude(sid__in={w["sid"] for w in warehouses}).delete()
+    m.Supplier.objects.filter(restaurant=restaurant).exclude(sid__in={s["sid"] for s in suppliers}).delete()
 
     # Recipes are sent whole: replace them.
     m.RecipeLine.objects.filter(restaurant=restaurant).delete()

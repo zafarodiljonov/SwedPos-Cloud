@@ -98,6 +98,7 @@ class GoldenTests(TestCase):
                 self.check(f"{name}.control", block["control"], a.control(f))
                 stock = {k: block["stock"][k] for k in ("Stock", "WasteCost", "StockValue")}
                 self.check(f"{name}.stock", stock, a.stock(f))
+                self.check(f"{name}.purchases", block["purchases"], a.purchases(f))
 
     def test_payroll_matches_the_desktop(self):
         a = Analytics(self.restaurant)

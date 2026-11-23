@@ -634,13 +634,55 @@ class Analytics:
     def stock(self, f: Filter) -> dict:
         start, end = f.window()
         rows = []
-        for i in m.Ingredient.objects.filter(restaurant=self.r).order_by("name"):
+        for i in m.Ingredient.objects.filter(restaurant=self.r, is_active=True).order_by("name"):
             rows.append({"name": i.name, "unit": m.Unit(i.unit).label, "on_hand": i.quantity_on_hand, "min": i.min_quantity,
                          "cost_per_unit": i.cost_per_unit, "value": max(i.quantity_on_hand, ZERO) * i.cost_per_unit,
                          "is_low": i.quantity_on_hand <= i.min_quantity})
         waste = sum((-s.quantity * s.unit_cost for s in m.StockMovement.objects.filter(
             restaurant=self.r, type=m.StockMovementType.WASTE, created_at__gte=start, created_at__lt=end)), ZERO)
         return {"stock": rows, "waste_cost": rnd(waste, 0), "stock_value": sum((r["value"] for r in rows), ZERO)}
+
+    def purchases(self, f: Filter) -> dict:
+        """What was bought in the period (posted arrivals only; cancelled and draft ones do not count), by supplier and by item,
+        plus the stock value of each warehouse now and how many normal dishes have no tech card. Port of ReportService.PurchasesAsync."""
+        start, end = f.window()
+        receipts = list(m.StockReceipt.objects.filter(restaurant=self.r, status=m.ReceiptStatus.POSTED, date__gte=start, date__lt=end))
+        lines = defaultdict(list)
+        for l in m.StockReceiptLine.objects.filter(receipt_id__in=[r.id for r in receipts]):
+            lines[l.receipt_id].append(l)
+        suppliers = {s.sid: s.name for s in m.Supplier.objects.filter(restaurant=self.r)}
+        items = {i.sid: i for i in m.Ingredient.objects.filter(restaurant=self.r)}
+
+        by_supplier = defaultdict(lambda: [0, ZERO])
+        by_item = defaultdict(lambda: [ZERO, ZERO])
+        total = ZERO
+        for r in receipts:
+            amount = sum((l.total for l in lines[r.id]), ZERO)
+            total += amount
+            row = by_supplier[suppliers.get(r.supplier_sid, "") if r.supplier_sid is not None else ""]
+            row[0] += 1
+            row[1] += amount
+            for l in lines[r.id]:
+                by_item[l.ingredient_sid][0] += l.quantity
+                by_item[l.ingredient_sid][1] += l.total
+        supplier_rows = sorted(({"supplier": name, "arrivals": n, "total": t} for name, (n, t) in by_supplier.items()),
+                               key=lambda x: (-x["total"], x["supplier"]))
+        item_rows = sorted(({"name": items[sid].name, "unit": m.Unit(items[sid].unit).label, "quantity": q, "total": t}
+                            for sid, (q, t) in by_item.items() if sid in items), key=lambda x: (-x["total"], x["name"]))
+
+        balances = defaultdict(list)
+        for b in m.StockBalance.objects.filter(restaurant=self.r):
+            if b.ingredient_sid in items:
+                balances[b.warehouse_sid].append((b.quantity, items[b.ingredient_sid]))
+        warehouses = sorted(({"warehouse": w.name,
+                              "value": rnd(sum((max(q, ZERO) * i.cost_per_unit for q, i in balances[w.sid]), ZERO), 0),
+                              "low_items": sum(1 for q, i in balances[w.sid] if q <= i.min_quantity and i.min_quantity > 0)}
+                             for w in m.Warehouse.objects.filter(restaurant=self.r)), key=lambda x: (-x["value"], x["warehouse"]))
+
+        with_recipe = set(m.RecipeLine.objects.filter(restaurant=self.r).values_list("dish_sid", flat=True))
+        no_card = sum(1 for d in m.Dish.objects.filter(restaurant=self.r, is_active=True, is_combo=False) if d.sid not in with_recipe)
+        return {"total": total, "arrivals": len(receipts), "by_supplier": supplier_rows, "by_item": item_rows,
+                "warehouses": warehouses, "dishes_without_tech_card": no_card}
 
 
 def abc(items) -> dict:

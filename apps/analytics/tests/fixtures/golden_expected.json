@@ -43,14 +43,14 @@
           "ChangePercent": 99.6
         },
         "Profit": {
-          "Value": 1385000,
-          "Previous": 117000,
-          "ChangePercent": 1083.8
+          "Value": 1484292,
+          "Previous": 121137,
+          "ChangePercent": 1125.3
         },
         "MarginPercent": {
-          "Value": 87.8,
-          "Previous": 93.6,
-          "ChangePercent": -6.2
+          "Value": 94.1,
+          "Previous": 96.9,
+          "ChangePercent": -2.9
         },
         "Discounts": {
           "Value": 18000,
@@ -84,49 +84,49 @@
           "Start": "2026-11-02",
           "Orders": 3,
           "Revenue": 220500,
-          "Profit": 188500,
+          "Profit": 205049,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-03",
           "Orders": 3,
           "Revenue": 185000,
-          "Profit": 169000,
+          "Profit": 177274,
           "PreviousRevenue": 45000
         },
         {
           "Start": "2026-11-04",
           "Orders": 4,
           "Revenue": 295500,
-          "Profit": 255500,
+          "Profit": 276186,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-05",
           "Orders": 2,
           "Revenue": 180000,
-          "Profit": 164000,
+          "Profit": 172274,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-06",
           "Orders": 4,
           "Revenue": 265500,
-          "Profit": 233500,
+          "Profit": 250049,
           "PreviousRevenue": 25000
         },
         {
           "Start": "2026-11-07",
           "Orders": 2,
           "Revenue": 180000,
-          "Profit": 164000,
+          "Profit": 172274,
           "PreviousRevenue": 55000
         },
         {
           "Start": "2026-11-08",
           "Orders": 4,
           "Revenue": 250500,
-          "Profit": 210500,
+          "Profit": 231186,
           "PreviousRevenue": 0
         }
       ],
@@ -522,7 +522,7 @@
           "Cash": 150000,
           "Card": 40500,
           "Transfer": 30000,
-          "Profit": 188500
+          "Profit": 205049
         },
         {
           "Start": "2026-11-03",
@@ -534,7 +534,7 @@
           "Cash": 155000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 169000
+          "Profit": 177274
         },
         {
           "Start": "2026-11-04",
@@ -546,7 +546,7 @@
           "Cash": 150000,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 255500
+          "Profit": 276186
         },
         {
           "Start": "2026-11-05",
@@ -558,7 +558,7 @@
           "Cash": 150000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 164000
+          "Profit": 172274
         },
         {
           "Start": "2026-11-06",
@@ -570,7 +570,7 @@
           "Cash": 150000,
           "Card": 85500,
           "Transfer": 30000,
-          "Profit": 233500
+          "Profit": 250049
         },
         {
           "Start": "2026-11-07",
@@ -582,7 +582,7 @@
           "Cash": 150000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 164000
+          "Profit": 172274
         },
         {
           "Start": "2026-11-08",
@@ -594,7 +594,7 @@
           "Cash": 150000,
           "Card": 70500,
           "Transfer": 30000,
-          "Profit": 210500
+          "Profit": 231186
         }
       ],
       "Monthly": [
@@ -608,7 +608,7 @@
           "Cash": 1055000,
           "Card": 237000,
           "Transfer": 285000,
-          "Profit": 1385000
+          "Profit": 1484292
         }
       ]
     },
@@ -926,13 +926,13 @@
           "CategoryRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 24,
           "Revenue": 464000,
-          "Cost": 192000,
+          "Cost": 92708,
           "SharePercent": 29.8,
           "ByRevenue": "A",
           "ByProfit": "A",
           "AveragePrepMinutes": 13,
-          "Profit": 272000,
-          "MarginPercent": 58.6
+          "Profit": 371292,
+          "MarginPercent": 80.0
         },
         {
           "DishId": 3,
@@ -969,12 +969,27 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 24,
           "Revenue": 464000,
-          "Cost": 192000,
+          "Cost": 92708,
           "SharePercent": 29.8,
-          "Profit": 272000
+          "Profit": 371292
         }
       ],
-      "NotSold": [],
+      "NotSold": [
+        {
+          "DishId": 4,
+          "NameUz": "Cola",
+          "NameRu": "\u041A\u043E\u043B\u0430",
+          "Quantity": 0,
+          "Revenue": 0
+        },
+        {
+          "DishId": 5,
+          "NameUz": "Osh \u002B choy",
+          "NameRu": "\u041F\u043B\u043E\u0432 \u002B \u0447\u0430\u0439",
+          "Quantity": 0,
+          "Revenue": 0
+        }
+      ],
       "AveragePrepMinutes": 13.1
     },
     "customers": {
@@ -1104,8 +1119,8 @@
       "Cash": 1055000,
       "Card": 237000,
       "Transfer": 285000,
-      "CostOfGoods": 192000,
-      "Profit": 1385000,
+      "CostOfGoods": 92708,
+      "Profit": 1484292,
       "Daily": [
         {
           "Date": "2026-11-02",
@@ -1157,8 +1172,8 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442",
           "Quantity": 24,
           "Revenue": 464000,
-          "Cost": 192000,
-          "Profit": 272000
+          "Cost": 92708,
+          "Profit": 371292
         },
         {
           "NameUz": "Choy",
@@ -1233,18 +1248,70 @@
       "WasteCost": 4000,
       "Stock": [
         {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "OnHand": 48,
+          "Min": 24,
+          "CostPerUnit": 7000,
+          "Value": 336000,
+          "IsLow": false
+        },
+        {
           "Name": "Sabzavot",
           "Unit": "Gram",
-          "OnHand": 4900,
+          "OnHand": 32900,
           "Min": 2000,
-          "CostPerUnit": 40,
-          "Value": 196000,
+          "CostPerUnit": 19.3141,
+          "Value": 635433.8900,
           "IsLow": false
         }
       ],
       "AverageCheck": 71682,
-      "MarginPercent": 87.8,
-      "StockValue": 196000
+      "MarginPercent": 94.1,
+      "StockValue": 971433.8900
+    },
+    "purchases": {
+      "Total": 576000,
+      "Arrivals": 2,
+      "BySupplier": [
+        {
+          "Supplier": "Distributor",
+          "Arrivals": 1,
+          "Total": 336000
+        },
+        {
+          "Supplier": "Bozor",
+          "Arrivals": 1,
+          "Total": 240000
+        }
+      ],
+      "ByItem": [
+        {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "Quantity": 48,
+          "Total": 336000
+        },
+        {
+          "Name": "Sabzavot",
+          "Unit": "Gram",
+          "Quantity": 20000,
+          "Total": 240000
+        }
+      ],
+      "Warehouses": [
+        {
+          "Warehouse": "Asosiy ombor",
+          "Value": 640434,
+          "LowItems": 0
+        },
+        {
+          "Warehouse": "Bar",
+          "Value": 336000,
+          "LowItems": 0
+        }
+      ],
+      "DishesWithoutTechCard": 2
     }
   },
   "week_vip": {
@@ -1291,14 +1358,14 @@
           "ChangePercent": 40.0
         },
         "Profit": {
-          "Value": 434000,
-          "Previous": 17000,
-          "ChangePercent": 2452.9
+          "Value": 462960,
+          "Previous": 21137,
+          "ChangePercent": 2090.3
         },
         "MarginPercent": {
-          "Value": 88.6,
-          "Previous": 68.0,
-          "ChangePercent": 30.3
+          "Value": 94.5,
+          "Previous": 84.5,
+          "ChangePercent": 11.8
         },
         "Discounts": {
           "Value": 0,
@@ -1332,49 +1399,49 @@
           "Start": "2026-11-02",
           "Orders": 1,
           "Revenue": 70000,
-          "Profit": 62000,
+          "Profit": 66137,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-03",
           "Orders": 1,
           "Revenue": 70000,
-          "Profit": 62000,
+          "Profit": 66137,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-04",
           "Orders": 1,
           "Revenue": 70000,
-          "Profit": 62000,
+          "Profit": 66137,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-05",
           "Orders": 1,
           "Revenue": 70000,
-          "Profit": 62000,
+          "Profit": 66137,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-06",
           "Orders": 1,
           "Revenue": 70000,
-          "Profit": 62000,
+          "Profit": 66137,
           "PreviousRevenue": 25000
         },
         {
           "Start": "2026-11-07",
           "Orders": 1,
           "Revenue": 70000,
-          "Profit": 62000,
+          "Profit": 66137,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-08",
           "Orders": 1,
           "Revenue": 70000,
-          "Profit": 62000,
+          "Profit": 66137,
           "PreviousRevenue": 0
         }
       ],
@@ -1662,7 +1729,7 @@
           "Cash": 40000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 62000
+          "Profit": 66137
         },
         {
           "Start": "2026-11-03",
@@ -1674,7 +1741,7 @@
           "Cash": 40000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 62000
+          "Profit": 66137
         },
         {
           "Start": "2026-11-04",
@@ -1686,7 +1753,7 @@
           "Cash": 40000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 62000
+          "Profit": 66137
         },
         {
           "Start": "2026-11-05",
@@ -1698,7 +1765,7 @@
           "Cash": 40000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 62000
+          "Profit": 66137
         },
         {
           "Start": "2026-11-06",
@@ -1710,7 +1777,7 @@
           "Cash": 40000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 62000
+          "Profit": 66137
         },
         {
           "Start": "2026-11-07",
@@ -1722,7 +1789,7 @@
           "Cash": 40000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 62000
+          "Profit": 66137
         },
         {
           "Start": "2026-11-08",
@@ -1734,7 +1801,7 @@
           "Cash": 40000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 62000
+          "Profit": 66137
         }
       ],
       "Monthly": [
@@ -1748,7 +1815,7 @@
           "Cash": 280000,
           "Card": 0,
           "Transfer": 210000,
-          "Profit": 434000
+          "Profit": 462960
         }
       ]
     },
@@ -1969,13 +2036,13 @@
           "CategoryRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 7,
           "Revenue": 140000,
-          "Cost": 56000,
+          "Cost": 27040,
           "SharePercent": 28.6,
           "ByRevenue": "A",
           "ByProfit": "A",
           "AveragePrepMinutes": 12.4,
-          "Profit": 84000,
-          "MarginPercent": 60.0
+          "Profit": 112960,
+          "MarginPercent": 80.7
         },
         {
           "DishId": 3,
@@ -2012,12 +2079,27 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 7,
           "Revenue": 140000,
-          "Cost": 56000,
+          "Cost": 27040,
           "SharePercent": 28.6,
-          "Profit": 84000
+          "Profit": 112960
         }
       ],
-      "NotSold": [],
+      "NotSold": [
+        {
+          "DishId": 4,
+          "NameUz": "Cola",
+          "NameRu": "\u041A\u043E\u043B\u0430",
+          "Quantity": 0,
+          "Revenue": 0
+        },
+        {
+          "DishId": 5,
+          "NameUz": "Osh \u002B choy",
+          "NameRu": "\u041F\u043B\u043E\u0432 \u002B \u0447\u0430\u0439",
+          "Quantity": 0,
+          "Revenue": 0
+        }
+      ],
       "AveragePrepMinutes": 13.1
     },
     "customers": {
@@ -2075,8 +2157,8 @@
       "Cash": 1055000,
       "Card": 237000,
       "Transfer": 285000,
-      "CostOfGoods": 192000,
-      "Profit": 1385000,
+      "CostOfGoods": 92708,
+      "Profit": 1484292,
       "Daily": [
         {
           "Date": "2026-11-02",
@@ -2128,8 +2210,8 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442",
           "Quantity": 24,
           "Revenue": 464000,
-          "Cost": 192000,
-          "Profit": 272000
+          "Cost": 92708,
+          "Profit": 371292
         },
         {
           "NameUz": "Choy",
@@ -2204,18 +2286,70 @@
       "WasteCost": 4000,
       "Stock": [
         {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "OnHand": 48,
+          "Min": 24,
+          "CostPerUnit": 7000,
+          "Value": 336000,
+          "IsLow": false
+        },
+        {
           "Name": "Sabzavot",
           "Unit": "Gram",
-          "OnHand": 4900,
+          "OnHand": 32900,
           "Min": 2000,
-          "CostPerUnit": 40,
-          "Value": 196000,
+          "CostPerUnit": 19.3141,
+          "Value": 635433.8900,
           "IsLow": false
         }
       ],
       "AverageCheck": 71682,
-      "MarginPercent": 87.8,
-      "StockValue": 196000
+      "MarginPercent": 94.1,
+      "StockValue": 971433.8900
+    },
+    "purchases": {
+      "Total": 576000,
+      "Arrivals": 2,
+      "BySupplier": [
+        {
+          "Supplier": "Distributor",
+          "Arrivals": 1,
+          "Total": 336000
+        },
+        {
+          "Supplier": "Bozor",
+          "Arrivals": 1,
+          "Total": 240000
+        }
+      ],
+      "ByItem": [
+        {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "Quantity": 48,
+          "Total": 336000
+        },
+        {
+          "Name": "Sabzavot",
+          "Unit": "Gram",
+          "Quantity": 20000,
+          "Total": 240000
+        }
+      ],
+      "Warehouses": [
+        {
+          "Warehouse": "Asosiy ombor",
+          "Value": 640434,
+          "LowItems": 0
+        },
+        {
+          "Warehouse": "Bar",
+          "Value": 336000,
+          "LowItems": 0
+        }
+      ],
+      "DishesWithoutTechCard": 2
     }
   },
   "week_aziz": {
@@ -2262,14 +2396,14 @@
           "ChangePercent": null
         },
         "Profit": {
-          "Value": 817000,
+          "Value": 879058,
           "Previous": 45000,
-          "ChangePercent": 1715.6
+          "ChangePercent": 1853.5
         },
         "MarginPercent": {
-          "Value": 87.2,
+          "Value": 93.8,
           "Previous": 100,
-          "ChangePercent": -12.8
+          "ChangePercent": -6.2
         },
         "Discounts": {
           "Value": 18000,
@@ -2303,49 +2437,49 @@
           "Start": "2026-11-02",
           "Orders": 2,
           "Revenue": 150500,
-          "Profit": 126500,
+          "Profit": 138912,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-03",
           "Orders": 2,
           "Revenue": 115000,
-          "Profit": 107000,
+          "Profit": 111137,
           "PreviousRevenue": 45000
         },
         {
           "Start": "2026-11-04",
           "Orders": 2,
           "Revenue": 150500,
-          "Profit": 126500,
+          "Profit": 138912,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-05",
           "Orders": 1,
           "Revenue": 110000,
-          "Profit": 102000,
+          "Profit": 106137,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-06",
           "Orders": 2,
           "Revenue": 150500,
-          "Profit": 126500,
+          "Profit": 138912,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-07",
           "Orders": 1,
           "Revenue": 110000,
-          "Profit": 102000,
+          "Profit": 106137,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-08",
           "Orders": 2,
           "Revenue": 150500,
-          "Profit": 126500,
+          "Profit": 138912,
           "PreviousRevenue": 0
         }
       ],
@@ -2669,7 +2803,7 @@
           "Cash": 110000,
           "Card": 40500,
           "Transfer": 0,
-          "Profit": 126500
+          "Profit": 138912
         },
         {
           "Start": "2026-11-03",
@@ -2681,7 +2815,7 @@
           "Cash": 115000,
           "Card": 0,
           "Transfer": 0,
-          "Profit": 107000
+          "Profit": 111137
         },
         {
           "Start": "2026-11-04",
@@ -2693,7 +2827,7 @@
           "Cash": 110000,
           "Card": 40500,
           "Transfer": 0,
-          "Profit": 126500
+          "Profit": 138912
         },
         {
           "Start": "2026-11-05",
@@ -2705,7 +2839,7 @@
           "Cash": 110000,
           "Card": 0,
           "Transfer": 0,
-          "Profit": 102000
+          "Profit": 106137
         },
         {
           "Start": "2026-11-06",
@@ -2717,7 +2851,7 @@
           "Cash": 110000,
           "Card": 40500,
           "Transfer": 0,
-          "Profit": 126500
+          "Profit": 138912
         },
         {
           "Start": "2026-11-07",
@@ -2729,7 +2863,7 @@
           "Cash": 110000,
           "Card": 0,
           "Transfer": 0,
-          "Profit": 102000
+          "Profit": 106137
         },
         {
           "Start": "2026-11-08",
@@ -2741,7 +2875,7 @@
           "Cash": 110000,
           "Card": 40500,
           "Transfer": 0,
-          "Profit": 126500
+          "Profit": 138912
         }
       ],
       "Monthly": [
@@ -2755,7 +2889,7 @@
           "Cash": 775000,
           "Card": 162000,
           "Transfer": 0,
-          "Profit": 817000
+          "Profit": 879058
         }
       ]
     },
@@ -3058,13 +3192,13 @@
           "CategoryRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 15,
           "Revenue": 284000,
-          "Cost": 120000,
+          "Cost": 57942,
           "SharePercent": 30.3,
           "ByRevenue": "A",
           "ByProfit": "A",
           "AveragePrepMinutes": 13.1,
-          "Profit": 164000,
-          "MarginPercent": 57.7
+          "Profit": 226058,
+          "MarginPercent": 79.6
         },
         {
           "DishId": 3,
@@ -3101,12 +3235,27 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 15,
           "Revenue": 284000,
-          "Cost": 120000,
+          "Cost": 57942,
           "SharePercent": 30.3,
-          "Profit": 164000
+          "Profit": 226058
         }
       ],
-      "NotSold": [],
+      "NotSold": [
+        {
+          "DishId": 4,
+          "NameUz": "Cola",
+          "NameRu": "\u041A\u043E\u043B\u0430",
+          "Quantity": 0,
+          "Revenue": 0
+        },
+        {
+          "DishId": 5,
+          "NameUz": "Osh \u002B choy",
+          "NameRu": "\u041F\u043B\u043E\u0432 \u002B \u0447\u0430\u0439",
+          "Quantity": 0,
+          "Revenue": 0
+        }
+      ],
       "AveragePrepMinutes": 13.1
     },
     "customers": {
@@ -3193,8 +3342,8 @@
       "Cash": 1055000,
       "Card": 237000,
       "Transfer": 285000,
-      "CostOfGoods": 192000,
-      "Profit": 1385000,
+      "CostOfGoods": 92708,
+      "Profit": 1484292,
       "Daily": [
         {
           "Date": "2026-11-02",
@@ -3246,8 +3395,8 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442",
           "Quantity": 24,
           "Revenue": 464000,
-          "Cost": 192000,
-          "Profit": 272000
+          "Cost": 92708,
+          "Profit": 371292
         },
         {
           "NameUz": "Choy",
@@ -3322,18 +3471,70 @@
       "WasteCost": 4000,
       "Stock": [
         {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "OnHand": 48,
+          "Min": 24,
+          "CostPerUnit": 7000,
+          "Value": 336000,
+          "IsLow": false
+        },
+        {
           "Name": "Sabzavot",
           "Unit": "Gram",
-          "OnHand": 4900,
+          "OnHand": 32900,
           "Min": 2000,
-          "CostPerUnit": 40,
-          "Value": 196000,
+          "CostPerUnit": 19.3141,
+          "Value": 635433.8900,
           "IsLow": false
         }
       ],
       "AverageCheck": 71682,
-      "MarginPercent": 87.8,
-      "StockValue": 196000
+      "MarginPercent": 94.1,
+      "StockValue": 971433.8900
+    },
+    "purchases": {
+      "Total": 576000,
+      "Arrivals": 2,
+      "BySupplier": [
+        {
+          "Supplier": "Distributor",
+          "Arrivals": 1,
+          "Total": 336000
+        },
+        {
+          "Supplier": "Bozor",
+          "Arrivals": 1,
+          "Total": 240000
+        }
+      ],
+      "ByItem": [
+        {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "Quantity": 48,
+          "Total": 336000
+        },
+        {
+          "Name": "Sabzavot",
+          "Unit": "Gram",
+          "Quantity": 20000,
+          "Total": 240000
+        }
+      ],
+      "Warehouses": [
+        {
+          "Warehouse": "Asosiy ombor",
+          "Value": 640434,
+          "LowItems": 0
+        },
+        {
+          "Warehouse": "Bar",
+          "Value": 336000,
+          "LowItems": 0
+        }
+      ],
+      "DishesWithoutTechCard": 2
     }
   },
   "week_delivery": {
@@ -3380,14 +3581,14 @@
           "ChangePercent": null
         },
         "Profit": {
-          "Value": 89000,
+          "Value": 97274,
           "Previous": 55000,
-          "ChangePercent": 61.8
+          "ChangePercent": 76.9
         },
         "MarginPercent": {
-          "Value": 84.8,
+          "Value": 92.6,
           "Previous": 100,
-          "ChangePercent": -15.2
+          "ChangePercent": -7.4
         },
         "Discounts": {
           "Value": 0,
@@ -3435,7 +3636,7 @@
           "Start": "2026-11-04",
           "Orders": 1,
           "Revenue": 75000,
-          "Profit": 67000,
+          "Profit": 71137,
           "PreviousRevenue": 0
         },
         {
@@ -3463,7 +3664,7 @@
           "Start": "2026-11-08",
           "Orders": 1,
           "Revenue": 30000,
-          "Profit": 22000,
+          "Profit": 26137,
           "PreviousRevenue": 0
         }
       ],
@@ -3738,7 +3939,7 @@
           "Cash": 0,
           "Card": 0,
           "Transfer": 75000,
-          "Profit": 67000
+          "Profit": 71137
         },
         {
           "Start": "2026-11-05",
@@ -3786,7 +3987,7 @@
           "Cash": 0,
           "Card": 30000,
           "Transfer": 0,
-          "Profit": 22000
+          "Profit": 26137
         }
       ],
       "Monthly": [
@@ -3800,7 +4001,7 @@
           "Cash": 0,
           "Card": 30000,
           "Transfer": 75000,
-          "Profit": 89000
+          "Profit": 97274
         }
       ]
     },
@@ -4057,13 +4258,13 @@
           "CategoryRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 2,
           "Revenue": 40000,
-          "Cost": 16000,
+          "Cost": 7726,
           "SharePercent": 47.1,
           "ByRevenue": "A",
           "ByProfit": "A",
           "AveragePrepMinutes": 14.5,
-          "Profit": 24000,
-          "MarginPercent": 60.0
+          "Profit": 32274,
+          "MarginPercent": 80.7
         }
       ],
       "Categories": [
@@ -4083,9 +4284,9 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 2,
           "Revenue": 40000,
-          "Cost": 16000,
+          "Cost": 7726,
           "SharePercent": 47.1,
-          "Profit": 24000
+          "Profit": 32274
         }
       ],
       "NotSold": [
@@ -4093,6 +4294,20 @@
           "DishId": 3,
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
+          "Quantity": 0,
+          "Revenue": 0
+        },
+        {
+          "DishId": 4,
+          "NameUz": "Cola",
+          "NameRu": "\u041A\u043E\u043B\u0430",
+          "Quantity": 0,
+          "Revenue": 0
+        },
+        {
+          "DishId": 5,
+          "NameUz": "Osh \u002B choy",
+          "NameRu": "\u041F\u043B\u043E\u0432 \u002B \u0447\u0430\u0439",
           "Quantity": 0,
           "Revenue": 0
         }
@@ -4183,8 +4398,8 @@
       "Cash": 1055000,
       "Card": 237000,
       "Transfer": 285000,
-      "CostOfGoods": 192000,
-      "Profit": 1385000,
+      "CostOfGoods": 92708,
+      "Profit": 1484292,
       "Daily": [
         {
           "Date": "2026-11-02",
@@ -4236,8 +4451,8 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442",
           "Quantity": 24,
           "Revenue": 464000,
-          "Cost": 192000,
-          "Profit": 272000
+          "Cost": 92708,
+          "Profit": 371292
         },
         {
           "NameUz": "Choy",
@@ -4312,18 +4527,70 @@
       "WasteCost": 4000,
       "Stock": [
         {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "OnHand": 48,
+          "Min": 24,
+          "CostPerUnit": 7000,
+          "Value": 336000,
+          "IsLow": false
+        },
+        {
           "Name": "Sabzavot",
           "Unit": "Gram",
-          "OnHand": 4900,
+          "OnHand": 32900,
           "Min": 2000,
-          "CostPerUnit": 40,
-          "Value": 196000,
+          "CostPerUnit": 19.3141,
+          "Value": 635433.8900,
           "IsLow": false
         }
       ],
       "AverageCheck": 71682,
-      "MarginPercent": 87.8,
-      "StockValue": 196000
+      "MarginPercent": 94.1,
+      "StockValue": 971433.8900
+    },
+    "purchases": {
+      "Total": 576000,
+      "Arrivals": 2,
+      "BySupplier": [
+        {
+          "Supplier": "Distributor",
+          "Arrivals": 1,
+          "Total": 336000
+        },
+        {
+          "Supplier": "Bozor",
+          "Arrivals": 1,
+          "Total": 240000
+        }
+      ],
+      "ByItem": [
+        {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "Quantity": 48,
+          "Total": 336000
+        },
+        {
+          "Name": "Sabzavot",
+          "Unit": "Gram",
+          "Quantity": 20000,
+          "Total": 240000
+        }
+      ],
+      "Warehouses": [
+        {
+          "Warehouse": "Asosiy ombor",
+          "Value": 640434,
+          "LowItems": 0
+        },
+        {
+          "Warehouse": "Bar",
+          "Value": 336000,
+          "LowItems": 0
+        }
+      ],
+      "DishesWithoutTechCard": 2
     }
   },
   "quarter": {
@@ -4370,12 +4637,12 @@
           "ChangePercent": null
         },
         "Profit": {
-          "Value": 1502000,
+          "Value": 1605430,
           "Previous": 0,
           "ChangePercent": null
         },
         "MarginPercent": {
-          "Value": 88.2,
+          "Value": 94.3,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -4439,14 +4706,14 @@
           "Start": "2026-10-26",
           "Orders": 3,
           "Revenue": 125000,
-          "Profit": 117000,
+          "Profit": 121137,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-02",
           "Orders": 22,
           "Revenue": 1577000,
-          "Profit": 1385000,
+          "Profit": 1484292,
           "PreviousRevenue": 0
         },
         {
@@ -5258,7 +5525,7 @@
           "Cash": 25000,
           "Card": 0,
           "Transfer": 0,
-          "Profit": 17000
+          "Profit": 21137
         },
         {
           "Start": "2026-10-31",
@@ -5294,7 +5561,7 @@
           "Cash": 150000,
           "Card": 40500,
           "Transfer": 30000,
-          "Profit": 188500
+          "Profit": 205049
         },
         {
           "Start": "2026-11-03",
@@ -5306,7 +5573,7 @@
           "Cash": 155000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 169000
+          "Profit": 177274
         },
         {
           "Start": "2026-11-04",
@@ -5318,7 +5585,7 @@
           "Cash": 150000,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 255500
+          "Profit": 276186
         },
         {
           "Start": "2026-11-05",
@@ -5330,7 +5597,7 @@
           "Cash": 150000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 164000
+          "Profit": 172274
         },
         {
           "Start": "2026-11-06",
@@ -5342,7 +5609,7 @@
           "Cash": 150000,
           "Card": 85500,
           "Transfer": 30000,
-          "Profit": 233500
+          "Profit": 250049
         },
         {
           "Start": "2026-11-07",
@@ -5354,7 +5621,7 @@
           "Cash": 150000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 164000
+          "Profit": 172274
         },
         {
           "Start": "2026-11-08",
@@ -5366,7 +5633,7 @@
           "Cash": 150000,
           "Card": 70500,
           "Transfer": 30000,
-          "Profit": 210500
+          "Profit": 231186
         },
         {
           "Start": "2026-11-09",
@@ -6016,7 +6283,7 @@
           "Cash": 125000,
           "Card": 0,
           "Transfer": 0,
-          "Profit": 117000
+          "Profit": 121137
         },
         {
           "Start": "2026-11-01",
@@ -6028,7 +6295,7 @@
           "Cash": 1055000,
           "Card": 237000,
           "Transfer": 285000,
-          "Profit": 1385000
+          "Profit": 1484292
         },
         {
           "Start": "2026-12-01",
@@ -6967,13 +7234,13 @@
           "CategoryRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 25,
           "Revenue": 484000,
-          "Cost": 200000,
+          "Cost": 96570,
           "SharePercent": 28.9,
           "ByRevenue": "A",
           "ByProfit": "A",
           "AveragePrepMinutes": 13.0,
-          "Profit": 284000,
-          "MarginPercent": 58.7
+          "Profit": 387430,
+          "MarginPercent": 80.0
         },
         {
           "DishId": 3,
@@ -7010,12 +7277,27 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 25,
           "Revenue": 484000,
-          "Cost": 200000,
+          "Cost": 96570,
           "SharePercent": 28.9,
-          "Profit": 284000
+          "Profit": 387430
         }
       ],
-      "NotSold": [],
+      "NotSold": [
+        {
+          "DishId": 4,
+          "NameUz": "Cola",
+          "NameRu": "\u041A\u043E\u043B\u0430",
+          "Quantity": 0,
+          "Revenue": 0
+        },
+        {
+          "DishId": 5,
+          "NameUz": "Osh \u002B choy",
+          "NameRu": "\u041F\u043B\u043E\u0432 \u002B \u0447\u0430\u0439",
+          "Quantity": 0,
+          "Revenue": 0
+        }
+      ],
       "AveragePrepMinutes": 13
     },
     "customers": {
@@ -7145,8 +7427,8 @@
       "Cash": 1180000,
       "Card": 237000,
       "Transfer": 285000,
-      "CostOfGoods": 200000,
-      "Profit": 1502000,
+      "CostOfGoods": 96570,
+      "Profit": 1605430,
       "Daily": [
         {
           "Date": "2026-10-01",
@@ -7623,8 +7905,8 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442",
           "Quantity": 25,
           "Revenue": 484000,
-          "Cost": 200000,
-          "Profit": 284000
+          "Cost": 96570,
+          "Profit": 387430
         },
         {
           "NameUz": "Choy",
@@ -7699,18 +7981,70 @@
       "WasteCost": 4000,
       "Stock": [
         {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "OnHand": 48,
+          "Min": 24,
+          "CostPerUnit": 7000,
+          "Value": 336000,
+          "IsLow": false
+        },
+        {
           "Name": "Sabzavot",
           "Unit": "Gram",
-          "OnHand": 4900,
+          "OnHand": 32900,
           "Min": 2000,
-          "CostPerUnit": 40,
-          "Value": 196000,
+          "CostPerUnit": 19.3141,
+          "Value": 635433.8900,
           "IsLow": false
         }
       ],
       "AverageCheck": 68080,
-      "MarginPercent": 88.2,
-      "StockValue": 196000
+      "MarginPercent": 94.3,
+      "StockValue": 971433.8900
+    },
+    "purchases": {
+      "Total": 672000,
+      "Arrivals": 3,
+      "BySupplier": [
+        {
+          "Supplier": "Bozor",
+          "Arrivals": 2,
+          "Total": 336000
+        },
+        {
+          "Supplier": "Distributor",
+          "Arrivals": 1,
+          "Total": 336000
+        }
+      ],
+      "ByItem": [
+        {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "Quantity": 48,
+          "Total": 336000
+        },
+        {
+          "Name": "Sabzavot",
+          "Unit": "Gram",
+          "Quantity": 28000,
+          "Total": 336000
+        }
+      ],
+      "Warehouses": [
+        {
+          "Warehouse": "Asosiy ombor",
+          "Value": 640434,
+          "LowItems": 0
+        },
+        {
+          "Warehouse": "Bar",
+          "Value": 336000,
+          "LowItems": 0
+        }
+      ],
+      "DishesWithoutTechCard": 2
     }
   },
   "year": {
@@ -7757,12 +8091,12 @@
           "ChangePercent": null
         },
         "Profit": {
-          "Value": 1502000,
+          "Value": 1605430,
           "Previous": 0,
           "ChangePercent": null
         },
         "MarginPercent": {
-          "Value": 88.2,
+          "Value": 94.3,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -7861,14 +8195,14 @@
           "Start": "2026-10-01",
           "Orders": 3,
           "Revenue": 125000,
-          "Profit": 117000,
+          "Profit": 121137,
           "PreviousRevenue": 0
         },
         {
           "Start": "2026-11-01",
           "Orders": 22,
           "Revenue": 1577000,
-          "Profit": 1385000,
+          "Profit": 1484292,
           "PreviousRevenue": 0
         },
         {
@@ -11907,7 +12241,7 @@
           "Cash": 25000,
           "Card": 0,
           "Transfer": 0,
-          "Profit": 17000
+          "Profit": 21137
         },
         {
           "Start": "2026-10-31",
@@ -11943,7 +12277,7 @@
           "Cash": 150000,
           "Card": 40500,
           "Transfer": 30000,
-          "Profit": 188500
+          "Profit": 205049
         },
         {
           "Start": "2026-11-03",
@@ -11955,7 +12289,7 @@
           "Cash": 155000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 169000
+          "Profit": 177274
         },
         {
           "Start": "2026-11-04",
@@ -11967,7 +12301,7 @@
           "Cash": 150000,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 255500
+          "Profit": 276186
         },
         {
           "Start": "2026-11-05",
@@ -11979,7 +12313,7 @@
           "Cash": 150000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 164000
+          "Profit": 172274
         },
         {
           "Start": "2026-11-06",
@@ -11991,7 +12325,7 @@
           "Cash": 150000,
           "Card": 85500,
           "Transfer": 30000,
-          "Profit": 233500
+          "Profit": 250049
         },
         {
           "Start": "2026-11-07",
@@ -12003,7 +12337,7 @@
           "Cash": 150000,
           "Card": 0,
           "Transfer": 30000,
-          "Profit": 164000
+          "Profit": 172274
         },
         {
           "Start": "2026-11-08",
@@ -12015,7 +12349,7 @@
           "Cash": 150000,
           "Card": 70500,
           "Transfer": 30000,
-          "Profit": 210500
+          "Profit": 231186
         },
         {
           "Start": "2026-11-09",
@@ -12773,7 +13107,7 @@
           "Cash": 125000,
           "Card": 0,
           "Transfer": 0,
-          "Profit": 117000
+          "Profit": 121137
         },
         {
           "Start": "2026-11-01",
@@ -12785,7 +13119,7 @@
           "Cash": 1055000,
           "Card": 237000,
           "Transfer": 285000,
-          "Profit": 1385000
+          "Profit": 1484292
         },
         {
           "Start": "2026-12-01",
@@ -15698,13 +16032,13 @@
           "CategoryRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 25,
           "Revenue": 484000,
-          "Cost": 200000,
+          "Cost": 96570,
           "SharePercent": 28.9,
           "ByRevenue": "A",
           "ByProfit": "A",
           "AveragePrepMinutes": 13.0,
-          "Profit": 284000,
-          "MarginPercent": 58.7
+          "Profit": 387430,
+          "MarginPercent": 80.0
         },
         {
           "DishId": 3,
@@ -15741,12 +16075,27 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 25,
           "Revenue": 484000,
-          "Cost": 200000,
+          "Cost": 96570,
           "SharePercent": 28.9,
-          "Profit": 284000
+          "Profit": 387430
         }
       ],
-      "NotSold": [],
+      "NotSold": [
+        {
+          "DishId": 4,
+          "NameUz": "Cola",
+          "NameRu": "\u041A\u043E\u043B\u0430",
+          "Quantity": 0,
+          "Revenue": 0
+        },
+        {
+          "DishId": 5,
+          "NameUz": "Osh \u002B choy",
+          "NameRu": "\u041F\u043B\u043E\u0432 \u002B \u0447\u0430\u0439",
+          "Quantity": 0,
+          "Revenue": 0
+        }
+      ],
       "AveragePrepMinutes": 13
     },
     "customers": {
@@ -15876,8 +16225,8 @@
       "Cash": 1180000,
       "Card": 237000,
       "Transfer": 285000,
-      "CostOfGoods": 200000,
-      "Profit": 1502000,
+      "CostOfGoods": 96570,
+      "Profit": 1605430,
       "Daily": [
         {
           "Date": "2026-01-01",
@@ -17719,8 +18068,8 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442",
           "Quantity": 25,
           "Revenue": 484000,
-          "Cost": 200000,
-          "Profit": 284000
+          "Cost": 96570,
+          "Profit": 387430
         },
         {
           "NameUz": "Choy",
@@ -17795,18 +18144,70 @@
       "WasteCost": 4000,
       "Stock": [
         {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "OnHand": 48,
+          "Min": 24,
+          "CostPerUnit": 7000,
+          "Value": 336000,
+          "IsLow": false
+        },
+        {
           "Name": "Sabzavot",
           "Unit": "Gram",
-          "OnHand": 4900,
+          "OnHand": 32900,
           "Min": 2000,
-          "CostPerUnit": 40,
-          "Value": 196000,
+          "CostPerUnit": 19.3141,
+          "Value": 635433.8900,
           "IsLow": false
         }
       ],
       "AverageCheck": 68080,
-      "MarginPercent": 88.2,
-      "StockValue": 196000
+      "MarginPercent": 94.3,
+      "StockValue": 971433.8900
+    },
+    "purchases": {
+      "Total": 672000,
+      "Arrivals": 3,
+      "BySupplier": [
+        {
+          "Supplier": "Bozor",
+          "Arrivals": 2,
+          "Total": 336000
+        },
+        {
+          "Supplier": "Distributor",
+          "Arrivals": 1,
+          "Total": 336000
+        }
+      ],
+      "ByItem": [
+        {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "Quantity": 48,
+          "Total": 336000
+        },
+        {
+          "Name": "Sabzavot",
+          "Unit": "Gram",
+          "Quantity": 28000,
+          "Total": 336000
+        }
+      ],
+      "Warehouses": [
+        {
+          "Warehouse": "Asosiy ombor",
+          "Value": 640434,
+          "LowItems": 0
+        },
+        {
+          "Warehouse": "Bar",
+          "Value": 336000,
+          "LowItems": 0
+        }
+      ],
+      "DishesWithoutTechCard": 2
     }
   },
   "day": {
@@ -17853,14 +18254,14 @@
           "ChangePercent": -4.7
         },
         "Profit": {
-          "Value": 255500,
-          "Previous": 169000,
-          "ChangePercent": 51.2
+          "Value": 276186,
+          "Previous": 177274,
+          "ChangePercent": 55.8
         },
         "MarginPercent": {
-          "Value": 86.5,
-          "Previous": 91.4,
-          "ChangePercent": -5.4
+          "Value": 93.5,
+          "Previous": 95.8,
+          "ChangePercent": -2.4
         },
         "Discounts": {
           "Value": 4500,
@@ -17894,7 +18295,7 @@
           "Start": "2026-11-04",
           "Orders": 4,
           "Revenue": 295500,
-          "Profit": 255500,
+          "Profit": 276186,
           "PreviousRevenue": 185000
         }
       ],
@@ -18176,7 +18577,7 @@
           "Cash": 150000,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 255500
+          "Profit": 276186
         }
       ],
       "Monthly": [
@@ -18190,7 +18591,7 @@
           "Cash": 150000,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 255500
+          "Profit": 276186
         }
       ]
     },
@@ -18436,13 +18837,13 @@
           "CategoryRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 5,
           "Revenue": 96000,
-          "Cost": 40000,
+          "Cost": 19314,
           "SharePercent": 33.6,
           "ByRevenue": "A",
           "ByProfit": "A",
           "AveragePrepMinutes": 13,
-          "Profit": 56000,
-          "MarginPercent": 58.3
+          "Profit": 76686,
+          "MarginPercent": 79.9
         },
         {
           "DishId": 3,
@@ -18479,12 +18880,27 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442\u044B",
           "Quantity": 5,
           "Revenue": 96000,
-          "Cost": 40000,
+          "Cost": 19314,
           "SharePercent": 33.6,
-          "Profit": 56000
+          "Profit": 76686
         }
       ],
-      "NotSold": [],
+      "NotSold": [
+        {
+          "DishId": 4,
+          "NameUz": "Cola",
+          "NameRu": "\u041A\u043E\u043B\u0430",
+          "Quantity": 0,
+          "Revenue": 0
+        },
+        {
+          "DishId": 5,
+          "NameUz": "Osh \u002B choy",
+          "NameRu": "\u041F\u043B\u043E\u0432 \u002B \u0447\u0430\u0439",
+          "Quantity": 0,
+          "Revenue": 0
+        }
+      ],
       "AveragePrepMinutes": 13.1
     },
     "customers": {
@@ -18556,8 +18972,8 @@
       "Cash": 150000,
       "Card": 40500,
       "Transfer": 105000,
-      "CostOfGoods": 40000,
-      "Profit": 255500,
+      "CostOfGoods": 19314,
+      "Profit": 276186,
       "Daily": [
         {
           "Date": "2026-11-04",
@@ -18579,8 +18995,8 @@
           "NameRu": "\u0421\u0430\u043B\u0430\u0442",
           "Quantity": 5,
           "Revenue": 96000,
-          "Cost": 40000,
-          "Profit": 56000
+          "Cost": 19314,
+          "Profit": 76686
         },
         {
           "NameUz": "Choy",
@@ -18635,18 +19051,59 @@
       "WasteCost": 0,
       "Stock": [
         {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "OnHand": 48,
+          "Min": 24,
+          "CostPerUnit": 7000,
+          "Value": 336000,
+          "IsLow": false
+        },
+        {
           "Name": "Sabzavot",
           "Unit": "Gram",
-          "OnHand": 4900,
+          "OnHand": 32900,
           "Min": 2000,
-          "CostPerUnit": 40,
-          "Value": 196000,
+          "CostPerUnit": 19.3141,
+          "Value": 635433.8900,
           "IsLow": false
         }
       ],
       "AverageCheck": 73875,
-      "MarginPercent": 86.5,
-      "StockValue": 196000
+      "MarginPercent": 93.5,
+      "StockValue": 971433.8900
+    },
+    "purchases": {
+      "Total": 336000,
+      "Arrivals": 1,
+      "BySupplier": [
+        {
+          "Supplier": "Distributor",
+          "Arrivals": 1,
+          "Total": 336000
+        }
+      ],
+      "ByItem": [
+        {
+          "Name": "Cola 0.5",
+          "Unit": "Piece",
+          "Quantity": 48,
+          "Total": 336000
+        }
+      ],
+      "Warehouses": [
+        {
+          "Warehouse": "Asosiy ombor",
+          "Value": 640434,
+          "LowItems": 0
+        },
+        {
+          "Warehouse": "Bar",
+          "Value": 336000,
+          "LowItems": 0
+        }
+      ],
+      "DishesWithoutTechCard": 2
     }
   },
   "payroll_2026_11": {
