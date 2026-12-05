@@ -27,7 +27,7 @@ class BranchSwitcherTests(TestCase):
         self.assertEqual(self.client.get(f"/r/{self.c.pk}/overview/").status_code, 404)
 
     def test_switching_keeps_the_period_but_drops_hall_and_waiter(self):
-        page = self.client.get(f"/r/{self.a.pk}/sales/?from=2026-11-01&to=2026-11-07&hall=3&waiter=9")
+        page = self.client.get(f"/r/{self.a.pk}/sales/?from=2026-11-01&to=2026-11-07&month=2026-11-01&hall=3&waiter=9")
         self.assertContains(page, f'href="/r/{self.b.pk}/sales/?from=2026-11-01&amp;to=2026-11-07&amp;month=2026-11-01"')
         self.assertNotContains(page, f'href="/r/{self.b.pk}/sales/?from=2026-11-01&amp;to=2026-11-07&amp;hall')
         self.assertNotContains(page, f'href="/r/{self.b.pk}/sales/?from=2026-11-01&amp;to=2026-11-07&amp;waiter')

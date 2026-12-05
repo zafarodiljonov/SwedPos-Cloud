@@ -43,6 +43,9 @@ msgstr "Summa"
 msgid "an_avg_price"
 msgstr "O'rtacha narx (1 birlik)"
 
+msgid "an_bill_cancels"
+msgstr "Hisob bekor"
+
 msgid "an_bln"
 msgstr "mlrd"
 
@@ -103,6 +106,9 @@ msgstr "Kun"
 msgid "an_days"
 msgstr "kun"
 
+msgid "an_debt"
+msgstr "Qarz"
+
 msgid "an_delivery_avg"
 msgstr "Yetkazishda o'rtacha chek"
 
@@ -121,6 +127,12 @@ msgstr "Sotilgan porsiyalar"
 msgid "an_earned"
 msgstr "Ishlab topgan"
 
+msgid "an_edited_note"
+msgstr "qayta ochilgan, to'lovi o'zgargan yoki hisobi bekor qilingan"
+
+msgid "an_edited_orders"
+msgstr "O'zgartirilgan to'langan buyurtmalar"
+
 msgid "an_expected_cash"
 msgstr "Bo'lishi kerak"
 
@@ -129,6 +141,12 @@ msgstr "Ko'rsatkich"
 
 msgid "an_first_order"
 msgstr "birinchi buyurtmasi shu davrda"
+
+msgid "an_flows_card_transfer"
+msgstr "karta / o'tkazma"
+
+msgid "an_flows_note"
+msgstr "Qaytarishlar, qarz to'lovlari va bron oldindan to'lovlari shu davrda qilingan kuni bo'yicha. Qarz va bron hech bir zal yoki ofitsiantga tegishli emas: zal, ofitsiant yoki tur tanlanganda ko'rsatilmaydi."
 
 msgid "an_food_paid"
 msgstr "Taom summasi"
@@ -149,7 +167,7 @@ msgid "an_heatmap"
 msgstr "Hafta kunlari va soatlar bo'yicha tushum"
 
 msgid "an_hint_control"
-msgstr "Bekor qilingan buyurtmalar, chegirmalar, oshxonadan olib tashlangan taomlar va kassadagi farqlar."
+msgstr "Bekor qilingan buyurtmalar, chegirmalar, oshxonadan olib tashlangan taomlar, kassadagi farqlar, qaytarishlar va o'zgartirilgan to'langan buyurtmalar."
 
 msgid "an_hint_customers"
 msgstr "Telefon orqali buyurtma bergan mijozlar va kuryerlar."
@@ -158,7 +176,7 @@ msgid "an_hint_overview"
 msgstr "Asosiy ko'rsatkichlar oldingi xuddi shunday davr bilan solishtiriladi."
 
 msgid "an_hint_payments"
-msgstr "Naqd, karta va o'tkazma: kunlik, oylik va smenalar bo'yicha kassa."
+msgstr "Naqd, karta va o'tkazma: kunlik, oylik va smenalar bo'yicha kassa; qaytarishlar, qarz to'lovlari va bron oldindan to'lovlari."
 
 msgid "an_hint_payroll"
 msgstr "Har bir ofitsiant oy davomida qancha foiz ishlab topgani, stollar bo'yicha."
@@ -208,6 +226,9 @@ msgstr "Aralash"
 msgid "an_mln"
 msgstr "mln"
 
+msgid "an_money_flows"
+msgstr "Hisobdan tashqari pul harakati"
+
 msgid "an_month"
 msgstr "Oy"
 
@@ -216,6 +237,9 @@ msgstr "Oylar bo'yicha"
 
 msgid "an_months"
 msgstr "Yan|Fev|Mar|Apr|May|Iyun|Iyul|Avg|Sen|Okt|Noy|Dek"
+
+msgid "an_net_note"
+msgstr "tushum − qaytarilgan"
 
 msgid "an_new"
 msgstr "Yangi"
@@ -295,6 +319,9 @@ msgstr "Stollar va zallar"
 msgid "an_page_waiters"
 msgstr "Ofitsiantlar"
 
+msgid "an_paid_at"
+msgstr "To'langan"
+
 msgid "an_payments"
 msgstr "To'lov turlari"
 
@@ -361,6 +388,9 @@ msgstr "davr ichida, {0} ta kirim"
 msgid "an_reason"
 msgstr "Sabab"
 
+msgid "an_refunds_note"
+msgstr "to'langan buyurtmalardan qaytarilgan pul"
+
 msgid "an_removed_dishes"
 msgstr "Oshxonadan olib tashlangan taomlar"
 
@@ -415,6 +445,12 @@ msgstr "ming"
 msgid "an_time"
 msgstr "Vaqt"
 
+msgid "an_times_lower"
+msgstr "marta"
+
+msgid "an_to_stock"
+msgstr "Omborga"
+
 msgid "an_top_customers"
 msgstr "Eng faol mijozlar"
 
@@ -459,6 +495,9 @@ msgstr "Hafta kuni bo'yicha o'rtacha kunlik tushum"
 
 msgid "an_weekdays"
 msgstr "Du|Se|Ch|Pa|Ju|Sh|Ya"
+
+msgid "an_who"
+msgstr "Kim"
 
 msgid "an_with_phone"
 msgstr "telefon raqami bilan"
@@ -649,6 +688,162 @@ msgstr "Tiklandi. Oldingi holat shu yerga saqlandi: "
 msgid "backup_title"
 msgstr "Zaxira nusxa"
 
+msgid "bill_cancel"
+msgstr "Hisobni bekor qilish"
+
+msgid "bill_cancel_ask"
+msgstr "Chop etilgan hisob bekor qilinsinmi? Buyurtmani yana o'zgartirish mumkin bo'ladi. Bu egasining nazorat sahifasida sanaladi."
+
+msgid "bill_cancelled"
+msgstr "Hisob bekor qilindi. Buyurtmani o'zgartirish mumkin."
+
+msgid "bill_lock_saved"
+msgstr "Saqlandi."
+
+msgid "bill_lock_setting"
+msgstr "Hisob chop etilgandan keyin buyurtmani qulflash"
+
+msgid "bill_lock_setting_hint"
+msgstr "Mehmon hisobni ko'rgach, hech kim taomni olib tashlay yoki chegirmani o'zgartira olmaydi. Faqat \"Chop etilgan hisobni bekor qilish\" huquqi bor xodim hisobni bekor qilib, o'zgartiradi."
+
+msgid "bill_lock_title"
+msgstr "Buyurtmalar"
+
+msgid "bill_locked"
+msgstr "Hisob {0} da chop etildi. Buyurtma qulflangan."
+
+msgid "bill_locked_hint"
+msgstr "Taom, soni va chegirma o'zgarmaydi. To'lov qabul qilinadi."
+
+msgid "board_cooking"
+msgstr "TAYYORLANMOQDA"
+
+msgid "board_empty"
+msgstr "Hozircha buyurtma yo'q"
+
+msgid "board_ready"
+msgstr "TAYYOR — OLIB KETING"
+
+msgid "board_setting"
+msgstr "Bu kompyuter — buyurtmalar tablosi (TV)"
+
+msgid "board_setting_hint"
+msgstr "Olib ketish peshtaxtasi yonidagi televizor: mehmon o'z raqamini «Tayyorlanmoqda»dan «Tayyor»ga o'tganini ko'radi. Dastur shu ekran bilan ochiladi, PIN so'ramaydi."
+
+msgid "booking_arrived"
+msgstr "Mehmonlar keldi"
+
+msgid "booking_arrived_done"
+msgstr "Mehmonlar keldi: hisobni to'lashda oldindan to'lov o'zi ayiriladi."
+
+msgid "booking_back_card"
+msgstr "Qaytarish karta"
+
+msgid "booking_back_cash"
+msgstr "Qaytarish naqd"
+
+msgid "booking_bad_time"
+msgstr "Sana va vaqtni to'g'ri kiriting (masalan 19:00)."
+
+msgid "booking_cancel"
+msgstr "Bekor qilish"
+
+msgid "booking_cancel_ask"
+msgstr "Bron bekor qilinsinmi? Oldindan to'lov tanlanganidek qaytariladi yoki ushlab qolinadi. Sababi:"
+
+msgid "booking_cancel_reasons"
+msgstr "Mehmonlar kelmadi|Mehmon bekor qildi|Sana o'zgardi|Boshqa"
+
+msgid "booking_cancelled_done"
+msgstr "Bron bekor qilindi."
+
+msgid "booking_close"
+msgstr "Bronni yopish"
+
+msgid "booking_closed_done"
+msgstr "Bron yopildi."
+
+msgid "booking_col_deposit"
+msgstr "Oldindan"
+
+msgid "booking_col_guests"
+msgstr "Mehmon"
+
+msgid "booking_col_tables"
+msgstr "Stollar"
+
+msgid "booking_date"
+msgstr "Sana"
+
+msgid "booking_deposit"
+msgstr "Oldindan to'lov (0 = yo'q)"
+
+msgid "booking_deposit_used"
+msgstr "Oldindan to'lov ayirildi: −{0} ({1}). Pastda qolganini to'lang."
+
+msgid "booking_empty"
+msgstr "Bu kunga bron yo'q."
+
+msgid "booking_guests_short"
+msgstr "kishi"
+
+msgid "booking_keep"
+msgstr "Ushlab qolish"
+
+msgid "booking_left"
+msgstr "Oldindan to'lovdan qoldi: {0} (olindi {1}, hisobga ishlatildi {2})"
+
+msgid "booking_left_how"
+msgstr "Qolgan oldindan to'lov bilan nima qilinadi:"
+
+msgid "booking_new"
+msgstr "Yangi bron"
+
+msgid "booking_no_deposit"
+msgstr "Oldindan to'lov olinmagan."
+
+msgid "booking_note"
+msgstr "Izoh (menyu, tort, bezak...)"
+
+msgid "booking_saved"
+msgstr "Bron saqlandi."
+
+msgid "booking_shift_kept"
+msgstr "Oldindan to'lov ushlab qolindi"
+
+msgid "booking_shift_returned"
+msgstr "Oldindan to'lov qaytarildi"
+
+msgid "booking_shift_taken"
+msgstr "Bron uchun oldindan to'lov olindi"
+
+msgid "booking_status_arrived"
+msgstr "Keldi"
+
+msgid "booking_status_booked"
+msgstr "Bron"
+
+msgid "booking_status_cancelled"
+msgstr "Bekor qilingan"
+
+msgid "booking_status_closed"
+msgstr "Yopilgan"
+
+msgid "booking_tables"
+msgstr "Stollar (bir nechta tanlash mumkin)"
+
+msgid "booking_tag"
+msgstr "Bron"
+
+msgid "booking_time"
+msgstr "Vaqt"
+
+msgid "booking_title"
+msgstr "Bronlar"
+
+msgid "booking_today"
+msgstr "Bugun"
+
 msgid "btn_apply"
 msgstr "Bajarish"
 
@@ -696,6 +891,48 @@ msgstr "Bekor qilish sababi"
 
 msgid "cancel_reasons"
 msgstr "Mehmon ketdi|Xato buyurtma|Uzoq kutildi|Mehmon fikrini o'zgartirdi|Taom tugagan"
+
+msgid "cd_change"
+msgstr "Qaytim"
+
+msgid "cd_discount"
+msgstr "Chegirma"
+
+msgid "cd_given"
+msgstr "Berildi"
+
+msgid "cd_idle_text"
+msgstr "Bo'sh paytdagi yozuv (logotip ostida)"
+
+msgid "cd_paying"
+msgstr "To'lov"
+
+msgid "cd_primary"
+msgstr "asosiy"
+
+msgid "cd_setting"
+msgstr "Mijoz ekrani (ikkinchi monitor)"
+
+msgid "cd_setting_hint"
+msgstr "Kassaning orqa tomonidagi monitor: mehmon taomlarni, summani, bergan pulini va qaytimni ko'radi. Bo'sh paytda logotip."
+
+msgid "cd_show_change"
+msgstr "Qaytimni ko'rsatish"
+
+msgid "cd_show_discount"
+msgstr "Chegirmani ko'rsatish"
+
+msgid "cd_test"
+msgstr "Sinab ko'rish"
+
+msgid "cd_thanks"
+msgstr "Rahmat! Yana keling!"
+
+msgid "cd_to_pay"
+msgstr "To'lov uchun"
+
+msgid "cd_total"
+msgstr "Jami"
 
 msgid "cloud_bad_url"
 msgstr "Manzil noto'g'ri. Masalan: https://cloud.swedpos.uz"
@@ -811,6 +1048,96 @@ msgstr "Bu manzil va portda baza javob bermayapti. Server kompyuter yoqilganmi, 
 msgid "db_wrong_password"
 msgstr "Parol noto'g'ri. Server kompyuterda: Sozlamalar → Boshqa kompyuterlarni ulash — u yerdagi parolni yozing."
 
+msgid "debt_col_limit"
+msgstr "Limit"
+
+msgid "debt_col_owed"
+msgstr "Qarzi"
+
+msgid "debt_col_phone"
+msgstr "Telefon"
+
+msgid "debt_customer_line"
+msgstr "{0}\\nQarzi: {1} · Limit: {2} · Yana olishi mumkin: {3}"
+
+msgid "debt_find"
+msgstr "Topish"
+
+msgid "debt_history"
+msgstr "Tarix"
+
+msgid "debt_limit"
+msgstr "Limit (qancha qarz olishi mumkin; 0 = qarz yo'q)"
+
+msgid "debt_limit_saved"
+msgstr "Limit saqlandi."
+
+msgid "debt_list"
+msgstr "Qarzdorlar"
+
+msgid "debt_may_take"
+msgstr "yana {0}"
+
+msgid "debt_no_trusted"
+msgstr "Ishonchli mijozlar yo'q: egasi Sozlamalar > Ishonchli mijozlar da qo'shadi."
+
+msgid "debt_now"
+msgstr "Hozir naqd to'laydi (ixtiyoriy)"
+
+msgid "debt_over_limit_short"
+msgstr "Limitdan oshadi"
+
+msgid "debt_owed_now"
+msgstr "Qarzga yoziladi"
+
+msgid "debt_owes"
+msgstr "Qarzi"
+
+msgid "debt_pick"
+msgstr "Mijozni tanlang"
+
+msgid "debt_pick_hint"
+msgstr "Ro'yxatdan mijozni tanlang."
+
+msgid "debt_pick_trusted"
+msgstr "Kimga qarz (ishonchli mijozlar)"
+
+msgid "debt_repaid"
+msgstr "To'ladi"
+
+msgid "debt_repaid_cash_part"
+msgstr "naqd"
+
+msgid "debt_repaid_cash_row"
+msgstr "Qarz to'lovi (naqd)"
+
+msgid "debt_repaid_done"
+msgstr "To'lov qabul qilindi."
+
+msgid "debt_repaid_shift"
+msgstr "Qarz to'lovlari"
+
+msgid "debt_repay"
+msgstr "Qarzni to'lash: summa"
+
+msgid "debt_repay_all"
+msgstr "Hammasi"
+
+msgid "debt_repay_ask"
+msgstr "{0} {1} so'm to'laydimi? Pul ochiq smenaga kiradi."
+
+msgid "debt_search"
+msgstr "Ism yoki telefon bo'yicha qidirish (limit berish uchun ham)"
+
+msgid "debt_taken"
+msgstr "Qarzga buyurtma"
+
+msgid "debt_title"
+msgstr "Qarzlar"
+
+msgid "debt_total"
+msgstr "Jami qarz:"
+
 msgid "delivery_assign"
 msgstr "Kuryer tayinlash"
 
@@ -846,6 +1173,78 @@ msgstr "Tayyorlanmoqda"
 
 msgid "delivery_status"
 msgstr "Holati"
+
+msgid "devices_all"
+msgstr "Hammasi (yoqilgan / jami)"
+
+msgid "devices_col_ip"
+msgstr "IP manzil"
+
+msgid "devices_col_mode"
+msgstr "Vazifasi"
+
+msgid "devices_col_name"
+msgstr "Kompyuter"
+
+msgid "devices_col_seen"
+msgstr "Oxirgi aloqa"
+
+msgid "devices_col_user"
+msgstr "Oxirgi xodim"
+
+msgid "devices_col_version"
+msgstr "Versiya"
+
+msgid "devices_delete"
+msgstr "Ro'yxatdan olib tashlash"
+
+msgid "devices_delete_ask"
+msgstr "{0} ro'yxatdan olib tashlansinmi? U yana yoqilsa, o'zi qaytib keladi."
+
+msgid "devices_hint"
+msgstr "SwedPos o'rnatilgan har bir kompyuter: yoqilganmi, qaysi versiya, oxirgi kim ishlagan, manzili."
+
+msgid "devices_kitchen"
+msgstr "Oshxona ekrani"
+
+msgid "devices_newest"
+msgstr "Eng yangi versiya: {0}. \"!\" belgisi bor kompyuterni yangilang."
+
+msgid "devices_online"
+msgstr "Hozir ishlayapti"
+
+msgid "devices_open"
+msgstr "Ko'rish"
+
+msgid "devices_refresh"
+msgstr "Yangilash"
+
+msgid "devices_rename"
+msgstr "Nomini saqlash"
+
+msgid "devices_role_kitchen_print"
+msgstr "oshxona cheki"
+
+msgid "devices_role_kitchen_screen"
+msgstr "oshxona ekrani"
+
+msgid "devices_role_order_board"
+msgstr "TV tablo"
+
+msgid "devices_role_receipt_printer"
+msgstr "chek printeri"
+
+msgid "devices_server"
+msgstr "Server"
+
+msgid "devices_terminal"
+msgstr "Terminal"
+
+msgid "devices_terminals"
+msgstr "Terminallar"
+
+msgid "devices_title"
+msgstr "Kompyuterlar"
 
 msgid "dish_bulk_add"
 msgstr "Hammasiga qo'shish"
@@ -1060,11 +1459,59 @@ msgstr "Fiskal belgi"
 msgid "fiscal_time"
 msgstr "Vaqt"
 
+msgid "floor_del_done"
+msgstr "O'chirildi: "
+
+msgid "floor_del_kept"
+msgstr "Qoldi (buyurtmalari bor): "
+
+msgid "floor_del_selected"
+msgstr "Tanlanganlarni o'chirish"
+
+msgid "floor_del_selected_confirm"
+msgstr "Tanlangan stollar o'chiriladi. Buyurtma tarixi bor stollar qoladi. Davom etamizmi?"
+
+msgid "floor_del_selected_tip"
+msgstr "Ro'yxatda Ctrl yoki Shift bilan bir nechta stolni tanlang"
+
 msgid "floor_form_edit"
 msgstr "Stolni tahrirlash"
 
 msgid "floor_form_new"
 msgstr "Yangi stol"
+
+msgid "floor_gen_btn"
+msgstr "Ko'p stol yaratish"
+
+msgid "floor_gen_create"
+msgstr "Yaratish"
+
+msgid "floor_gen_exist"
+msgstr "Zalda bor, o'tkazib yuboriladi: "
+
+msgid "floor_gen_from"
+msgstr "Raqamdan"
+
+msgid "floor_gen_made"
+msgstr "Yaratildi: "
+
+msgid "floor_gen_prefix"
+msgstr "Nomning boshi (ixtiyoriy)"
+
+msgid "floor_gen_prefix_hint"
+msgstr "Bo'sh qoldirsangiz: 1, 2, 3... «V» yozsangiz: V1, V2, V3..."
+
+msgid "floor_gen_skipped"
+msgstr "O'tkazib yuborildi: "
+
+msgid "floor_gen_title"
+msgstr "Stollarni tez yaratish"
+
+msgid "floor_gen_to"
+msgstr "Raqamgacha"
+
+msgid "floor_gen_will_make"
+msgstr "Yaratiladi: "
 
 msgid "floor_halls"
 msgstr "Zallar"
@@ -1087,6 +1534,12 @@ msgstr "Tartiblash"
 msgid "floor_renumber_tables_tip"
 msgstr "Zaldagi stollarga nomi bo'yicha 1, 2, 3... raqam berish"
 
+msgid "guests_ask_skip"
+msgstr "Keyinroq"
+
+msgid "guests_ask_title"
+msgstr "Nechta mehmon?"
+
 msgid "hall_busy"
 msgstr "Band"
 
@@ -1095,6 +1548,12 @@ msgstr "Zal yoki stollar yo'q. Ularni Stollar bo'limida qo'shing."
 
 msgid "hall_free"
 msgstr "Bo'sh"
+
+msgid "hall_open_orders"
+msgstr "Ochiq buyurtmalar"
+
+msgid "hall_open_total"
+msgstr "Jami summa"
 
 msgid "hall_ready"
 msgstr "Taomlar tayyor"
@@ -1369,11 +1828,59 @@ msgstr "Terminal kompyuter"
 msgid "mode_terminal_hint"
 msgstr "Kassa, ofitsiant, oshxona. Serverga tarmoq orqali ulanadi."
 
+msgid "move_all"
+msgstr "Hammasi"
+
+msgid "move_dishes"
+msgstr "Qaysi taomlar"
+
+msgid "move_do"
+msgstr "O'tkazish"
+
+msgid "move_done"
+msgstr "O'tkazildi."
+
+msgid "move_free"
+msgstr "Bo'sh"
+
+msgid "move_none"
+msgstr "Hech biri"
+
+msgid "move_pick_dishes"
+msgstr "Kamida bitta taomni tanlang."
+
+msgid "move_pick_table"
+msgstr "O'ngdan stolni tanlang."
+
+msgid "move_target"
+msgstr "Qaysi stolga"
+
+msgid "move_this_table"
+msgstr "Shu stol"
+
+msgid "move_title"
+msgstr "Boshqa stolga o'tkazish"
+
+msgid "move_will_add"
+msgstr "{1} porsiya {0}-stol buyurtmasiga qo'shiladi."
+
+msgid "move_will_merge"
+msgstr "Ikki stol birlashadi: hammasi {0}-stol buyurtmasiga qo'shiladi, bu buyurtma yopiladi."
+
+msgid "move_will_move"
+msgstr "Butun buyurtma {0}-stolga o'tadi ({1} porsiya)."
+
+msgid "move_will_split"
+msgstr "{1} porsiya {0}-stolda yangi buyurtma bo'ladi."
+
 msgid "mv_adjustment"
 msgstr "Tuzatish"
 
 msgid "mv_receipt"
 msgstr "Kirim"
+
+msgid "mv_refund"
+msgstr "Qaytarish (omborga)"
 
 msgid "mv_sale"
 msgstr "Sotuv"
@@ -1480,6 +1987,9 @@ msgstr "Izohni o'chirish"
 msgid "order_note_text"
 msgstr "Izoh matni"
 
+msgid "order_others"
+msgstr "Bu buyurtma: {0}. Siz faqat ko'ra olasiz."
+
 msgid "order_pick"
 msgstr "Stolni tanlang"
 
@@ -1513,6 +2023,57 @@ msgstr "Yetkazib berish"
 msgid "order_type_takeaway"
 msgstr "Olib ketish"
 
+msgid "orders_ask_guests"
+msgstr "Stol ochilganda mehmonlar sonini so'rash"
+
+msgid "orders_back_after_send"
+msgstr "Oshxonaga yuborilgach stollarga qaytish"
+
+msgid "paid_change_payment"
+msgstr "To'lov turini o'zgartirish"
+
+msgid "paid_changed"
+msgstr "To'lov o'zgartirildi. Smena hisoboti yangilandi."
+
+msgid "paid_col_payment"
+msgstr "To'lov"
+
+msgid "paid_col_place"
+msgstr "Joy"
+
+msgid "paid_col_staff"
+msgstr "Xodim"
+
+msgid "paid_empty"
+msgstr "Bu smenada hali to'langan buyurtma yo'q."
+
+msgid "paid_hint"
+msgstr "Faqat ochiq smenadagi buyurtmalar. To'lov turini o'zgartirish va qayta ochish uchun alohida huquq kerak (Ega, Admin); har biri buyurtmada belgilanadi."
+
+msgid "paid_reopen"
+msgstr "Qayta ochish"
+
+msgid "paid_reopen_ask"
+msgstr "{0} ({1}) qayta ochilsinmi? To'lov olib tashlanadi, ombor qaytariladi. Sababini tanlang:"
+
+msgid "paid_reopen_reason_title"
+msgstr "Nega qayta ochiladi?"
+
+msgid "paid_reopen_reasons"
+msgstr "Mehmon yana buyurtma berdi|Xato to'landi|Noto'g'ri stol|Boshqa"
+
+msgid "paid_reopened"
+msgstr "Buyurtma qayta ochildi: {0}. U yerdan davom ettiring va qayta to'lang."
+
+msgid "paid_reprint"
+msgstr "Chekni qayta chiqarish"
+
+msgid "paid_table"
+msgstr "Stol"
+
+msgid "paid_title"
+msgstr "To'langan buyurtmalar"
+
 msgid "pay_card_hint"
 msgstr "Butun summa karta orqali. Terminalda to'lov o'tganini tekshirib, tasdiqlang."
 
@@ -1521,6 +2082,12 @@ msgstr "Qaytim"
 
 msgid "pay_confirm"
 msgstr "To'lovni tasdiqlash"
+
+msgid "pay_debt"
+msgstr "Qarz"
+
+msgid "pay_deposit"
+msgstr "Oldindan to'lov"
 
 msgid "pay_due"
 msgstr "To'lanadigan summa"
@@ -1558,8 +2125,101 @@ msgstr "Butun summa Click, Payme, Uzum yoki boshqa QR/o'tkazma orqali. Pul tushg
 msgid "pay_transfer_short"
 msgstr "O'tkazma"
 
+msgid "paytype_active"
+msgstr "Faol (to'lovda ko'rinadi)"
+
+msgid "paytype_added"
+msgstr "Qo'shildi: "
+
+msgid "paytype_col_active"
+msgstr "Faol"
+
+msgid "paytype_col_fiscal"
+msgstr "Fiskal"
+
+msgid "paytype_col_kind"
+msgstr "To'lov"
+
+msgid "paytype_edit"
+msgstr "Turni tahrirlash"
+
+msgid "paytype_empty"
+msgstr "Hozircha turlar yo'q."
+
+msgid "paytype_fiscal"
+msgstr "Fiskal chekka kiradi"
+
+msgid "paytype_fiscal_hint"
+msgstr "Avvaldan o'chiq: egasi o'zi yoqadi. Soliq (asosiy kalit) yoqilganda shu turdagi pul fiskal chekka kiradi; Soliq o'chiq bo'lsa, hech narsa fiskal emas."
+
+msgid "paytype_hidden"
+msgstr "Bu tur bilan to'lovlar bor, shuning uchun o'chirilmadi, yashirildi."
+
+msgid "paytype_hint"
+msgstr "Kartalar va o'tkazmalar: Humo, Visa, Click, Payme... Kassir to'lovda qaysi biri ekanini tanlaydi. Ro'yxat bo'sh bo'lsa, to'lov hozirgidek oddiy «Naqd», «Karta», «O'tkazma» bo'lib qoladi."
+
+msgid "paytype_kind"
+msgstr "Qaysi to'lov"
+
+msgid "paytype_new"
+msgstr "Yangi tur"
+
+msgid "paytype_no"
+msgstr "yo'q"
+
+msgid "paytype_none"
+msgstr "turisiz"
+
+msgid "paytype_open"
+msgstr "Sozlash"
+
+msgid "paytype_show_hidden"
+msgstr "Yashirinlarni ko'rsatish"
+
+msgid "paytype_standard"
+msgstr "Standart ro'yxatni qo'shish"
+
+msgid "paytype_standard_tip"
+msgstr "Humo, Uzcard, Visa, Mastercard, Click, Payme, Uzum, Paynet, Karta-karta, Bank o'tkazmasi (borlari qo'shilmaydi)"
+
+msgid "paytype_title"
+msgstr "To'lov turlari"
+
+msgid "paytype_transfer_note"
+msgstr "Click, Payme kabi tizim chekni o'zi bersa, o'chiq qoldiring: aks holda bitta to'lov ikki marta fiskal bo'ladi."
+
+msgid "paytype_which_card"
+msgstr "Qaysi karta?"
+
+msgid "paytype_which_cash"
+msgstr "Qaysi kassa?"
+
+msgid "paytype_which_transfer"
+msgstr "Qaysi ilova yoki o'tkazma?"
+
+msgid "paytype_yes"
+msgstr "ha"
+
 msgid "perm_ApplyDiscounts"
 msgstr "Chegirma berish"
+
+msgid "perm_CancelBill"
+msgstr "Chop etilgan hisobni bekor qilish"
+
+msgid "perm_ChangeWaiter"
+msgstr "Ofitsiantni almashtirish"
+
+msgid "perm_EditOthersOrders"
+msgstr "Boshqa ofitsiantning buyurtmasini o'zgartirish"
+
+msgid "perm_GiveDebt"
+msgstr "Qarzga berish (limit ichida)"
+
+msgid "perm_ManageBookings"
+msgstr "Bronlar va oldindan to'lovlar"
+
+msgid "perm_ManageDebts"
+msgstr "Qarzlar: limitlar va to'lovlar"
 
 msgid "perm_ManageDelivery"
 msgstr "Yetkazib berish"
@@ -1579,11 +2239,26 @@ msgstr "Smenani ochish/yopish"
 msgid "perm_ManageStock"
 msgstr "Ombor va retseptlar"
 
+msgid "perm_ManageStopList"
+msgstr "Stop-list (tugagan taomlar)"
+
 msgid "perm_ManageTables"
 msgstr "Zal va stollar"
 
 msgid "perm_ManageUsers"
 msgstr "Xodimlar va rollar"
+
+msgid "perm_MoveTables"
+msgstr "Stolni almashtirish, birlashtirish, bo'lish"
+
+msgid "perm_Refunds"
+msgstr "Pulni qaytarish (to'langan buyurtma)"
+
+msgid "perm_RemoveSentDishes"
+msgstr "Oshxonaga ketgan taomni olib tashlash"
+
+msgid "perm_ReopenOrders"
+msgstr "To'langan buyurtmani o'zgartirish / qayta ochish"
 
 msgid "perm_TakeOrders"
 msgstr "Buyurtma qabul qilish"
@@ -1604,7 +2279,22 @@ msgid "perm_ViewReports"
 msgstr "Hisobotlarni ko'rish"
 
 msgid "perm_VoidOrders"
-msgstr "Yuborilgan buyurtmani bekor qilish"
+msgstr "Oshxonaga ketgan buyurtmani butunlay bekor qilish"
+
+msgid "perm_group_admin"
+msgstr "Boshqaruv"
+
+msgid "perm_group_cash"
+msgstr "Kassa va smena"
+
+msgid "perm_group_kitchen"
+msgstr "Oshxona"
+
+msgid "perm_group_orders"
+msgstr "Buyurtma"
+
+msgid "perm_group_other"
+msgstr "Boshqa"
 
 msgid "phone_address"
 msgstr "Manzil"
@@ -1656,6 +2346,24 @@ msgstr "Bir nechtasini belgilang: qatorni bosish kifoya"
 
 msgid "picker_title"
 msgstr "Xomashyo tanlash"
+
+msgid "plan_arrange"
+msgstr "Qatorlab joylash"
+
+msgid "plan_clear"
+msgstr "Sxemani o'chirish"
+
+msgid "plan_clear_ask"
+msgstr "Bu zalning sxemasi o'chirilsinmi? Zal ekrani yana oddiy kartochkalar ro'yxatini ko'rsatadi."
+
+msgid "plan_hint"
+msgstr "Stolni barmoq yoki sichqoncha bilan tortib, xonadagi joyiga qo'ying. Saqlagach, Zal ekrani shunday ko'rsatadi."
+
+msgid "plan_saved"
+msgstr "Sxema saqlandi."
+
+msgid "plan_title"
+msgstr "Zal sxemasi"
 
 msgid "print_failed"
 msgstr "Chop etilmadi: "
@@ -1765,6 +2473,12 @@ msgstr "Xodimlar"
 msgid "rd_bold"
 msgstr "Qalin"
 
+msgid "rd_copies"
+msgstr "Nusxalar soni"
+
+msgid "rd_copies_hint"
+msgstr "Shu turdagi buyurtma uchun nechta qog'oz chiqadi. 0 = chop etilmaydi (oshxona ekranida baribir ko'rinadi). Hisob tugmasi doim 1 ta."
+
 msgid "rd_dotted"
 msgstr "Taomlar orasida nuqtali chiziq"
 
@@ -1785,6 +2499,9 @@ msgstr "Taomlar qalin"
 
 msgid "rd_item_size"
 msgstr "Taomlar"
+
+msgid "rd_kitchen_copies"
+msgstr "Oshxona cheki"
 
 msgid "rd_logo"
 msgstr "Logotip"
@@ -1821,6 +2538,9 @@ msgstr "Ko'rinishi"
 
 msgid "rd_preview_hint"
 msgstr "Namuna buyurtma, qog'oz {0} mm"
+
+msgid "rd_receipt_copies"
+msgstr "To'lovdan keyin chek"
 
 msgid "rd_reset"
 msgstr "Standartga qaytarish"
@@ -1935,6 +2655,63 @@ msgstr "Foyda"
 
 msgid "recipe_remove"
 msgstr "Olib tashlash"
+
+msgid "refund_already"
+msgstr "{0} ta qaytarilgan"
+
+msgid "refund_amount"
+msgstr "Qaytariladigan summa"
+
+msgid "refund_ask"
+msgstr "{0} so'm № {1} buyurtma bo'yicha qaytarilsinmi? Bu ochiq smenada hisoblanadi."
+
+msgid "refund_cash_row"
+msgstr "Naqd qaytarildi"
+
+msgid "refund_do"
+msgstr "Qaytarish"
+
+msgid "refund_done"
+msgstr "Qaytarildi: {0} so'm."
+
+msgid "refund_how"
+msgstr "Pul qanday qaytadi"
+
+msgid "refund_net"
+msgstr "Sof tushum"
+
+msgid "refund_order_line"
+msgstr "№ {0} · to'langan {1} · jami {2} · avval qaytarilgan {3}"
+
+msgid "refund_order_no"
+msgstr "Buyurtma raqami (chekdagi №)"
+
+msgid "refund_reason"
+msgstr "Sabab"
+
+msgid "refund_reasons"
+msgstr "Taom sifatsiz|Noto'g'ri taom|Mehmon voz kechdi|Ikki marta to'langan|Boshqa"
+
+msgid "refund_shift_row"
+msgstr "Qaytarilgan"
+
+msgid "refund_title"
+msgstr "Qaytarish"
+
+msgid "refund_to_debt"
+msgstr "Qarzidan ayirish"
+
+msgid "refund_to_stock"
+msgstr "Taomlar omborga qaytsin"
+
+msgid "refund_to_stock_hint"
+msgstr "Faqat pishirilmagan yoki tegilmagan bo'lsa. Mahsulotlar sotuv olgan omborga qaytadi."
+
+msgid "refund_type_number"
+msgstr "Buyurtma raqamini yozing."
+
+msgid "refund_which"
+msgstr "Qaysi taomlar qaytariladi"
 
 msgid "report_7days"
 msgstr "7 kun"
@@ -2101,6 +2878,9 @@ msgstr "Bu kompyuter — oshxona ekrani"
 msgid "settings_kitchen_screen_hint"
 msgstr "Dastur PIN-kodsiz to'g'ridan-to'g'ri katta oshxona ekrani bilan ochiladi (televizor uchun). Keyingi ishga tushishda kuchga kiradi."
 
+msgid "settings_kitchen_sound"
+msgstr "Yangi taom ovozi (shu kompyuter, .wav)"
+
 msgid "settings_phone"
 msgstr "Telefon"
 
@@ -2121,6 +2901,21 @@ msgstr "Tez izohlar oshxona uchun (har qatorga bittasi)"
 
 msgid "settings_restaurant"
 msgstr "Restoran ma'lumotlari"
+
+msgid "settings_sound_bad"
+msgstr "Bu fayl ishlamadi (faqat .wav): "
+
+msgid "settings_sound_clear"
+msgstr "Windows ovozi"
+
+msgid "settings_sound_pick"
+msgstr "Tanlash…"
+
+msgid "settings_sound_test"
+msgstr "Eshitish"
+
+msgid "settings_sound_windows"
+msgstr "Windows ovozi"
 
 msgid "settings_tax_data_hint"
 msgstr "STIR va yetkazib berish IKPU kodi oddiy sozlama. Har bir taomning IKPU, qadoq kodi va QQS (NDS) foizi Menyu > taom > soliq bo'limida yoziladi."
@@ -2209,6 +3004,9 @@ msgstr "kg, litr, dona, quti... Miqdor ichkarida gramm/millilitr/donada saqlanad
 msgid "setup_warehouses_hint"
 msgstr "Masalan: Asosiy ombor, Oshxona, Bar. Asosiy ombordan omborini tanlamagan taomlar oladi."
 
+msgid "shift_avg_check"
+msgstr "O'rtacha chek"
+
 msgid "shift_cash_in"
 msgstr "Kirim"
 
@@ -2227,6 +3025,18 @@ msgstr "Yopilgan"
 msgid "shift_cogs"
 msgstr "Tannarx"
 
+msgid "shift_collection"
+msgstr "Inkassatsiya"
+
+msgid "shift_collection_ask"
+msgstr "Kassadan {0} so'm inkassatsiya qilinsinmi?"
+
+msgid "shift_collection_btn"
+msgstr "Inkassatsiya (bankka / egasiga)"
+
+msgid "shift_collection_tip"
+msgstr "Kassadan bankka yoki egasiga olingan naqd pul. Xarajat emas: hisobotda alohida qatorda chiqadi."
+
 msgid "shift_confirm_close"
 msgstr "Smenani yopasizmi? Keyin to'lov qabul qilib bo'lmaydi."
 
@@ -2244,6 +3054,9 @@ msgstr "Kassada bo'lishi kerak"
 
 msgid "shift_go_open"
 msgstr "Smena bo'limiga o'tasizmi?"
+
+msgid "shift_guests"
+msgstr "Mehmonlar"
 
 msgid "shift_hint"
 msgstr "Smena ochiq bo'lgandagina to'lov qabul qilinadi. Yopilganda Z-hisobot chiqadi."
@@ -2269,8 +3082,14 @@ msgstr "Boshlang'ich kassa (so'm)"
 msgid "shift_orders"
 msgstr "Buyurtmalar soni"
 
+msgid "shift_portions"
+msgstr "porsiya"
+
 msgid "shift_print"
 msgstr "Hisobotni chop etish"
+
+msgid "shift_print_items"
+msgstr "X/Z hisobotda sotilgan taomlar ro'yxatini chop etish"
 
 msgid "shift_reason"
 msgstr "Sababi"
@@ -2280,6 +3099,9 @@ msgstr "Hisobot"
 
 msgid "shift_sales"
 msgstr "Sotuv"
+
+msgid "shift_sold_items"
+msgstr "Sotilgan taomlar"
 
 msgid "shift_subtotal"
 msgstr "Chegirmasiz summa"
@@ -2443,6 +3265,144 @@ msgstr "Omborlar"
 msgid "stock_waste_hint"
 msgstr "Buzilgan, sinib ketgan yoki tashlab yuborilgan miqdor shu ombordan chiqariladi."
 
+msgid "stop_button"
+msgstr "STOP-LIST"
+
+msgid "stop_button_count"
+msgstr "STOP-LIST · {0}"
+
+msgid "stop_by_part"
+msgstr "Tarkibidagi taom STOP"
+
+msgid "stop_clear_all"
+msgstr "Hammasini sotuvga qaytarish"
+
+msgid "stop_clear_all_ask"
+msgstr "Stop-listdagi barcha taomlar yana sotuvga qaytsinmi?"
+
+msgid "stop_clear_on_close"
+msgstr "Smena yopilganda stop-listni tozalash"
+
+msgid "stop_clear_on_close_hint"
+msgstr "Yoqilgan bo'lsa, har yangi kun barcha taomlar sotuvda boshlanadi."
+
+msgid "stop_clear_on_close_locked"
+msgstr "Bu sozlamani faqat \"Sozlamalar\" huquqi bor xodim o'zgartiradi."
+
+msgid "stop_cleared"
+msgstr "Sotuvga qaytarildi: {0} ta taom."
+
+msgid "stop_done_back"
+msgstr "{0}: yana sotuvda."
+
+msgid "stop_done_stopped"
+msgstr "{0}: STOP. Endi buyurtmaga qo'shilmaydi."
+
+msgid "stop_hint"
+msgstr "Taom tugasa, ustiga bosing: u STOP bo'ladi va hech bir kompyuterda buyurtmaga qo'shilmaydi. Yana bosilsa, sotuvga qaytadi."
+
+msgid "stop_no_dishes"
+msgstr "Menyuda taom yo'q."
+
+msgid "stop_nothing_found"
+msgstr "Hech narsa topilmadi."
+
+msgid "stop_on_sale"
+msgstr "Sotuvda"
+
+msgid "stop_only_stopped"
+msgstr "Faqat STOP ({0})"
+
+msgid "stop_setting_saved"
+msgstr "Saqlandi."
+
+msgid "stop_tile_tag"
+msgstr "STOP"
+
+msgid "stop_title"
+msgstr "Stop-list: bugun tugagan taomlar"
+
+msgid "svc_button"
+msgstr "Xizmat"
+
+msgid "svc_empty"
+msgstr "Hali xizmat yo'q. O'ngda nomi va 1 soat narxini yozib saqlang."
+
+msgid "svc_extend"
+msgstr "Vaqt qo'shish"
+
+msgid "svc_extend_do"
+msgstr "Qo'shish"
+
+msgid "svc_hidden"
+msgstr "Bu xizmat sotilgan, shuning uchun o'chirilmadi, yashirildi."
+
+msgid "svc_hint"
+msgstr "Vaqt tanlansa: tanlangan vaqt narxi olinadi (masalan 1 soat 30 daq = 1,5 soat narxi). VIP: soat yuradi, ishlatilgan daqiqalar uchun to'lanadi."
+
+msgid "svc_hour_price"
+msgstr "1 soat"
+
+msgid "svc_hour_price_long"
+msgstr "1 soat narxi (so'm)"
+
+msgid "svc_hour_short"
+msgstr "soat"
+
+msgid "svc_hours"
+msgstr "Soat"
+
+msgid "svc_left"
+msgstr "qoldi"
+
+msgid "svc_min_short"
+msgstr "daq"
+
+msgid "svc_minutes"
+msgstr "Daqiqa"
+
+msgid "svc_mode_time"
+msgstr "Vaqt (soat va daqiqa)"
+
+msgid "svc_mode_vip"
+msgstr "VIP (ochiq vaqt)"
+
+msgid "svc_new"
+msgstr "Yangi xizmat"
+
+msgid "svc_none_yet"
+msgstr "Xizmatlar yo'q: Sozlamalar > Xizmatlar."
+
+msgid "svc_open"
+msgstr "Xizmatlarni ochish"
+
+msgid "svc_pick"
+msgstr "Qaysi xizmat"
+
+msgid "svc_pick_first"
+msgstr "Avval xizmatni tanlang."
+
+msgid "svc_remove"
+msgstr "Xizmatni olib tashlash (xato bo'lsa)"
+
+msgid "svc_remove_ask"
+msgstr "Bu xizmat hisobdan olib tashlansinmi?"
+
+msgid "svc_settings_hint"
+msgstr "PlayStation, kompyuter o'yinlari, karaoke, bilyard: har birining 1 soatlik narxi. Buyurtma ekranidagi \"Xizmat\" tugmasi shu ro'yxatni ko'rsatadi; ular menyuda ko'rinmaydi."
+
+msgid "svc_start"
+msgstr "Boshlash"
+
+msgid "svc_time_up"
+msgstr "VAQT TUGADI"
+
+msgid "svc_title"
+msgstr "Xizmatlar (stol uchun)"
+
+msgid "svc_vip_hint"
+msgstr "Soat hozir boshlanadi va ⏹ bosilguncha yuradi. Ishlatilgan har bir daqiqa uchun to'lanadi ({0} / soat)."
+
 msgid "tech_add"
 msgstr "Qo'shish"
 
@@ -2479,6 +3439,24 @@ msgstr "Texnologik karta"
 msgid "tech_warehouse"
 msgstr "Qaysi ombordan olinadi"
 
+msgid "timer_pause"
+msgstr "To'xtatib turish / davom ettirish"
+
+msgid "timer_paused_state"
+msgstr "pauza"
+
+msgid "timer_per_hour"
+msgstr "/ soat"
+
+msgid "timer_running_state"
+msgstr "ketmoqda"
+
+msgid "timer_stop"
+msgstr "Tugatish: summa hisobga yoziladi"
+
+msgid "timer_stopped_state"
+msgstr "tugadi"
+
 msgid "tk_cooking"
 msgstr "Tayyorlanmoqda"
 
@@ -2493,6 +3471,45 @@ msgstr "Birinchi taom qo'shilganda buyurtma ochiladi"
 
 msgid "tk_not_sent"
 msgstr "Oshxonaga yuborilmagan"
+
+msgid "trusted_address"
+msgstr "Manzil (ixtiyoriy)"
+
+msgid "trusted_empty"
+msgstr "Ro'yxat bo'sh. O'ngda ism, telefon va limitni yozib saqlang."
+
+msgid "trusted_hint"
+msgstr "Limit faqat yangi qarzni to'xtatadi. Ro'yxatdan olib tashlangan odamning eski qarzi qoladi va Smena > Qarzlar da qaytariladi."
+
+msgid "trusted_limit"
+msgstr "Limit: eng ko'p qarz (so'm)"
+
+msgid "trusted_name"
+msgstr "Ism (masalan «Vali aka, qo'shni do'kon»)"
+
+msgid "trusted_new"
+msgstr "Yangi ishonchli mijoz"
+
+msgid "trusted_open"
+msgstr "Ro'yxatni ochish"
+
+msgid "trusted_owed_line"
+msgstr "Hozir qarzi: {0} · yana olishi mumkin: {1}"
+
+msgid "trusted_remove"
+msgstr "Ro'yxatdan olib tashlash"
+
+msgid "trusted_remove_ask"
+msgstr "{0} ro'yxatdan olib tashlansinmi? Endi unga qarz berib bo'lmaydi."
+
+msgid "trusted_remove_owes"
+msgstr "Uning qarzi {0} qoladi: Smena > Qarzlar da qaytariladi."
+
+msgid "trusted_settings_hint"
+msgstr "Keyin to'lashi mumkin bo'lgan odamlar: ismi, telefoni, manzili va o'z limiti. To'lov oynasidagi \"Qarz\" faqat shu ro'yxatni ko'rsatadi. Qarz qaytarish: Smena > Qarzlar."
+
+msgid "trusted_title"
+msgstr "Ishonchli mijozlar (qarzga)"
 
 msgid "unit_base_gram"
 msgstr "Og'irlik (gramm)"
@@ -2593,6 +3610,30 @@ msgstr "Bu amalni hozir bajarib bo'lmaydi."
 msgid "v_barcode_duplicate"
 msgstr "Bu shtrix-kod boshqa taomda bor."
 
+msgid "v_bill_cancel_denied"
+msgstr "Hisobni bekor qilishga huquqingiz yo'q."
+
+msgid "v_booking_closed"
+msgstr "Bu bron yopilgan yoki bekor qilingan."
+
+msgid "v_booking_denied"
+msgstr "Bronlar bilan ishlashga huquqingiz yo'q."
+
+msgid "v_booking_deposit_once"
+msgstr "Oldindan to'lov faqat bron yaratilganda olinadi."
+
+msgid "v_booking_deposit_short"
+msgstr "Bronning oldindan to'lovi yetmaydi."
+
+msgid "v_booking_no_table"
+msgstr "Kamida bitta stolni tanlang."
+
+msgid "v_booking_not_arrived"
+msgstr "Avval bronda «Mehmonlar keldi» ni bosing."
+
+msgid "v_booking_table_taken"
+msgstr "Bu stol shu vaqtga (±3 soat) boshqa bronda."
+
 msgid "v_cannot_deactivate_self"
 msgstr "O'zingizni o'chirib bo'lmaydi."
 
@@ -2601,6 +3642,12 @@ msgstr "Bunday kategoriya bor"
 
 msgid "v_category_not_empty"
 msgstr "Avval bu kategoriyadagi taomlarni o'chiring."
+
+msgid "v_change_waiter_denied"
+msgstr "Ofitsiantni almashtirishga huquqingiz yo'q."
+
+msgid "v_collection_too_big"
+msgstr "Inkassatsiya kassadagi puldan ko'p bo'lishi mumkin emas."
 
 msgid "v_combo_duplicate_part"
 msgstr "Bir taom kombo ichida ikki marta bo'lmasin"
@@ -2614,6 +3661,9 @@ msgstr "Bu oddiy taom, kombo emas"
 msgid "v_combo_part_inactive"
 msgstr "Kombodagi taomlardan biri menyuda yo'q (yashirilgan). Uni qaytaring yoki kombo tarkibini o'zgartiring"
 
+msgid "v_combo_part_stopped"
+msgstr "Kombodagi taomlardan biri tugagan (stop-listda)."
+
 msgid "v_combo_quantity"
 msgstr "Taom soni 1 dan 20 gacha bo'lishi kerak"
 
@@ -2623,6 +3673,33 @@ msgstr "Kombo kamida ikkita porsiyadan iborat bo'lishi kerak"
 msgid "v_courier_required"
 msgstr "Avval kuryerni tayinlang."
 
+msgid "v_debt_customer_required"
+msgstr "Qarz uchun mijozni tanlang."
+
+msgid "v_debt_denied"
+msgstr "Qarzga berishga huquqingiz yo'q."
+
+msgid "v_debt_limit_range"
+msgstr "Limit 0 dan katta bo'lishi kerak."
+
+msgid "v_debt_manage_denied"
+msgstr "Qarzlar bilan ishlashga huquqingiz yo'q."
+
+msgid "v_debt_no_limit"
+msgstr "Bu mijozga qarz limiti berilmagan."
+
+msgid "v_debt_over_limit"
+msgstr "Mijozning qarz limiti yetmaydi."
+
+msgid "v_debt_repay_too_much"
+msgstr "Mijoz bundan kam qarzdor."
+
+msgid "v_device_label_long"
+msgstr "Nom 40 belgidan oshmasin."
+
+msgid "v_device_online"
+msgstr "Bu kompyuter hozir ishlayapti: avval uni o'chiring."
+
 msgid "v_discount_range"
 msgstr "Chegirma 0 dan 100 gacha bo'lishi kerak."
 
@@ -2631,6 +3708,9 @@ msgstr "Bu taom kombo tarkibida. Avval kombodan olib tashlang"
 
 msgid "v_dish_inactive"
 msgstr "Bu taom menyuda yo'q."
+
+msgid "v_dish_stopped"
+msgstr "Bu taom tugagan (stop-listda). Avval stop-listdan chiqaring."
 
 msgid "v_guests_invalid"
 msgstr "Mehmonlar soni noto'g'ri."
@@ -2683,6 +3763,18 @@ msgstr "Juda oson kod (11111111 yoki 12345678 kabi). Boshqasini tanlang."
 msgid "v_master_pin_wrong"
 msgstr "PIN-kod noto'g'ri."
 
+msgid "v_move_denied"
+msgstr "Stolni almashtirishga huquqingiz yo'q."
+
+msgid "v_move_not_table"
+msgstr "Faqat stol buyurtmasini o'tkazish mumkin."
+
+msgid "v_move_nothing"
+msgstr "Kamida bitta taomni tanlang."
+
+msgid "v_move_same_table"
+msgstr "Bu o'sha stol."
+
 msgid "v_name_required"
 msgstr "Nomini kiriting."
 
@@ -2707,11 +3799,29 @@ msgstr "Bu sizning buyurtmangiz emas."
 msgid "v_note_too_long"
 msgstr "Izoh juda uzun (200 belgigacha)."
 
+msgid "v_order_bill_printed"
+msgstr "Hisob chop etilgan, buyurtma qulflangan. O'zgartirish uchun avval hisobni bekor qiling."
+
 msgid "v_order_closed"
 msgstr "Buyurtma allaqachon yopilgan."
 
 msgid "v_order_empty"
 msgstr "Buyurtma bo'sh."
+
+msgid "v_order_fiscalized"
+msgstr "Bu buyurtma Soliqqa yuborilgan: o'zgartirish uchun qaytarish cheki kerak."
+
+msgid "v_order_not_paid"
+msgstr "Bu buyurtma to'lanmagan."
+
+msgid "v_order_not_yours"
+msgstr "Bu boshqa ofitsiantning buyurtmasi. Uni o'zgartirishga huquqingiz yo'q."
+
+msgid "v_order_refunded"
+msgstr "Bu buyurtma bo'yicha pul qaytarilgan: uni o'zgartirib yoki qayta ochib bo'lmaydi."
+
+msgid "v_order_shift_closed"
+msgstr "Bu buyurtmaning smenasi yopilgan: Z-hisobot chiqqan, o'zgartirib bo'lmaydi."
 
 msgid "v_orders_still_open"
 msgstr "Ochiq buyurtmalar bor. Avval ularni to'lang yoki bekor qiling."
@@ -2725,11 +3835,26 @@ msgstr "Egasi rolini o'zgartirib bo'lmaydi."
 msgid "v_package_invalid"
 msgstr "Qadoq kodi faqat raqamlardan iborat bo'lishi kerak."
 
+msgid "v_payment_kind_invalid"
+msgstr "To'lov: naqd, karta yoki o'tkazma bo'lsin."
+
 msgid "v_payment_method_invalid"
 msgstr "To'lov turi noto'g'ri."
 
 msgid "v_payment_sum_mismatch"
 msgstr "To'lovlar yig'indisi hisob summasiga teng emas."
+
+msgid "v_payment_type_duplicate"
+msgstr "Bunday nomli to'lov turi bor."
+
+msgid "v_payment_type_invalid"
+msgstr "Bu to'lov turi endi yo'q yoki yashirilgan. Oynani yopib, qayta oching."
+
+msgid "v_payment_type_kind_used"
+msgstr "Bu tur bilan to'lovlar bor: uning to'lov turini o'zgartirib bo'lmaydi. Yangi tur yarating."
+
+msgid "v_payment_type_name_long"
+msgstr "Nom 40 belgidan oshmasin."
 
 msgid "v_percent_range"
 msgstr "Foiz 0 dan 100 gacha bo'lishi kerak."
@@ -2742,6 +3867,9 @@ msgstr "PostgreSQL dasturlari (pg_dump) topilmadi. PostgreSQL shu kompyuterda o'
 
 msgid "v_phone_invalid"
 msgstr "Telefon raqami noto'g'ri."
+
+msgid "v_phone_taken"
+msgstr "Bu telefon boshqa mijozda bor."
 
 msgid "v_photo_source_big"
 msgstr "Rasm fayli juda katta (25 MB gacha)."
@@ -2757,6 +3885,15 @@ msgstr "PIN 1 dan 4 gacha raqam bo'lishi kerak."
 
 msgid "v_pin_required"
 msgstr "PIN-kod kiriting."
+
+msgid "v_plan_outside"
+msgstr "Stol sxemadan tashqarida."
+
+msgid "v_plan_overlap"
+msgstr "Bu joyda boshqa stol bor."
+
+msgid "v_prefix_long"
+msgstr "Nomning boshi 20 belgidan oshmasin."
 
 msgid "v_price_negative"
 msgstr "Narx manfiy bo'lishi mumkin emas."
@@ -2803,6 +3940,24 @@ msgstr "Matn juda uzun (500 belgigacha)."
 msgid "v_receipt_too_many_lines"
 msgstr "Bitta kirimda 300 tadan ko'p qator bo'lmasin"
 
+msgid "v_refund_denied"
+msgstr "Pulni qaytarishga huquqingiz yo'q."
+
+msgid "v_refund_more_than_debt"
+msgstr "Bu buyurtmaning qarzi bundan kam."
+
+msgid "v_refund_no_cash"
+msgstr "Kassada buncha naqd pul yo'q."
+
+msgid "v_refund_no_debt"
+msgstr "Bu buyurtma qarzga olinmagan."
+
+msgid "v_refund_nothing"
+msgstr "Qaytariladigan taomni tanlang."
+
+msgid "v_reopen_denied"
+msgstr "Bunga huquqingiz yo'q (To'langan buyurtmani o'zgartirish / qayta ochish)."
+
 msgid "v_reset_word"
 msgstr "Tasdiqlash so'zi noto'g'ri: TOZALASH (yoki ОЧИСТИТЬ) deb yozing."
 
@@ -2815,6 +3970,15 @@ msgstr "Bu rolda xodimlar bor."
 msgid "v_seats_range"
 msgstr "O'rinlar soni 1 dan 50 gacha."
 
+msgid "v_service_is_vip"
+msgstr "VIP xizmatga vaqt qo'shilmaydi: u o'zi yuradi."
+
+msgid "v_service_not_dish"
+msgstr "Bu xizmat: uni \"Xizmat\" tugmasi bilan qo'shing."
+
+msgid "v_service_time_range"
+msgstr "Vaqt 5 daqiqadan 24 soatgacha bo'lishi kerak."
+
 msgid "v_shift_already_open"
 msgstr "Smena allaqachon ochiq."
 
@@ -2824,11 +3988,32 @@ msgstr "Bunday yetkazib beruvchi bor"
 msgid "v_system_role_locked"
 msgstr "Standart rolni o'chirib yoki nomini o'zgartirib bo'lmaydi."
 
+msgid "v_table_busy"
+msgstr "Bu stolda hozir boshqa ochiq buyurtma bor. Avval uni yoping."
+
 msgid "v_table_duplicate"
 msgstr "Bu zalda bunday stol bor."
 
 msgid "v_table_has_orders"
 msgstr "Bu stolda buyurtmalar tarixi bor, o'chirib bo'lmaydi."
+
+msgid "v_table_range"
+msgstr "Raqamlar 0 dan 9999 gacha bo'lsin, «dan» «gacha»dan katta bo'lmasin."
+
+msgid "v_table_too_many"
+msgstr "Bir marta ko'pi bilan 200 ta stol yaratish mumkin."
+
+msgid "v_timer_combo"
+msgstr "Vaqt bo'yicha xizmat komboga kirmaydi."
+
+msgid "v_timer_line"
+msgstr "Xizmatga vaqt qo'shish uchun qatordagi + tugmasini bosing."
+
+msgid "v_timer_running"
+msgstr "VIP xizmat hali tugatilmagan: avval ⏹ ni bosing."
+
+msgid "v_timer_stopped"
+msgstr "Bu vaqt allaqachon tugatilgan."
 
 msgid "v_tin_invalid"
 msgstr "STIR 9 ta raqamdan iborat bo'lishi kerak."
@@ -2863,6 +4048,9 @@ msgstr "Bu versiya serverdagidan yangi emas."
 msgid "v_vat_invalid"
 msgstr "QQS 0 dan 100 gacha bo'lishi kerak."
 
+msgid "v_waiter_invalid"
+msgstr "Bu xodim buyurtma qabul qila olmaydi."
+
 msgid "v_warehouse_duplicate"
 msgstr "Bunday nomli ombor bor"
 
@@ -2874,6 +4062,15 @@ msgstr "Asosiy ombor doim bo'lishi kerak: avval boshqasini asosiy qiling"
 
 msgid "v_warehouse_required"
 msgstr "Omborni tanlang (faol ombor bo'lishi kerak)"
+
+msgid "waiter_change"
+msgstr "Ofitsiantni almashtirish"
+
+msgid "waiter_changed"
+msgstr "Buyurtma boshqa ofitsiantga berildi."
+
+msgid "waiter_pick_title"
+msgstr "Buyurtmani kimga berish?"
 
 msgid "web_admin"
 msgstr "Boshqaruv"

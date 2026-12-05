@@ -40,6 +40,7 @@ class StockMovementType(models.IntegerChoices):
     SALE = 1
     WASTE = 2
     ADJUSTMENT = 3
+    REFUND = 4  # desktop 1.4.33+: ingredients of refunded portions back into stock
 
 
 class ReceiptStatus(models.IntegerChoices):
@@ -241,6 +242,11 @@ class Order(Synced):
     cancelled_at = models.DateTimeField(null=True)
     cancelled_by_sid = models.IntegerField(null=True)
     cancel_reason = models.CharField(max_length=200, null=True, blank=True)
+    # desktop 1.4.27+: a paid order opened again / its payment changed / its bill cancelled (control page)
+    reopen_count = models.IntegerField(default=0)
+    payment_edit_count = models.IntegerField(default=0)
+    bill_cancel_count = models.IntegerField(default=0)
+    reopen_note = models.CharField(max_length=200, null=True, blank=True)
 
     class Meta:
         constraints = [Synced.unique("uniq_order")]
@@ -308,3 +314,53 @@ class KitchenNotice(Synced):
 
     class Meta:
         constraints = [Synced.unique("uniq_notice")]
+
+
+class Refund(Synced):
+    """Money given back for a paid order (desktop 1.4.33+), counted in the shift it was made in. Never changed."""
+    order_sid = models.IntegerField()
+    shift_sid = models.IntegerField()
+    user_sid = models.IntegerField()
+    created_at = models.DateTimeField()
+    amount = models.DecimalField(**MONEY)
+    method = models.IntegerField(choices=PaymentMethod.choices)   # cash, card, transfer, or debt (the debt goes down)
+    customer_sid = models.IntegerField(null=True)
+    reason = models.CharField(max_length=200, blank=True)
+    return_to_stock = models.BooleanField(default=False)
+
+    class Meta:
+        constraints = [Synced.unique("uniq_refund")]
+        indexes = [models.Index(fields=["restaurant", "created_at"], name="refund_date_idx")]
+
+
+class DebtRepayment(Synced):
+    """A customer paid back (part of) a debt (desktop 1.4.32+)."""
+    customer_sid = models.IntegerField()
+    amount = models.DecimalField(**MONEY)
+    method = models.IntegerField(choices=PaymentMethod.choices)
+    shift_sid = models.IntegerField()
+    user_sid = models.IntegerField()
+    created_at = models.DateTimeField()
+
+    class Meta:
+        constraints = [Synced.unique("uniq_repayment")]
+
+
+class BookingMoneyKind(models.IntegerChoices):
+    TAKEN = 0
+    RETURNED = 1
+    KEPT = 2
+
+
+class BookingMoney(Synced):
+    """A booking deposit taken, given back or kept (desktop 1.4.34+)."""
+    booking_sid = models.IntegerField()
+    kind = models.IntegerField(choices=BookingMoneyKind.choices)
+    amount = models.DecimalField(**MONEY)
+    method = models.IntegerField(null=True, choices=PaymentMethod.choices)
+    shift_sid = models.IntegerField()
+    user_sid = models.IntegerField()
+    created_at = models.DateTimeField()
+
+    class Meta:
+        constraints = [Synced.unique("uniq_booking_money")]

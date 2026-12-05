@@ -90,7 +90,9 @@ def apply_batch(restaurant, data: dict) -> int:
                  payment_method=o.get("PaymentMethod"), shift_sid=o.get("ShiftId"), type=o.get("Type", 0),
                  customer_sid=o.get("CustomerId"), delivery_fee=_d(o.get("DeliveryFee")), courier_sid=o.get("CourierId"),
                  guests=o.get("Guests"), waiter_percent=_d(o.get("WaiterPercent")), waiter_earned=_d(o.get("WaiterEarned")),
-                 cancelled_at=_dt(o.get("CancelledAt")), cancelled_by_sid=o.get("CancelledById"), cancel_reason=o.get("CancelReason"))
+                 cancelled_at=_dt(o.get("CancelledAt")), cancelled_by_sid=o.get("CancelledById"), cancel_reason=o.get("CancelReason"),
+                 reopen_count=o.get("ReopenCount", 0), payment_edit_count=o.get("PaymentEditCount", 0),
+                 bill_cancel_count=o.get("BillCancelCount", 0), reopen_note=o.get("ReopenNote"))
             for o in orders]
     _upsert(m.Order, restaurant, rows, _fields(rows))
 
@@ -135,6 +137,18 @@ def apply_batch(restaurant, data: dict) -> int:
                     quantity=n["Quantity"], created_at=_dt(n["CreatedAt"])) for n in data.get("KitchenNotices") or []]
     _upsert(m.KitchenNotice, restaurant, notices, _fields(notices))
 
+    # Money besides the bills (desktop 1.4.38+). The refund lines are not needed by any page.
+    refunds = [dict(sid=r["Id"], order_sid=r["OrderId"], shift_sid=r["ShiftId"], user_sid=r["UserId"], created_at=_dt(r["CreatedAt"]),
+                    amount=_d(r["Amount"]), method=r["Method"], customer_sid=r.get("CustomerId"), reason=(r.get("Reason") or "")[:200],
+                    return_to_stock=r.get("ReturnToStock", False)) for r in data.get("Refunds") or []]
+    _upsert(m.Refund, restaurant, refunds, _fields(refunds))
+    repayments = [dict(sid=r["Id"], customer_sid=r["CustomerId"], amount=_d(r["Amount"]), method=r["Method"], shift_sid=r["ShiftId"],
+                       user_sid=r["UserId"], created_at=_dt(r["CreatedAt"])) for r in data.get("DebtRepayments") or []]
+    _upsert(m.DebtRepayment, restaurant, repayments, _fields(repayments))
+    money = [dict(sid=b["Id"], booking_sid=b["BookingId"], kind=b["Kind"], amount=_d(b["Amount"]), method=b.get("Method"),
+                  shift_sid=b["ShiftId"], user_sid=b["UserId"], created_at=_dt(b["CreatedAt"])) for b in data.get("BookingMoney") or []]
+    _upsert(m.BookingMoney, restaurant, money, _fields(money))
+
     restaurant.last_sync_at = dj_tz.now()
     restaurant.last_app_version = (data.get("AppVersion") or "")[:20]
     restaurant.save(update_fields=["last_sync_at", "last_app_version"])
@@ -143,10 +157,10 @@ def apply_batch(restaurant, data: dict) -> int:
 
 def wipe(restaurant, everything=False):
     """The restaurant started from zero: delete the same data here.
-    "sales": orders, payments, shifts, cash/stock history, kitchen notices.
+    "sales": orders, payments, shifts, cash/stock history, kitchen notices, refunds, debt repayments, booking deposits.
     "all": also menu, recipes, ingredients, customers and staff (the restaurant sends the remaining owners,
     halls and tables again right after, because its cursor starts over)."""
-    sales = (m.KitchenNotice, m.Payment, m.OrderLine, m.StockReceiptLine, m.StockReceipt, m.StockMovement, m.CashMovement, m.Order, m.Shift)
+    sales = (m.Refund, m.DebtRepayment, m.BookingMoney, m.KitchenNotice, m.Payment, m.OrderLine, m.StockReceiptLine, m.StockReceipt, m.StockMovement, m.CashMovement, m.Order, m.Shift)
     more = (m.Customer, m.RecipeLine, m.StockBalance, m.Supplier, m.Dish, m.Category, m.Ingredient, m.Staff) if everything else ()
     for model in sales + more:
         model.objects.filter(restaurant=restaurant).delete()

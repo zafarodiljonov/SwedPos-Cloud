@@ -2,7 +2,7 @@
 
 Paste everything below the line into a new Claude Code chat to continue with full context. Keep it up to date when the project state changes.
 
-Last updated: 2026-11-14 · `main` (deployed)
+Last updated: 2026-12-05 · `main` (deployed); branch `feature/money-flows` waiting for deploy
 
 ---
 
@@ -27,6 +27,8 @@ Login with phone + password (owners/managers; SwedPos staff = superusers in `/ad
 Restaurants on the site: the owner's test PC (rename to "TEST - Zafar PC"); the real Maroqand is created at the restaurant (desktop repo `SwedPos_USB` guide, section 11). Never paste old terminal output back into the SSH window: it re-runs the commands (it emptied `.env` once).
 
 **Purchases and warehouses (2026-11-23, branch `feature/desktop-1.4.14-sync`, not deployed):** the stock page now also shows purchases of the period (tile), value by warehouse, purchases by supplier and by item, and how many dishes have no tech card (`Analytics.purchases` = port of the desktop's `ReportService.PurchasesAsync`; `builder.py` `stock`). New synced data: warehouses, suppliers, stock balances (reference, sent whole), arrivals with lines (`Receipts`, only posted/cancelled, sent again when cancelled), `StockMovement.warehouse_sid/receipt_sid`, `Dish.is_combo`, `Ingredient.is_active/kind`; hidden items are not listed. Migration `sync/0002`: **run `migrate` when deploying**. Golden fixtures regenerated (they now include `purchases`). Needs desktop 1.4.15+ to send arrivals. 40 tests.
+
+**Debt, deposits, refunds (2026-12-05, not deployed):** branch `feature/debt-payments` adds payment methods Debt (4) and Deposit (5) (migrations `sync/0003`, `0004`); branch `feature/money-flows` (built on it) adds the money besides the bills: models `Refund`, `DebtRepayment`, `BookingMoney`, `StockMovementType.REFUND`, order counters `reopen_count` / `payment_edit_count` / `bill_cancel_count` / `reopen_note` (migration `sync/0005`); the analytics port has refunds and net sales on the overview, a refunds column in the sales tables, the "money besides the bills" block on payments, refunds and edited paid orders on control, profit = sales − refunds − (cost − cost returned to stock), and the shift "expected cash" now counts debt repaid in cash, cash refunds and cash deposits exactly like the desktop's shift report. Needs desktop **1.4.38+** to send refunds/repayments/booking money. Golden fixtures regenerated (the week now has refunds, a debt, a banquet deposit and a reopened order). **Deploy `feature/money-flows` (it contains `feature/debt-payments`) and run `migrate` before restaurants use debt or bookings.** 40 tests.
 
 ### Next
 1. Set the daily check in the panel Cron (step 13), then Back up now once. Connect the real Maroqand restaurant at the opening.

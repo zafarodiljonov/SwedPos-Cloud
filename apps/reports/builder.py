@@ -146,7 +146,8 @@ class Builder:
 
     @staticmethod
     def method_name(key):
-        return {"Cash": T("btn_pay_cash"), "Card": T("btn_pay_card"), "Transfer": T("pay_transfer_short")}.get(key, T("an_mixed"))
+        return {"Cash": T("btn_pay_cash"), "Card": T("btn_pay_card"), "Transfer": T("pay_transfer_short"),
+                "Debt": T("pay_debt"), "Deposit": T("pay_deposit")}.get(key, T("an_mixed"))
 
     def key_name(self, key):
         return {"DineIn": T("report_dine_in"), "Takeaway": T("order_type_takeaway"), "Delivery": T("order_type_delivery")}.get(key) or self.method_name(key)
@@ -176,6 +177,11 @@ class Builder:
                        k["cancelled"]["change_percent"], higher_is_better=False),
                   tile(T("an_waiter_earned"), money(k["waiter_earned"]["value"]), k["waiter_earned"]["change_percent"])),
         ]
+        # Refunds are shown only when there were some (now or in the period before), like the desktop.
+        if k["refunds"]["value"] != 0 or k["refunds"]["previous"] != 0:
+            out.append(tiles(
+                tile(T("refund_shift_row"), money(k["refunds"]["value"]), k["refunds"]["change_percent"], higher_is_better=False, note=T("an_refunds_note")),
+                tile(T("refund_net"), money(k["net_revenue"]["value"]), k["net_revenue"]["change_percent"], note=T("an_net_note"))))
         g = o["granularity"]
 
         def label(d):
@@ -200,7 +206,7 @@ class Builder:
                        .col(T("an_previous_period"), NUMBER).col(T("an_change"), PERCENT))
         for key, name in (("revenue", "an_revenue"), ("orders", "an_orders"), ("average_check", "report_avg"), ("guests", "an_guests"),
                           ("average_per_guest", "an_per_guest"), ("profit", "recipe_profit"), ("margin_percent", "recipe_margin"),
-                          ("discounts", "shift_discounts"), ("delivery_fees", "delivery_fee"), ("cancelled", "an_cancelled"),
+                          ("refunds", "refund_shift_row"), ("net_revenue", "refund_net"), ("discounts", "shift_discounts"), ("delivery_fees", "delivery_fee"), ("cancelled", "an_cancelled"),
                           ("cancelled_amount", "an_cancelled_amount"), ("waiter_earned", "an_waiter_earned")):
             kt.row(T(name), k[key]["value"], k[key]["previous"], k[key]["change_percent"])
         return out
@@ -234,10 +240,11 @@ class Builder:
     def period_table(self, title, rows, months):
         t = (Table(title).col(T("an_month") if months else T("an_day"), TEXT if months else DATE).col(T("an_orders"), INT)
              .col(T("an_guests"), INT).col(T("an_revenue"), MONEY).col(T("report_avg"), MONEY).col(T("shift_discounts"), MONEY)
-             .col(T("btn_pay_cash"), MONEY).col(T("btn_pay_card"), MONEY).col(T("pay_transfer_short"), MONEY).col(T("recipe_profit"), MONEY))
+             .col(T("btn_pay_cash"), MONEY).col(T("btn_pay_card"), MONEY).col(T("pay_transfer_short"), MONEY).col(T("refund_shift_row"), MONEY)
+             .col(T("recipe_profit"), MONEY))
         for r in rows:
             t.row(self.month_name(r["start"]) if months else r["start"], r["orders"], r["guests"], r["revenue"], r["average_check"],
-                  r["discounts"], r["cash"], r["card"], r["transfer"], r["profit"])
+                  r["discounts"], r["cash"], r["card"], r["transfer"], r["refunds"], r["profit"])
         return t
 
     # ================= payments =================
@@ -260,13 +267,30 @@ class Builder:
             for r in items:
                 t.row(self.month_name(r["start"]) if months else r["start"], r["cash"], r["card"], r["transfer"], r["total"])
             return t
-        return [
+        out = [
             tiles(*ts),
             card(T("an_payments_by_" + ("month" if by_month else "day")), {"kind": "bar", "points": points}),
             columns(card(T("an_payments_by_day"), table_block(self.keep(methods(T("an_payments_by_day"), [d for d in p["daily"] if d["total"] > 0 or f.days <= 31], False)))),
                     card(T("an_monthly"), table_block(self.keep(methods(T("an_monthly"), p["monthly"], True))))),
-            card(T("an_shifts_cash"), table_block(self.keep(self.shift_table(T("an_shifts_cash"), p["shifts"])))),
         ]
+        if p["flows"]["any"]:
+            out.append(card(T("an_money_flows"), table_block(self.keep(self.flows_table(p["flows"]))), note=T("an_flows_note")))
+        out.append(card(T("an_shifts_cash"), table_block(self.keep(self.shift_table(T("an_shifts_cash"), p["shifts"])))))
+        return out
+
+    @staticmethod
+    def flows_table(fl):
+        """Money besides the bills: refunds by how they went back, debt repaid, booking deposits (only rows that are not 0)."""
+        t = Table(T("an_money_flows")).col(T("an_figure")).col(T("an_amount"), MONEY)
+        refund, repaid = T("refund_shift_row"), T("debt_repaid_shift")
+        for text, value in ((f"{refund} · {T('btn_pay_cash')}", fl["refunds_cash"]), (f"{refund} · {T('btn_pay_card')}", fl["refunds_card"]),
+                            (f"{refund} · {T('pay_transfer_short')}", fl["refunds_transfer"]), (f"{refund} · {T('refund_to_debt')}", fl["refunds_debt"]),
+                            (f"{repaid} · {T('btn_pay_cash')}", fl["debt_repaid_cash"]), (f"{repaid} · {T('an_flows_card_transfer')}", fl["debt_repaid_other"]),
+                            (T("booking_shift_taken"), fl["deposits_taken"]), (T("booking_shift_returned"), fl["deposits_returned"]),
+                            (T("booking_shift_kept"), fl["deposits_kept"])):
+            if value != 0:
+                t.row(text, value)
+        return t
 
     def shift_table(self, title, rows):
         t = (Table(title).col("№").col(T("an_opened"), DATETIME).col(T("an_closed"), DATETIME).col(T("an_opened_by"))
@@ -416,6 +440,15 @@ class Builder:
         removed = Table(T("an_removed_dishes")).col(T("an_time"), DATETIME).col("№").col(T("order_dish")).col(T("order_qty"), INT)
         for r in c["removed_dishes"]:
             removed.row(r["created_at_utc"], str(r["order_id"]), self.pick(r["name_uz"], r["name_ru"]), r["quantity"])
+        refunds = (Table(T("refund_shift_row")).col(T("an_time"), DATETIME).col("№").col(T("an_who")).col(T("an_reason"))
+                   .col(T("refund_how")).col(T("an_amount"), MONEY).col(T("an_to_stock")))
+        for r in c["refunds"]:
+            refunds.row(r["created_at_utc"], str(r["order_id"]), r["by"], r["reason"],
+                        T("refund_to_debt") if r["method"] == "Debt" else self.method_name(r["method"]), r["amount"], "✓" if r["return_to_stock"] else "")
+        edited = (Table(T("an_edited_orders")).col(T("an_paid_at"), DATETIME).col("№").col(T("an_waiter")).col(T("paid_reopen"), INT)
+                  .col(T("paid_change_payment"), INT).col(T("an_bill_cancels"), INT).col(T("an_total"), MONEY).col(T("an_reason")))
+        for r in c["edited_orders"]:
+            edited.row(r["paid_at_utc"], str(r["order_id"]), r["waiter"], r["reopens"], r["payment_edits"], r["bill_cancels"], r["total"], r["note"] or "")
         return [
             tiles(tile(T("an_cancelled"), money(len(c["cancelled"])), note=money(sum((r["amount"] for r in c["cancelled"]), Decimal(0)))),
                   tile(T("an_cancelled_after_kitchen"), money(sum(1 for r in c["cancelled"] if r["was_sent_to_kitchen"])), note=T("an_food_wasted")),
@@ -423,11 +456,15 @@ class Builder:
                        note=f"{sum(r['orders'] for r in c['discounts'])} {T('an_orders_lower')}"),
                   tile(T("an_removed_dishes"), money(sum(r["quantity"] for r in c["removed_dishes"])), note=T("an_removed_note")),
                   tile(T("an_cash_differences"), money(sum((r["difference"] for r in c["shift_differences"]), Decimal(0))),
-                       note=f"{len(c['shift_differences'])} {T('an_shifts_lower')}")),
+                       note=f"{len(c['shift_differences'])} {T('an_shifts_lower')}"),
+                  tile(T("refund_shift_row"), money(sum((r["amount"] for r in c["refunds"]), Decimal(0))), note=f"{len(c['refunds'])} {T('an_times_lower')}"),
+                  tile(T("an_edited_orders"), money(len(c["edited_orders"])), note=T("an_edited_note"))),
             card(T("an_cancelled_orders"), table_block(self.keep(t))),
             columns(card(T("an_discounts_by_waiter"), table_block(self.keep(discounts))),
                     card(T("an_removed_dishes"), table_block(self.keep(removed)))),
             card(T("an_cash_differences"), table_block(self.keep(self.shift_table(T("an_cash_differences"), c["shift_differences"])))),
+            card(T("refund_shift_row"), table_block(self.keep(refunds))),
+            card(T("an_edited_orders"), table_block(self.keep(edited))),
         ]
 
     # ================= stock =================

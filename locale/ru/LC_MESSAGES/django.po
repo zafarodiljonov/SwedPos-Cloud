@@ -43,6 +43,9 @@ msgstr "Сумма"
 msgid "an_avg_price"
 msgstr "Средняя цена (за ед.)"
 
+msgid "an_bill_cancels"
+msgstr "Отмена счёта"
+
 msgid "an_bln"
 msgstr "млрд"
 
@@ -103,6 +106,9 @@ msgstr "День"
 msgid "an_days"
 msgstr "дн."
 
+msgid "an_debt"
+msgstr "Долг"
+
 msgid "an_delivery_avg"
 msgstr "Средний чек доставки"
 
@@ -121,6 +127,12 @@ msgstr "Продано порций"
 msgid "an_earned"
 msgstr "Заработал"
 
+msgid "an_edited_note"
+msgstr "открыты заново, изменена оплата или отменён счёт"
+
+msgid "an_edited_orders"
+msgstr "Изменённые оплаченные заказы"
+
 msgid "an_expected_cash"
 msgstr "Должно быть"
 
@@ -129,6 +141,12 @@ msgstr "Показатель"
 
 msgid "an_first_order"
 msgstr "первый заказ в этом периоде"
+
+msgid "an_flows_card_transfer"
+msgstr "карта / перевод"
+
+msgid "an_flows_note"
+msgstr "Возвраты, оплаты долгов и предоплаты броней по дню, когда они сделаны. Долги и брони не относятся к залу или официанту: при выбранном зале, официанте или типе не показываются."
 
 msgid "an_food_paid"
 msgstr "Сумма за еду"
@@ -149,7 +167,7 @@ msgid "an_heatmap"
 msgstr "Выручка по дням недели и часам"
 
 msgid "an_hint_control"
-msgstr "Отмены, скидки, блюда, убранные после кухни, и расхождения в кассе."
+msgstr "Отмены, скидки, блюда, убранные после кухни, расхождения в кассе, возвраты и изменённые оплаченные заказы."
 
 msgid "an_hint_customers"
 msgstr "Клиенты с заказами по телефону и курьеры."
@@ -158,7 +176,7 @@ msgid "an_hint_overview"
 msgstr "Главные показатели в сравнении с таким же прошлым периодом."
 
 msgid "an_hint_payments"
-msgstr "Наличные, карта и перевод: по дням, месяцам и кассе смен."
+msgstr "Наличные, карта и перевод: по дням, месяцам и кассе смен; возвраты, оплаты долгов и предоплаты броней."
 
 msgid "an_hint_payroll"
 msgstr "Сколько процентов заработал каждый официант за месяц, по столам."
@@ -208,6 +226,9 @@ msgstr "Смешанная"
 msgid "an_mln"
 msgstr "млн"
 
+msgid "an_money_flows"
+msgstr "Движение денег вне счетов"
+
 msgid "an_month"
 msgstr "Месяц"
 
@@ -216,6 +237,9 @@ msgstr "По месяцам"
 
 msgid "an_months"
 msgstr "Янв|Фев|Мар|Апр|Май|Июн|Июл|Авг|Сен|Окт|Ноя|Дек"
+
+msgid "an_net_note"
+msgstr "выручка − возвраты"
 
 msgid "an_new"
 msgstr "Новый"
@@ -295,6 +319,9 @@ msgstr "Столы и залы"
 msgid "an_page_waiters"
 msgstr "Официанты"
 
+msgid "an_paid_at"
+msgstr "Оплачен"
+
 msgid "an_payments"
 msgstr "Способы оплаты"
 
@@ -361,6 +388,9 @@ msgstr "за период, приходов: {0}"
 msgid "an_reason"
 msgstr "Причина"
 
+msgid "an_refunds_note"
+msgstr "деньги, возвращённые по оплаченным заказам"
+
 msgid "an_removed_dishes"
 msgstr "Блюда, убранные после кухни"
 
@@ -415,6 +445,12 @@ msgstr "тыс."
 msgid "an_time"
 msgstr "Время"
 
+msgid "an_times_lower"
+msgstr "раз"
+
+msgid "an_to_stock"
+msgstr "На склад"
+
 msgid "an_top_customers"
 msgstr "Самые активные клиенты"
 
@@ -459,6 +495,9 @@ msgstr "Средняя выручка за день недели"
 
 msgid "an_weekdays"
 msgstr "Пн|Вт|Ср|Чт|Пт|Сб|Вс"
+
+msgid "an_who"
+msgstr "Кто"
 
 msgid "an_with_phone"
 msgstr "с номером телефона"
@@ -649,6 +688,162 @@ msgstr "Восстановлено. Прежнее состояние сохра
 msgid "backup_title"
 msgstr "Резервные копии"
 
+msgid "bill_cancel"
+msgstr "Отменить счёт"
+
+msgid "bill_cancel_ask"
+msgstr "Отменить напечатанный счёт? Заказ снова можно будет менять. Это учитывается на странице контроля владельца."
+
+msgid "bill_cancelled"
+msgstr "Счёт отменён. Заказ можно менять."
+
+msgid "bill_lock_saved"
+msgstr "Сохранено."
+
+msgid "bill_lock_setting"
+msgstr "Блокировать заказ после печати счёта"
+
+msgid "bill_lock_setting_hint"
+msgstr "После того как гость увидел счёт, никто не может убрать блюдо или изменить скидку. Только сотрудник с правом «Отменять напечатанный пречек» может отменить счёт и изменить заказ."
+
+msgid "bill_lock_title"
+msgstr "Заказы"
+
+msgid "bill_locked"
+msgstr "Счёт напечатан в {0}. Заказ заблокирован."
+
+msgid "bill_locked_hint"
+msgstr "Блюда, количество и скидку менять нельзя. Оплату принять можно."
+
+msgid "board_cooking"
+msgstr "ГОТОВИТСЯ"
+
+msgid "board_empty"
+msgstr "Пока заказов нет"
+
+msgid "board_ready"
+msgstr "ГОТОВО — ЗАБИРАЙТЕ"
+
+msgid "board_setting"
+msgstr "Этот компьютер — табло заказов (ТВ)"
+
+msgid "board_setting_hint"
+msgstr "Телевизор у стойки «с собой»: гость видит, как его номер переходит из «Готовится» в «Готово». Программа открывается на этом экране без PIN."
+
+msgid "booking_arrived"
+msgstr "Гости пришли"
+
+msgid "booking_arrived_done"
+msgstr "Гости пришли: при оплате счёта предоплата вычтется сама."
+
+msgid "booking_back_card"
+msgstr "Вернуть на карту"
+
+msgid "booking_back_cash"
+msgstr "Вернуть нал."
+
+msgid "booking_bad_time"
+msgstr "Укажите дату и время (например 19:00)."
+
+msgid "booking_cancel"
+msgstr "Отменить"
+
+msgid "booking_cancel_ask"
+msgstr "Отменить бронь? Предоплата вернётся или удержится, как выбрано. Причина:"
+
+msgid "booking_cancel_reasons"
+msgstr "Гости не пришли|Гость отменил|Перенос даты|Другое"
+
+msgid "booking_cancelled_done"
+msgstr "Бронь отменена."
+
+msgid "booking_close"
+msgstr "Закрыть бронь"
+
+msgid "booking_closed_done"
+msgstr "Бронь закрыта."
+
+msgid "booking_col_deposit"
+msgstr "Предоплата"
+
+msgid "booking_col_guests"
+msgstr "Гостей"
+
+msgid "booking_col_tables"
+msgstr "Столы"
+
+msgid "booking_date"
+msgstr "Дата"
+
+msgid "booking_deposit"
+msgstr "Предоплата (0 = нет)"
+
+msgid "booking_deposit_used"
+msgstr "Предоплата вычтена: −{0} ({1}). Ниже оплатите остаток."
+
+msgid "booking_empty"
+msgstr "На этот день броней нет."
+
+msgid "booking_guests_short"
+msgstr "чел."
+
+msgid "booking_keep"
+msgstr "Удержать"
+
+msgid "booking_left"
+msgstr "Остаток предоплаты: {0} (взято {1}, ушло в счёт {2})"
+
+msgid "booking_left_how"
+msgstr "Что делать с остатком предоплаты:"
+
+msgid "booking_new"
+msgstr "Новая бронь"
+
+msgid "booking_no_deposit"
+msgstr "Предоплаты нет."
+
+msgid "booking_note"
+msgstr "Примечание (меню, торт, оформление...)"
+
+msgid "booking_saved"
+msgstr "Бронь сохранена."
+
+msgid "booking_shift_kept"
+msgstr "Удержано предоплат"
+
+msgid "booking_shift_returned"
+msgstr "Возвращено предоплат"
+
+msgid "booking_shift_taken"
+msgstr "Взято предоплат за брони"
+
+msgid "booking_status_arrived"
+msgstr "Пришли"
+
+msgid "booking_status_booked"
+msgstr "Бронь"
+
+msgid "booking_status_cancelled"
+msgstr "Отменена"
+
+msgid "booking_status_closed"
+msgstr "Закрыта"
+
+msgid "booking_tables"
+msgstr "Столы (можно несколько)"
+
+msgid "booking_tag"
+msgstr "Бронь"
+
+msgid "booking_time"
+msgstr "Время"
+
+msgid "booking_title"
+msgstr "Брони"
+
+msgid "booking_today"
+msgstr "Сегодня"
+
 msgid "btn_apply"
 msgstr "Выполнить"
 
@@ -696,6 +891,48 @@ msgstr "Причина отмены"
 
 msgid "cancel_reasons"
 msgstr "Гость ушёл|Ошибочный заказ|Долгое ожидание|Гость передумал|Блюдо закончилось"
+
+msgid "cd_change"
+msgstr "Сдача"
+
+msgid "cd_discount"
+msgstr "Скидка"
+
+msgid "cd_given"
+msgstr "Получено"
+
+msgid "cd_idle_text"
+msgstr "Надпись в простое (под логотипом)"
+
+msgid "cd_paying"
+msgstr "Оплата"
+
+msgid "cd_primary"
+msgstr "основной"
+
+msgid "cd_setting"
+msgstr "Экран покупателя (второй монитор)"
+
+msgid "cd_setting_hint"
+msgstr "Монитор с обратной стороны кассы: гость видит блюда, сумму, сколько дал и сдачу. В простое — логотип."
+
+msgid "cd_show_change"
+msgstr "Показывать сдачу"
+
+msgid "cd_show_discount"
+msgstr "Показывать скидку"
+
+msgid "cd_test"
+msgstr "Проверить"
+
+msgid "cd_thanks"
+msgstr "Спасибо! Ждём вас снова!"
+
+msgid "cd_to_pay"
+msgstr "К оплате"
+
+msgid "cd_total"
+msgstr "Итого"
 
 msgid "cloud_bad_url"
 msgstr "Неверный адрес. Например: https://cloud.swedpos.uz"
@@ -811,6 +1048,96 @@ msgstr "По этому адресу и порту база не отвечае�
 msgid "db_wrong_password"
 msgstr "Неверный пароль. На сервере: Настройки → Подключение других компьютеров — введите пароль оттуда."
 
+msgid "debt_col_limit"
+msgstr "Лимит"
+
+msgid "debt_col_owed"
+msgstr "Долг"
+
+msgid "debt_col_phone"
+msgstr "Телефон"
+
+msgid "debt_customer_line"
+msgstr "{0}\\nДолг: {1} · Лимит: {2} · Ещё может взять: {3}"
+
+msgid "debt_find"
+msgstr "Найти"
+
+msgid "debt_history"
+msgstr "История"
+
+msgid "debt_limit"
+msgstr "Лимит (сколько может быть должен; 0 = без долга)"
+
+msgid "debt_limit_saved"
+msgstr "Лимит сохранён."
+
+msgid "debt_list"
+msgstr "Должники"
+
+msgid "debt_may_take"
+msgstr "ещё {0}"
+
+msgid "debt_no_trusted"
+msgstr "Доверенных клиентов нет: владелец добавляет их в Настройки > Доверенные клиенты."
+
+msgid "debt_now"
+msgstr "Сейчас платит наличными (необязательно)"
+
+msgid "debt_over_limit_short"
+msgstr "Больше лимита"
+
+msgid "debt_owed_now"
+msgstr "Запишется в долг"
+
+msgid "debt_owes"
+msgstr "Должен"
+
+msgid "debt_pick"
+msgstr "Выберите клиента"
+
+msgid "debt_pick_hint"
+msgstr "Выберите клиента из списка."
+
+msgid "debt_pick_trusted"
+msgstr "Кому в долг (доверенные клиенты)"
+
+msgid "debt_repaid"
+msgstr "Оплатил"
+
+msgid "debt_repaid_cash_part"
+msgstr "нал."
+
+msgid "debt_repaid_cash_row"
+msgstr "Оплата долга (нал.)"
+
+msgid "debt_repaid_done"
+msgstr "Оплата принята."
+
+msgid "debt_repaid_shift"
+msgstr "Оплаты долгов"
+
+msgid "debt_repay"
+msgstr "Оплата долга: сумма"
+
+msgid "debt_repay_all"
+msgstr "Весь"
+
+msgid "debt_repay_ask"
+msgstr "{0} платит {1} сум? Деньги попадут в открытую смену."
+
+msgid "debt_search"
+msgstr "Поиск по имени или телефону (и чтобы задать лимит)"
+
+msgid "debt_taken"
+msgstr "Заказ в долг"
+
+msgid "debt_title"
+msgstr "Долги"
+
+msgid "debt_total"
+msgstr "Всего долг:"
+
 msgid "delivery_assign"
 msgstr "Назначить курьера"
 
@@ -846,6 +1173,78 @@ msgstr "Готовится"
 
 msgid "delivery_status"
 msgstr "Статус"
+
+msgid "devices_all"
+msgstr "Все (включено / всего)"
+
+msgid "devices_col_ip"
+msgstr "IP-адрес"
+
+msgid "devices_col_mode"
+msgstr "Роль"
+
+msgid "devices_col_name"
+msgstr "Компьютер"
+
+msgid "devices_col_seen"
+msgstr "Последняя связь"
+
+msgid "devices_col_user"
+msgstr "Последний сотрудник"
+
+msgid "devices_col_version"
+msgstr "Версия"
+
+msgid "devices_delete"
+msgstr "Убрать из списка"
+
+msgid "devices_delete_ask"
+msgstr "Убрать {0} из списка? Если его снова включат, он появится сам."
+
+msgid "devices_hint"
+msgstr "Каждый компьютер с SwedPos: включён ли, какая версия, кто работал последним, адрес."
+
+msgid "devices_kitchen"
+msgstr "Экран кухни"
+
+msgid "devices_newest"
+msgstr "Самая новая версия: {0}. Обновите компьютер с отметкой «!»."
+
+msgid "devices_online"
+msgstr "Сейчас работает"
+
+msgid "devices_open"
+msgstr "Открыть"
+
+msgid "devices_refresh"
+msgstr "Обновить"
+
+msgid "devices_rename"
+msgstr "Сохранить имя"
+
+msgid "devices_role_kitchen_print"
+msgstr "кухонная печать"
+
+msgid "devices_role_kitchen_screen"
+msgstr "экран кухни"
+
+msgid "devices_role_order_board"
+msgstr "ТВ табло"
+
+msgid "devices_role_receipt_printer"
+msgstr "принтер чеков"
+
+msgid "devices_server"
+msgstr "Сервер"
+
+msgid "devices_terminal"
+msgstr "Терминал"
+
+msgid "devices_terminals"
+msgstr "Терминалы"
+
+msgid "devices_title"
+msgstr "Компьютеры"
 
 msgid "dish_bulk_add"
 msgstr "Добавить всем"
@@ -1060,11 +1459,59 @@ msgstr "Фискальный признак"
 msgid "fiscal_time"
 msgstr "Время"
 
+msgid "floor_del_done"
+msgstr "Удалено: "
+
+msgid "floor_del_kept"
+msgstr "Остались (есть заказы): "
+
+msgid "floor_del_selected"
+msgstr "Удалить выбранные"
+
+msgid "floor_del_selected_confirm"
+msgstr "Выбранные столы будут удалены. Столы с историей заказов останутся. Продолжить?"
+
+msgid "floor_del_selected_tip"
+msgstr "Выберите несколько столов в списке с Ctrl или Shift"
+
 msgid "floor_form_edit"
 msgstr "Редактирование стола"
 
 msgid "floor_form_new"
 msgstr "Новый стол"
+
+msgid "floor_gen_btn"
+msgstr "Создать много столов"
+
+msgid "floor_gen_create"
+msgstr "Создать"
+
+msgid "floor_gen_exist"
+msgstr "Уже есть в зале, будут пропущены: "
+
+msgid "floor_gen_from"
+msgstr "С номера"
+
+msgid "floor_gen_made"
+msgstr "Создано: "
+
+msgid "floor_gen_prefix"
+msgstr "Приставка к названию (необязательно)"
+
+msgid "floor_gen_prefix_hint"
+msgstr "Пусто: 1, 2, 3... Если написать «V»: V1, V2, V3..."
+
+msgid "floor_gen_skipped"
+msgstr "Пропущено: "
+
+msgid "floor_gen_title"
+msgstr "Быстрое создание столов"
+
+msgid "floor_gen_to"
+msgstr "По номер"
+
+msgid "floor_gen_will_make"
+msgstr "Будет создано: "
 
 msgid "floor_halls"
 msgstr "Залы"
@@ -1087,6 +1534,12 @@ msgstr "Упорядочить"
 msgid "floor_renumber_tables_tip"
 msgstr "Пронумеровать столы зала по названию: 1, 2, 3..."
 
+msgid "guests_ask_skip"
+msgstr "Позже"
+
+msgid "guests_ask_title"
+msgstr "Сколько гостей?"
+
 msgid "hall_busy"
 msgstr "Занят"
 
@@ -1095,6 +1548,12 @@ msgstr "Нет залов или столов. Добавьте их в разд
 
 msgid "hall_free"
 msgstr "Свободен"
+
+msgid "hall_open_orders"
+msgstr "Открытые заказы"
+
+msgid "hall_open_total"
+msgstr "Общая сумма"
 
 msgid "hall_ready"
 msgstr "Блюда готовы"
@@ -1369,11 +1828,59 @@ msgstr "Терминал"
 msgid "mode_terminal_hint"
 msgstr "Касса, официант, кухня. Подключается к серверу по сети."
 
+msgid "move_all"
+msgstr "Все"
+
+msgid "move_dishes"
+msgstr "Какие блюда"
+
+msgid "move_do"
+msgstr "Перенести"
+
+msgid "move_done"
+msgstr "Перенесено."
+
+msgid "move_free"
+msgstr "Свободен"
+
+msgid "move_none"
+msgstr "Ничего"
+
+msgid "move_pick_dishes"
+msgstr "Выберите хотя бы одно блюдо."
+
+msgid "move_pick_table"
+msgstr "Выберите стол справа."
+
+msgid "move_target"
+msgstr "На какой стол"
+
+msgid "move_this_table"
+msgstr "Этот стол"
+
+msgid "move_title"
+msgstr "Перенести на другой стол"
+
+msgid "move_will_add"
+msgstr "{1} порц. добавятся к заказу стола {0}."
+
+msgid "move_will_merge"
+msgstr "Столы объединятся: всё добавится к заказу стола {0}, этот заказ закроется."
+
+msgid "move_will_move"
+msgstr "Весь заказ переедет на стол {0} ({1} порц.)."
+
+msgid "move_will_split"
+msgstr "{1} порц. станут новым заказом на столе {0}."
+
 msgid "mv_adjustment"
 msgstr "Корректировка"
 
 msgid "mv_receipt"
 msgstr "Приход"
+
+msgid "mv_refund"
+msgstr "Возврат (на склад)"
 
 msgid "mv_sale"
 msgstr "Продажа"
@@ -1480,6 +1987,9 @@ msgstr "Убрать комментарий"
 msgid "order_note_text"
 msgstr "Текст комментария"
 
+msgid "order_others"
+msgstr "Это заказ: {0}. Вы можете только смотреть."
+
 msgid "order_pick"
 msgstr "Выберите стол"
 
@@ -1513,6 +2023,57 @@ msgstr "Доставка"
 msgid "order_type_takeaway"
 msgstr "С собой"
 
+msgid "orders_ask_guests"
+msgstr "Спрашивать число гостей при открытии стола"
+
+msgid "orders_back_after_send"
+msgstr "После отправки на кухню возвращаться к столам"
+
+msgid "paid_change_payment"
+msgstr "Изменить тип оплаты"
+
+msgid "paid_changed"
+msgstr "Оплата изменена. Отчёт смены обновлён."
+
+msgid "paid_col_payment"
+msgstr "Оплата"
+
+msgid "paid_col_place"
+msgstr "Место"
+
+msgid "paid_col_staff"
+msgstr "Сотрудник"
+
+msgid "paid_empty"
+msgstr "В этой смене ещё нет оплаченных заказов."
+
+msgid "paid_hint"
+msgstr "Только заказы открытой смены. Чтобы менять оплату и открывать заново, нужно отдельное право (Владелец, Админ); каждое действие отмечается в заказе."
+
+msgid "paid_reopen"
+msgstr "Открыть заново"
+
+msgid "paid_reopen_ask"
+msgstr "Открыть {0} ({1}) заново? Оплата будет удалена, склад вернётся. Выберите причину:"
+
+msgid "paid_reopen_reason_title"
+msgstr "Почему открываете заново?"
+
+msgid "paid_reopen_reasons"
+msgstr "Гость заказал ещё|Оплачено по ошибке|Не тот стол|Другое"
+
+msgid "paid_reopened"
+msgstr "Заказ открыт заново: {0}. Продолжите там и оплатите снова."
+
+msgid "paid_reprint"
+msgstr "Напечатать чек ещё раз"
+
+msgid "paid_table"
+msgstr "Стол"
+
+msgid "paid_title"
+msgstr "Оплаченные заказы"
+
 msgid "pay_card_hint"
 msgstr "Вся сумма картой. Проверьте оплату на терминале и подтвердите."
 
@@ -1521,6 +2082,12 @@ msgstr "Сдача"
 
 msgid "pay_confirm"
 msgstr "Подтвердить оплату"
+
+msgid "pay_debt"
+msgstr "Долг"
+
+msgid "pay_deposit"
+msgstr "Предоплата"
 
 msgid "pay_due"
 msgstr "К оплате"
@@ -1558,8 +2125,101 @@ msgstr "Вся сумма через Click, Payme, Uzum или другой QR/�
 msgid "pay_transfer_short"
 msgstr "Перевод"
 
+msgid "paytype_active"
+msgstr "Активен (виден при оплате)"
+
+msgid "paytype_added"
+msgstr "Добавлено: "
+
+msgid "paytype_col_active"
+msgstr "Актив."
+
+msgid "paytype_col_fiscal"
+msgstr "Фиск."
+
+msgid "paytype_col_kind"
+msgstr "Оплата"
+
+msgid "paytype_edit"
+msgstr "Редактирование типа"
+
+msgid "paytype_empty"
+msgstr "Типов пока нет."
+
+msgid "paytype_fiscal"
+msgstr "Входит в фискальный чек"
+
+msgid "paytype_fiscal_hint"
+msgstr "По умолчанию выключено: владелец включает сам. Когда Soliq (главный переключатель) включён, деньги этого типа идут в фискальный чек; при выключенном Soliq ничего не фискализируется."
+
+msgid "paytype_hidden"
+msgstr "У этого типа есть оплаты, поэтому он не удалён, а скрыт."
+
+msgid "paytype_hint"
+msgstr "Карты и переводы: Humo, Visa, Click, Payme... Кассир выбирает нужный при оплате. Если список пуст, оплата остаётся как сейчас: просто «Наличные», «Карта», «Перевод»."
+
+msgid "paytype_kind"
+msgstr "Вид оплаты"
+
+msgid "paytype_new"
+msgstr "Новый тип"
+
+msgid "paytype_no"
+msgstr "нет"
+
+msgid "paytype_none"
+msgstr "без типа"
+
+msgid "paytype_open"
+msgstr "Настроить"
+
+msgid "paytype_show_hidden"
+msgstr "Показать скрытые"
+
+msgid "paytype_standard"
+msgstr "Добавить стандартный список"
+
+msgid "paytype_standard_tip"
+msgstr "Humo, Uzcard, Visa, Mastercard, Click, Payme, Uzum, Paynet, Карта-карта, Банковский перевод (существующие не добавляются)"
+
+msgid "paytype_title"
+msgstr "Типы оплаты"
+
+msgid "paytype_transfer_note"
+msgstr "Если Click, Payme и т. п. сами выдают чек, оставьте выключенным: иначе одна оплата будет фискализирована дважды."
+
+msgid "paytype_which_card"
+msgstr "Какая карта?"
+
+msgid "paytype_which_cash"
+msgstr "Какая касса?"
+
+msgid "paytype_which_transfer"
+msgstr "Какое приложение или перевод?"
+
+msgid "paytype_yes"
+msgstr "да"
+
 msgid "perm_ApplyDiscounts"
 msgstr "Давать скидки"
+
+msgid "perm_CancelBill"
+msgstr "Отменять напечатанный пречек"
+
+msgid "perm_ChangeWaiter"
+msgstr "Менять официанта"
+
+msgid "perm_EditOthersOrders"
+msgstr "Изменять чужой заказ"
+
+msgid "perm_GiveDebt"
+msgstr "Отпускать в долг (в пределах лимита)"
+
+msgid "perm_ManageBookings"
+msgstr "Брони и предоплаты"
+
+msgid "perm_ManageDebts"
+msgstr "Долги: лимиты и оплаты"
 
 msgid "perm_ManageDelivery"
 msgstr "Доставка"
@@ -1579,11 +2239,26 @@ msgstr "Открывать/закрывать смену"
 msgid "perm_ManageStock"
 msgstr "Склад и рецептуры"
 
+msgid "perm_ManageStopList"
+msgstr "Стоп-лист (закончившиеся блюда)"
+
 msgid "perm_ManageTables"
 msgstr "Залы и столы"
 
 msgid "perm_ManageUsers"
 msgstr "Сотрудники и роли"
+
+msgid "perm_MoveTables"
+msgstr "Пересадка, объединение, разделение столов"
+
+msgid "perm_Refunds"
+msgstr "Возврат денег (оплаченный заказ)"
+
+msgid "perm_RemoveSentDishes"
+msgstr "Удалять отправленные на кухню блюда"
+
+msgid "perm_ReopenOrders"
+msgstr "Менять оплату / открывать оплаченный заказ"
 
 msgid "perm_TakeOrders"
 msgstr "Принимать заказы"
@@ -1604,7 +2279,22 @@ msgid "perm_ViewReports"
 msgstr "Просмотр отчётов"
 
 msgid "perm_VoidOrders"
-msgstr "Отменять отправленные заказы"
+msgstr "Отменять весь заказ, отправленный на кухню"
+
+msgid "perm_group_admin"
+msgstr "Управление"
+
+msgid "perm_group_cash"
+msgstr "Касса и смена"
+
+msgid "perm_group_kitchen"
+msgstr "Кухня"
+
+msgid "perm_group_orders"
+msgstr "Заказ"
+
+msgid "perm_group_other"
+msgstr "Другое"
 
 msgid "phone_address"
 msgstr "Адрес"
@@ -1656,6 +2346,24 @@ msgstr "Отметьте несколько: достаточно нажать �
 
 msgid "picker_title"
 msgstr "Выбор ингредиентов"
+
+msgid "plan_arrange"
+msgstr "Расставить рядами"
+
+msgid "plan_clear"
+msgstr "Удалить схему"
+
+msgid "plan_clear_ask"
+msgstr "Удалить схему этого зала? Экран Зал снова покажет обычный список карточек."
+
+msgid "plan_hint"
+msgstr "Перетащите стол пальцем или мышью на его место в зале. После сохранения экран Зал покажет так же."
+
+msgid "plan_saved"
+msgstr "Схема сохранена."
+
+msgid "plan_title"
+msgstr "Схема зала"
 
 msgid "print_failed"
 msgstr "Не напечатано: "
@@ -1765,6 +2473,12 @@ msgstr "Персонал"
 msgid "rd_bold"
 msgstr "Жирный"
 
+msgid "rd_copies"
+msgstr "Количество копий"
+
+msgid "rd_copies_hint"
+msgstr "Сколько бумаг печатается для заказа этого типа. 0 = не печатать (на экране кухни всё равно видно). Кнопка «Счёт» всегда 1."
+
 msgid "rd_dotted"
 msgstr "Пунктир между блюдами"
 
@@ -1785,6 +2499,9 @@ msgstr "Блюда жирным"
 
 msgid "rd_item_size"
 msgstr "Блюда"
+
+msgid "rd_kitchen_copies"
+msgstr "Кухонный чек"
 
 msgid "rd_logo"
 msgstr "Логотип"
@@ -1821,6 +2538,9 @@ msgstr "Предпросмотр"
 
 msgid "rd_preview_hint"
 msgstr "Пример заказа, бумага {0} мм"
+
+msgid "rd_receipt_copies"
+msgstr "Чек после оплаты"
 
 msgid "rd_reset"
 msgstr "Сбросить"
@@ -1935,6 +2655,63 @@ msgstr "Прибыль"
 
 msgid "recipe_remove"
 msgstr "Убрать"
+
+msgid "refund_already"
+msgstr "возвращено {0}"
+
+msgid "refund_amount"
+msgstr "Сумма возврата"
+
+msgid "refund_ask"
+msgstr "Вернуть {0} сум по заказу № {1}? Это учтётся в открытой смене."
+
+msgid "refund_cash_row"
+msgstr "Возврат наличными"
+
+msgid "refund_do"
+msgstr "Вернуть"
+
+msgid "refund_done"
+msgstr "Возвращено: {0} сум."
+
+msgid "refund_how"
+msgstr "Как вернуть деньги"
+
+msgid "refund_net"
+msgstr "Чистая выручка"
+
+msgid "refund_order_line"
+msgstr "№ {0} · оплачен {1} · итого {2} · уже возвращено {3}"
+
+msgid "refund_order_no"
+msgstr "Номер заказа (№ на чеке)"
+
+msgid "refund_reason"
+msgstr "Причина"
+
+msgid "refund_reasons"
+msgstr "Плохое качество|Не то блюдо|Гость отказался|Оплачено дважды|Другое"
+
+msgid "refund_shift_row"
+msgstr "Возвраты"
+
+msgid "refund_title"
+msgstr "Возврат"
+
+msgid "refund_to_debt"
+msgstr "Уменьшить долг"
+
+msgid "refund_to_stock"
+msgstr "Вернуть блюда на склад"
+
+msgid "refund_to_stock_hint"
+msgstr "Только если не готовилось или не тронуто. Продукты вернутся на склад, откуда их взяла продажа."
+
+msgid "refund_type_number"
+msgstr "Введите номер заказа."
+
+msgid "refund_which"
+msgstr "Какие блюда возвращаются"
 
 msgid "report_7days"
 msgstr "7 дней"
@@ -2101,6 +2878,9 @@ msgstr "Этот компьютер — экран кухни"
 msgid "settings_kitchen_screen_hint"
 msgstr "Программа открывается сразу на большом экране кухни без PIN-кода (для телевизора). Действует со следующего запуска."
 
+msgid "settings_kitchen_sound"
+msgstr "Звук нового блюда (этот компьютер, .wav)"
+
 msgid "settings_phone"
 msgstr "Телефон"
 
@@ -2121,6 +2901,21 @@ msgstr "Быстрые комментарии для кухни (по одном
 
 msgid "settings_restaurant"
 msgstr "Данные ресторана"
+
+msgid "settings_sound_bad"
+msgstr "Этот файл не подошёл (только .wav): "
+
+msgid "settings_sound_clear"
+msgstr "Звук Windows"
+
+msgid "settings_sound_pick"
+msgstr "Выбрать…"
+
+msgid "settings_sound_test"
+msgstr "Прослушать"
+
+msgid "settings_sound_windows"
+msgstr "Звук Windows"
 
 msgid "settings_tax_data_hint"
 msgstr "ИНН и код ИКПУ доставки — обычные настройки. ИКПУ, код упаковки и НДС каждого блюда вводятся в Меню > блюдо > налоговый раздел."
@@ -2209,6 +3004,9 @@ msgstr "кг, литр, шт, коробка... Внутри количеств�
 msgid "setup_warehouses_hint"
 msgstr "Например: Основной, Кухня, Бар. Блюда без своего склада берут с основного."
 
+msgid "shift_avg_check"
+msgstr "Средний чек"
+
 msgid "shift_cash_in"
 msgstr "Внести"
 
@@ -2227,6 +3025,18 @@ msgstr "Закрыта"
 msgid "shift_cogs"
 msgstr "Себестоимость"
 
+msgid "shift_collection"
+msgstr "Инкассация"
+
+msgid "shift_collection_ask"
+msgstr "Провести инкассацию {0} сум из кассы?"
+
+msgid "shift_collection_btn"
+msgstr "Инкассация (в банк / владельцу)"
+
+msgid "shift_collection_tip"
+msgstr "Наличные, изъятые из кассы в банк или владельцу. Это не расход: в отчёте отдельной строкой."
+
 msgid "shift_confirm_close"
 msgstr "Закрыть смену? После этого приём оплаты невозможен."
 
@@ -2244,6 +3054,9 @@ msgstr "Должно быть в кассе"
 
 msgid "shift_go_open"
 msgstr "Перейти в раздел «Смена»?"
+
+msgid "shift_guests"
+msgstr "Гостей"
 
 msgid "shift_hint"
 msgstr "Оплата принимается только при открытой смене. При закрытии печатается Z-отчёт."
@@ -2269,8 +3082,14 @@ msgstr "Касса на начало (сум)"
 msgid "shift_orders"
 msgstr "Количество заказов"
 
+msgid "shift_portions"
+msgstr "порц."
+
 msgid "shift_print"
 msgstr "Напечатать отчёт"
+
+msgid "shift_print_items"
+msgstr "Печатать список проданных блюд в X/Z-отчёте"
 
 msgid "shift_reason"
 msgstr "Причина"
@@ -2280,6 +3099,9 @@ msgstr "Отчёт"
 
 msgid "shift_sales"
 msgstr "Продажи"
+
+msgid "shift_sold_items"
+msgstr "Проданные блюда"
 
 msgid "shift_subtotal"
 msgstr "Сумма без скидок"
@@ -2443,6 +3265,144 @@ msgstr "Склады"
 msgid "stock_waste_hint"
 msgstr "Испорченное, разбитое или выброшенное количество списывается с этого склада."
 
+msgid "stop_button"
+msgstr "СТОП-ЛИСТ"
+
+msgid "stop_button_count"
+msgstr "СТОП-ЛИСТ · {0}"
+
+msgid "stop_by_part"
+msgstr "Блюдо из состава на СТОП"
+
+msgid "stop_clear_all"
+msgstr "Вернуть всё в продажу"
+
+msgid "stop_clear_all_ask"
+msgstr "Вернуть в продажу все блюда из стоп-листа?"
+
+msgid "stop_clear_on_close"
+msgstr "Очищать стоп-лист при закрытии смены"
+
+msgid "stop_clear_on_close_hint"
+msgstr "Если включено, каждый новый день начинается со всеми блюдами в продаже."
+
+msgid "stop_clear_on_close_locked"
+msgstr "Эту настройку меняет только сотрудник с правом «Настройки»."
+
+msgid "stop_cleared"
+msgstr "Возвращено в продажу: {0}."
+
+msgid "stop_done_back"
+msgstr "{0}: снова в продаже."
+
+msgid "stop_done_stopped"
+msgstr "{0}: СТОП. Больше не добавляется в заказ."
+
+msgid "stop_hint"
+msgstr "Блюдо закончилось: нажмите на него, оно станет СТОП и не добавится в заказ ни на одном компьютере. Нажмите ещё раз, чтобы вернуть в продажу."
+
+msgid "stop_no_dishes"
+msgstr "В меню нет блюд."
+
+msgid "stop_nothing_found"
+msgstr "Ничего не найдено."
+
+msgid "stop_on_sale"
+msgstr "В продаже"
+
+msgid "stop_only_stopped"
+msgstr "Только СТОП ({0})"
+
+msgid "stop_setting_saved"
+msgstr "Сохранено."
+
+msgid "stop_tile_tag"
+msgstr "СТОП"
+
+msgid "stop_title"
+msgstr "Стоп-лист: блюда, которые закончились"
+
+msgid "svc_button"
+msgstr "Услуга"
+
+msgid "svc_empty"
+msgstr "Услуг пока нет. Справа введите название и цену за 1 час и сохраните."
+
+msgid "svc_extend"
+msgstr "Добавить время"
+
+msgid "svc_extend_do"
+msgstr "Добавить"
+
+msgid "svc_hidden"
+msgstr "Эта услуга уже продавалась, поэтому она скрыта, а не удалена."
+
+msgid "svc_hint"
+msgstr "Если выбрано время: берётся цена этого времени (например 1 ч 30 мин = цена 1,5 часа). VIP: часы идут, оплата за использованные минуты."
+
+msgid "svc_hour_price"
+msgstr "1 час"
+
+msgid "svc_hour_price_long"
+msgstr "Цена за 1 час (сум)"
+
+msgid "svc_hour_short"
+msgstr "ч"
+
+msgid "svc_hours"
+msgstr "Часы"
+
+msgid "svc_left"
+msgstr "осталось"
+
+msgid "svc_min_short"
+msgstr "мин"
+
+msgid "svc_minutes"
+msgstr "Минуты"
+
+msgid "svc_mode_time"
+msgstr "Время (часы и минуты)"
+
+msgid "svc_mode_vip"
+msgstr "VIP (открытое время)"
+
+msgid "svc_new"
+msgstr "Новая услуга"
+
+msgid "svc_none_yet"
+msgstr "Услуг нет: Настройки > Услуги."
+
+msgid "svc_open"
+msgstr "Открыть услуги"
+
+msgid "svc_pick"
+msgstr "Какая услуга"
+
+msgid "svc_pick_first"
+msgstr "Сначала выберите услугу."
+
+msgid "svc_remove"
+msgstr "Убрать услугу (если ошибка)"
+
+msgid "svc_remove_ask"
+msgstr "Убрать эту услугу из счёта?"
+
+msgid "svc_settings_hint"
+msgstr "PlayStation, компьютерные игры, караоке, бильярд: цена за 1 час у каждой. Кнопка «Услуга» на экране заказа показывает этот список; в меню их нет."
+
+msgid "svc_start"
+msgstr "Начать"
+
+msgid "svc_time_up"
+msgstr "ВРЕМЯ ВЫШЛО"
+
+msgid "svc_title"
+msgstr "Услуги (для стола)"
+
+msgid "svc_vip_hint"
+msgstr "Время начинается сейчас и идёт до нажатия ⏹. Оплата за каждую использованную минуту ({0} / час)."
+
 msgid "tech_add"
 msgstr "Добавить"
 
@@ -2479,6 +3439,24 @@ msgstr "Технологическая карта"
 msgid "tech_warehouse"
 msgstr "С какого склада списывать"
 
+msgid "timer_pause"
+msgstr "Пауза / продолжить"
+
+msgid "timer_paused_state"
+msgstr "пауза"
+
+msgid "timer_per_hour"
+msgstr "/ час"
+
+msgid "timer_running_state"
+msgstr "идёт"
+
+msgid "timer_stop"
+msgstr "Завершить: сумма идёт в счёт"
+
+msgid "timer_stopped_state"
+msgstr "завершено"
+
 msgid "tk_cooking"
 msgstr "Готовится"
 
@@ -2493,6 +3471,45 @@ msgstr "Заказ откроется, когда добавите первое 
 
 msgid "tk_not_sent"
 msgstr "Не отправлен на кухню"
+
+msgid "trusted_address"
+msgstr "Адрес (необязательно)"
+
+msgid "trusted_empty"
+msgstr "Список пуст. Справа введите имя, телефон и лимит и сохраните."
+
+msgid "trusted_hint"
+msgstr "Лимит останавливает только новый долг. У убранного из списка старый долг остаётся и гасится в Смена > Долги."
+
+msgid "trusted_limit"
+msgstr "Лимит: максимум долга (сум)"
+
+msgid "trusted_name"
+msgstr "Имя (например «Вали ака, соседний магазин»)"
+
+msgid "trusted_new"
+msgstr "Новый доверенный клиент"
+
+msgid "trusted_open"
+msgstr "Открыть список"
+
+msgid "trusted_owed_line"
+msgstr "Сейчас должен: {0} · может ещё взять: {1}"
+
+msgid "trusted_remove"
+msgstr "Убрать из списка"
+
+msgid "trusted_remove_ask"
+msgstr "Убрать {0} из списка? Ему больше нельзя будет дать в долг."
+
+msgid "trusted_remove_owes"
+msgstr "Его долг {0} останется: гасится в Смена > Долги."
+
+msgid "trusted_settings_hint"
+msgstr "Люди, которые могут заплатить позже: имя, телефон, адрес и свой лимит. Вкладка «Долг» в окне оплаты показывает только этот список. Погашение: Смена > Долги."
+
+msgid "trusted_title"
+msgstr "Доверенные клиенты (в долг)"
 
 msgid "unit_base_gram"
 msgstr "Вес (граммы)"
@@ -2593,6 +3610,30 @@ msgstr "Это действие сейчас недоступно."
 msgid "v_barcode_duplicate"
 msgstr "Этот штрих-код уже у другого блюда."
 
+msgid "v_bill_cancel_denied"
+msgstr "Нет права отменять счёт."
+
+msgid "v_booking_closed"
+msgstr "Эта бронь закрыта или отменена."
+
+msgid "v_booking_denied"
+msgstr "Нет права работать с бронями."
+
+msgid "v_booking_deposit_once"
+msgstr "Предоплата берётся только при создании брони."
+
+msgid "v_booking_deposit_short"
+msgstr "Предоплаты брони не хватает."
+
+msgid "v_booking_no_table"
+msgstr "Выберите хотя бы один стол."
+
+msgid "v_booking_not_arrived"
+msgstr "Сначала отметьте в брони «Гости пришли»."
+
+msgid "v_booking_table_taken"
+msgstr "Этот стол уже забронирован на это время (±3 часа)."
+
 msgid "v_cannot_deactivate_self"
 msgstr "Нельзя отключить самого себя."
 
@@ -2601,6 +3642,12 @@ msgstr "Такая категория уже есть"
 
 msgid "v_category_not_empty"
 msgstr "Сначала удалите блюда этой категории."
+
+msgid "v_change_waiter_denied"
+msgstr "Нет права менять официанта."
+
+msgid "v_collection_too_big"
+msgstr "Инкассация не может быть больше, чем наличных в кассе."
 
 msgid "v_combo_duplicate_part"
 msgstr "Одно блюдо не должно повторяться в комбо"
@@ -2614,6 +3661,9 @@ msgstr "Это обычное блюдо, а не комбо"
 msgid "v_combo_part_inactive"
 msgstr "Одно из блюд комбо скрыто в меню. Верните его или измените состав комбо"
 
+msgid "v_combo_part_stopped"
+msgstr "Одно из блюд комбо закончилось (в стоп-листе)."
+
 msgid "v_combo_quantity"
 msgstr "Количество блюда — от 1 до 20"
 
@@ -2623,6 +3673,33 @@ msgstr "В комбо должно быть минимум две порции"
 msgid "v_courier_required"
 msgstr "Сначала назначьте курьера."
 
+msgid "v_debt_customer_required"
+msgstr "Для долга выберите клиента."
+
+msgid "v_debt_denied"
+msgstr "Нет права отпускать в долг."
+
+msgid "v_debt_limit_range"
+msgstr "Лимит должен быть больше 0."
+
+msgid "v_debt_manage_denied"
+msgstr "Нет права работать с долгами."
+
+msgid "v_debt_no_limit"
+msgstr "У этого клиента нет лимита долга."
+
+msgid "v_debt_over_limit"
+msgstr "Не хватает лимита долга клиента."
+
+msgid "v_debt_repay_too_much"
+msgstr "Клиент должен меньше этой суммы."
+
+msgid "v_device_label_long"
+msgstr "Имя не длиннее 40 символов."
+
+msgid "v_device_online"
+msgstr "Этот компьютер сейчас работает: сначала выключите его."
+
 msgid "v_discount_range"
 msgstr "Скидка должна быть от 0 до 100."
 
@@ -2631,6 +3708,9 @@ msgstr "Это блюдо входит в комбо. Сначала убери�
 
 msgid "v_dish_inactive"
 msgstr "Этого блюда нет в меню."
+
+msgid "v_dish_stopped"
+msgstr "Это блюдо закончилось (в стоп-листе). Сначала уберите его из стоп-листа."
 
 msgid "v_guests_invalid"
 msgstr "Неверное количество гостей."
@@ -2683,6 +3763,18 @@ msgstr "Слишком простой код (как 11111111 или 12345678). 
 msgid "v_master_pin_wrong"
 msgstr "Неверный PIN-код."
 
+msgid "v_move_denied"
+msgstr "Нет права пересаживать столы."
+
+msgid "v_move_not_table"
+msgstr "Переносить можно только заказ стола."
+
+msgid "v_move_nothing"
+msgstr "Выберите хотя бы одно блюдо."
+
+msgid "v_move_same_table"
+msgstr "Это тот же стол."
+
 msgid "v_name_required"
 msgstr "Введите название."
 
@@ -2707,11 +3799,29 @@ msgstr "Это не ваш заказ."
 msgid "v_note_too_long"
 msgstr "Комментарий слишком длинный (до 200 символов)."
 
+msgid "v_order_bill_printed"
+msgstr "Счёт напечатан, заказ заблокирован. Чтобы изменить, сначала отмените счёт."
+
 msgid "v_order_closed"
 msgstr "Заказ уже закрыт."
 
 msgid "v_order_empty"
 msgstr "Заказ пуст."
+
+msgid "v_order_fiscalized"
+msgstr "Этот заказ уже отправлен в Солиқ: для изменения нужен чек возврата."
+
+msgid "v_order_not_paid"
+msgstr "Этот заказ не оплачен."
+
+msgid "v_order_not_yours"
+msgstr "Это заказ другого официанта. У вас нет права его менять."
+
+msgid "v_order_refunded"
+msgstr "По этому заказу был возврат: его нельзя менять или открывать заново."
+
+msgid "v_order_shift_closed"
+msgstr "Смена этого заказа закрыта: Z-отчёт уже напечатан, менять нельзя."
 
 msgid "v_orders_still_open"
 msgstr "Есть незакрытые заказы. Сначала оплатите или отмените их."
@@ -2725,11 +3835,26 @@ msgstr "Роль владельца изменить нельзя."
 msgid "v_package_invalid"
 msgstr "Код упаковки должен состоять только из цифр."
 
+msgid "v_payment_kind_invalid"
+msgstr "Вид оплаты: наличные, карта или перевод."
+
 msgid "v_payment_method_invalid"
 msgstr "Неверный способ оплаты."
 
 msgid "v_payment_sum_mismatch"
 msgstr "Сумма оплат не равна сумме счёта."
+
+msgid "v_payment_type_duplicate"
+msgstr "Тип оплаты с таким названием уже есть."
+
+msgid "v_payment_type_invalid"
+msgstr "Этот тип оплаты удалён или скрыт. Закройте окно и откройте снова."
+
+msgid "v_payment_type_kind_used"
+msgstr "У этого типа есть оплаты: вид оплаты менять нельзя. Создайте новый тип."
+
+msgid "v_payment_type_name_long"
+msgstr "Название не длиннее 40 символов."
 
 msgid "v_percent_range"
 msgstr "Процент должен быть от 0 до 100."
@@ -2742,6 +3867,9 @@ msgstr "Не найдены программы PostgreSQL (pg_dump). Прове�
 
 msgid "v_phone_invalid"
 msgstr "Неверный номер телефона."
+
+msgid "v_phone_taken"
+msgstr "Этот телефон уже есть у другого клиента."
 
 msgid "v_photo_source_big"
 msgstr "Файл фото слишком большой (до 25 МБ)."
@@ -2757,6 +3885,15 @@ msgstr "PIN должен состоять из 1-4 цифр."
 
 msgid "v_pin_required"
 msgstr "Введите PIN-код."
+
+msgid "v_plan_outside"
+msgstr "Стол за пределами схемы."
+
+msgid "v_plan_overlap"
+msgstr "На этом месте уже стоит другой стол."
+
+msgid "v_prefix_long"
+msgstr "Приставка не длиннее 20 символов."
 
 msgid "v_price_negative"
 msgstr "Цена не может быть отрицательной."
@@ -2803,6 +3940,24 @@ msgstr "Текст слишком длинный (до 500 символов)."
 msgid "v_receipt_too_many_lines"
 msgstr "В одном приходе не больше 300 строк"
 
+msgid "v_refund_denied"
+msgstr "Нет права делать возврат."
+
+msgid "v_refund_more_than_debt"
+msgstr "Долг по этому заказу меньше."
+
+msgid "v_refund_no_cash"
+msgstr "В кассе нет столько наличных."
+
+msgid "v_refund_no_debt"
+msgstr "Этот заказ не был в долг."
+
+msgid "v_refund_nothing"
+msgstr "Выберите, что возвращать."
+
+msgid "v_reopen_denied"
+msgstr "Нет права (Менять оплату / открывать оплаченный заказ)."
+
 msgid "v_reset_word"
 msgstr "Неверное слово подтверждения: напишите ОЧИСТИТЬ (или TOZALASH)."
 
@@ -2815,6 +3970,15 @@ msgstr "У этой роли есть сотрудники."
 msgid "v_seats_range"
 msgstr "Количество мест от 1 до 50."
 
+msgid "v_service_is_vip"
+msgstr "К VIP-услуге не добавляют время: оно идёт само."
+
+msgid "v_service_not_dish"
+msgstr "Это услуга: добавьте её кнопкой «Услуга»."
+
+msgid "v_service_time_range"
+msgstr "Время должно быть от 5 минут до 24 часов."
+
 msgid "v_shift_already_open"
 msgstr "Смена уже открыта."
 
@@ -2824,11 +3988,32 @@ msgstr "Такой поставщик уже есть"
 msgid "v_system_role_locked"
 msgstr "Встроенную роль нельзя удалить или переименовать."
 
+msgid "v_table_busy"
+msgstr "За этим столом сейчас другой открытый заказ. Сначала закройте его."
+
 msgid "v_table_duplicate"
 msgstr "В этом зале уже есть такой стол."
 
 msgid "v_table_has_orders"
 msgstr "У стола есть история заказов, удалить нельзя."
+
+msgid "v_table_range"
+msgstr "Номера от 0 до 9999, «с» не больше, чем «по»."
+
+msgid "v_table_too_many"
+msgstr "За один раз можно создать не больше 200 столов."
+
+msgid "v_timer_combo"
+msgstr "Услуга по времени не может быть в комбо."
+
+msgid "v_timer_line"
+msgstr "Чтобы добавить время, нажмите + в строке услуги."
+
+msgid "v_timer_running"
+msgstr "VIP-услуга не завершена: сначала нажмите ⏹."
+
+msgid "v_timer_stopped"
+msgstr "Это время уже завершено."
 
 msgid "v_tin_invalid"
 msgstr "ИНН должен состоять из 9 цифр."
@@ -2863,6 +4048,9 @@ msgstr "Эта версия не новее той, что на сервере."
 msgid "v_vat_invalid"
 msgstr "НДС должен быть от 0 до 100."
 
+msgid "v_waiter_invalid"
+msgstr "Этот сотрудник не может принимать заказы."
+
 msgid "v_warehouse_duplicate"
 msgstr "Склад с таким названием уже есть"
 
@@ -2874,6 +4062,15 @@ msgstr "Основной склад нужен всегда: сначала сд
 
 msgid "v_warehouse_required"
 msgstr "Выберите склад (активный)"
+
+msgid "waiter_change"
+msgstr "Сменить официанта"
+
+msgid "waiter_changed"
+msgstr "Заказ передан другому официанту."
+
+msgid "waiter_pick_title"
+msgstr "Кому передать заказ?"
 
 msgid "web_admin"
 msgstr "Управление"
