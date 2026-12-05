@@ -32,6 +32,7 @@ class PaymentMethod(models.IntegerChoices):
     MIXED = 2, "Mixed"
     TRANSFER = 3, "Transfer"
     DEBT = 4, "Debt"  # desktop 1.4.32+: the customer pays later (port of PaymentMethod.Debt)
+    DEPOSIT = 5, "Deposit"  # desktop 1.4.34+: paid from a booking's deposit (port of PaymentMethod.Deposit)
 
 
 class StockMovementType(models.IntegerChoices):

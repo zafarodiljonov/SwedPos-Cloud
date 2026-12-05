@@ -397,6 +397,8 @@ class Analytics:
         kinds = [m.PaymentMethod.CASH, m.PaymentMethod.CARD, m.PaymentMethod.TRANSFER]
         if any(p.method == m.PaymentMethod.DEBT for p in d.payments):
             kinds.append(m.PaymentMethod.DEBT)
+        if any(p.method == m.PaymentMethod.DEPOSIT for p in d.payments):
+            kinds.append(m.PaymentMethod.DEPOSIT)
         for method in kinds:
             rows = [p for p in d.payments if p.method == method]
             amount = sum((p.amount for p in rows), ZERO)
