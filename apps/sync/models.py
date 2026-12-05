@@ -31,6 +31,7 @@ class PaymentMethod(models.IntegerChoices):
     CARD = 1, "Card"
     MIXED = 2, "Mixed"
     TRANSFER = 3, "Transfer"
+    DEBT = 4, "Debt"  # desktop 1.4.32+: the customer pays later (port of PaymentMethod.Debt)
 
 
 class StockMovementType(models.IntegerChoices):

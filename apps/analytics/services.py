@@ -393,7 +393,11 @@ class Analytics:
         d = self.load(f)
         total = sum((p.amount for p in d.payments), ZERO)
         methods = []
-        for method in (m.PaymentMethod.CASH, m.PaymentMethod.CARD, m.PaymentMethod.TRANSFER):
+        # Debt ("pay later") is listed only when some bill was taken on debt, exactly like AnalyticsService.PaymentsAsync.
+        kinds = [m.PaymentMethod.CASH, m.PaymentMethod.CARD, m.PaymentMethod.TRANSFER]
+        if any(p.method == m.PaymentMethod.DEBT for p in d.payments):
+            kinds.append(m.PaymentMethod.DEBT)
+        for method in kinds:
             rows = [p for p in d.payments if p.method == method]
             amount = sum((p.amount for p in rows), ZERO)
             methods.append({"method": method.label, "payments": len(rows), "amount": amount, "percent": pct(amount, total)})
