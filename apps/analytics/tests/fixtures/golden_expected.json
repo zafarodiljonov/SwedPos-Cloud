@@ -43,14 +43,14 @@
           "ChangePercent": 98.9
         },
         "Profit": {
-          "Value": 1695430,
+          "Value": 1725430,
           "Previous": 121137,
-          "ChangePercent": 1299.6
+          "ChangePercent": 1324.4
         },
         "MarginPercent": {
-          "Value": 94.6,
+          "Value": 96.3,
           "Previous": 96.9,
-          "ChangePercent": -2.4
+          "ChangePercent": -0.6
         },
         "Discounts": {
           "Value": 18000,
@@ -136,7 +136,7 @@
           "Start": "2026-11-08",
           "Orders": 4,
           "Revenue": 250500,
-          "Profit": 231186,
+          "Profit": 261186,
           "PreviousRevenue": 0
         }
       ],
@@ -652,7 +652,7 @@
           "Cash": 150000,
           "Card": 70500,
           "Transfer": 30000,
-          "Profit": 231186,
+          "Profit": 261186,
           "Refunds": 0
         }
       ],
@@ -667,7 +667,7 @@
           "Cash": 1160000,
           "Card": 282000,
           "Transfer": 285000,
-          "Profit": 1695430,
+          "Profit": 1725430,
           "Refunds": 65000
         }
       ]
@@ -5006,12 +5006,12 @@
           "ChangePercent": null
         },
         "Profit": {
-          "Value": 1816567,
+          "Value": 1846567,
           "Previous": 0,
           "ChangePercent": null
         },
         "MarginPercent": {
-          "Value": 94.8,
+          "Value": 96.3,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -5092,7 +5092,7 @@
           "Start": "2026-11-02",
           "Orders": 27,
           "Revenue": 1857000,
-          "Profit": 1695430,
+          "Profit": 1725430,
           "PreviousRevenue": 0
         },
         {
@@ -6092,7 +6092,7 @@
           "Cash": 150000,
           "Card": 70500,
           "Transfer": 30000,
-          "Profit": 231186,
+          "Profit": 261186,
           "Refunds": 0
         },
         {
@@ -6809,7 +6809,7 @@
           "Cash": 1160000,
           "Card": 282000,
           "Transfer": 285000,
-          "Profit": 1695430,
+          "Profit": 1725430,
           "Refunds": 65000
         },
         {
@@ -8695,12 +8695,12 @@
           "ChangePercent": null
         },
         "Profit": {
-          "Value": 1816567,
+          "Value": 1846567,
           "Previous": 0,
           "ChangePercent": null
         },
         "MarginPercent": {
-          "Value": 94.8,
+          "Value": 96.3,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -8816,7 +8816,7 @@
           "Start": "2026-11-01",
           "Orders": 27,
           "Revenue": 1857000,
-          "Profit": 1695430,
+          "Profit": 1725430,
           "PreviousRevenue": 0
         },
         {
@@ -13316,7 +13316,7 @@
           "Cash": 150000,
           "Card": 70500,
           "Transfer": 30000,
-          "Profit": 231186,
+          "Profit": 261186,
           "Refunds": 0
         },
         {
@@ -14150,7 +14150,7 @@
           "Cash": 1160000,
           "Card": 282000,
           "Transfer": 285000,
-          "Profit": 1695430,
+          "Profit": 1725430,
           "Refunds": 65000
         },
         {

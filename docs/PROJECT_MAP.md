@@ -27,7 +27,7 @@ The owner website for SwedPos restaurants (Python Django + PostgreSQL). Read-onl
 | Database backup: schedule, Back up now, download | `apps/backups/` (`models.py` settings row, `service.py` pg_dump/prune/is_due, `admin.py`, `management/commands/backup_db.py`), `templates/admin/backups/` |
 | Receiving data from the desktop | `apps/sync/views.py` > `receiver.py` > `models.py` |
 | Purchases, value by warehouse, purchases by supplier/item, dishes without tech card (stock page) | `apps/analytics/services.py` (`purchases`), `apps/reports/builder.py` (`stock`), `apps/sync/models.py` (`Warehouse`, `Supplier`, `StockBalance`, `StockReceipt(Line)`), `receiver.py` | 
-| Refunds, net sales, debt repaid, booking deposits, edited paid orders (overview, sales, payments, control) | `apps/analytics/services.py` (`RefundFact`, `profit_of`, `_flows`, `_shift_rows`, `control`), `apps/reports/builder.py` (`flows_table`), `apps/sync/models.py` (`Refund`, `DebtRepayment`, `BookingMoney`), `receiver.py` |
+| Refunds, net sales, debt repaid, booking deposits, edited paid orders (overview, sales, payments, control) | `apps/analytics/services.py` (`RefundFact`, `KeptFact`, `profit_of`, `_flows`, `_shift_rows`, `control`), `apps/reports/builder.py` (`flows_table`), `apps/sync/models.py` (`Refund`, `DebtRepayment`, `BookingMoney`), `receiver.py` |
 | Revenue, profit, waiters, payroll, payments, tables, dishes (ABC), customers, control, stock | `apps/analytics/services.py` (methods `overview`, `sales`, `payments`, `waiters`, `payroll`, `tables`, `products`, `customers`, `control`, `stock`) |
 | What each page shows (tiles, charts, tables) | `apps/reports/builder.py` |
 | Drawing charts | `apps/reports/charts.py` (line, bars), `templates/reports/block.html` (heat map, shares) |

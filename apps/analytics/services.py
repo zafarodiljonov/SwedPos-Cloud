@@ -187,9 +187,22 @@ class ReturnedFact:
         return self.at.astimezone(tz()).date()
 
 
-def profit_of(revenue: Decimal, cost: Decimal, refunds, returned) -> Decimal:
-    """Sales - refunds - (cost of what was sold - cost of what came back to stock), like the desktop's ProfitOf."""
-    return revenue - sum((r.amount for r in refunds), ZERO) - (cost - rnd(sum((x.cost for x in returned), ZERO), 0))
+@dataclass
+class KeptFact:
+    """A booking deposit the restaurant kept (the guests did not come...): income without an order."""
+    at: datetime
+    amount: Decimal
+
+    @property
+    def day(self) -> date:
+        return self.at.astimezone(tz()).date()
+
+
+def profit_of(revenue: Decimal, cost: Decimal, refunds, returned, kept) -> Decimal:
+    """Sales - refunds - (cost of what was sold - cost of what came back to stock) + kept booking deposits,
+    like the desktop's ProfitOf and the shift report."""
+    return (revenue - sum((r.amount for r in refunds), ZERO) - (cost - rnd(sum((x.cost for x in returned), ZERO), 0))
+            + sum((k.amount for k in kept), ZERO))
 
 
 @dataclass
@@ -201,6 +214,8 @@ class Data:
     cost: dict[int, Decimal] = field(default_factory=dict)
     refunds: list[RefundFact] = field(default_factory=list)
     returned: list[ReturnedFact] = field(default_factory=list)
+    # Empty while a hall, waiter or type filter is on: a kept deposit belongs to no order.
+    kept: list[KeptFact] = field(default_factory=list)
 
     @property
     def revenue(self) -> Decimal:
@@ -220,7 +235,7 @@ class Data:
 
     @property
     def profit(self) -> Decimal:
-        return profit_of(self.revenue, self.cost_of_goods, self.refunds, self.returned)
+        return profit_of(self.revenue, self.cost_of_goods, self.refunds, self.returned, self.kept)
 
 
 def _minutes(delta: timedelta) -> float:
@@ -285,7 +300,12 @@ class Analytics:
                     for s in m.StockMovement.objects.filter(restaurant=self.r, type=m.StockMovementType.REFUND, order_sid__in=matching,
                                                             created_at__gte=start, created_at__lt=end)
                     .order_by("sid").values("created_at", "quantity", "unit_cost")]
-        return Data(f, facts, lines, payments, dict(cost), refunds, returned)
+        kept = []
+        if f.hall_id is None and f.waiter_id is None and f.type is None:
+            kept = [KeptFact(b["created_at"], b["amount"])
+                    for b in m.BookingMoney.objects.filter(restaurant=self.r, kind=m.BookingMoneyKind.KEPT, created_at__gte=start,
+                                                           created_at__lt=end).order_by("sid").values("created_at", "amount")]
+        return Data(f, facts, lines, payments, dict(cost), refunds, returned, kept)
 
     def user_names(self) -> dict[int, str]:
         return dict(m.Staff.objects.filter(restaurant=self.r).values_list("sid", "full_name"))
@@ -381,6 +401,7 @@ class Analytics:
         current = _group(now.orders, lambda o: bucket(o.day))
         refunds = _group(now.refunds, lambda r: bucket(r.day))
         returned = _group(now.returned, lambda x: bucket(x.day))
+        kept = _group(now.kept, lambda x: bucket(x.day))
         previous = {k: sum((o.total for o in v), ZERO) for k, v in _group(before.orders, lambda o: bucket(o.day)).items()}
         prev_buckets = buckets(before.filter)
         points = []
@@ -389,7 +410,7 @@ class Analytics:
             revenue = sum((o.total for o in orders), ZERO)
             cost = rnd(sum((now.cost.get(o.id, ZERO) for o in orders), ZERO), 0)
             prev = previous.get(prev_buckets[i], ZERO) if i < len(prev_buckets) else ZERO
-            points.append({"start": start, "orders": len(orders), "revenue": revenue, "profit": profit_of(revenue, cost, refunds.get(start, []), returned.get(start, [])),
+            points.append({"start": start, "orders": len(orders), "revenue": revenue, "profit": profit_of(revenue, cost, refunds.get(start, []), returned.get(start, []), kept.get(start, [])),
                            "previous_revenue": prev})
         return points
 
@@ -425,19 +446,22 @@ class Analytics:
         refunds_by_day, returned_by_day = _group(d.refunds, lambda r: r.day), _group(d.returned, lambda x: x.day)
         refunds_by_month = _group(d.refunds, lambda r: month_start(r.day))
         returned_by_month = _group(d.returned, lambda x: month_start(x.day))
+        kept_by_day, kept_by_month = _group(d.kept, lambda x: x.day), _group(d.kept, lambda x: month_start(x.day))
         daily = []
         for i in range(f.days):
             day = f.from_ + timedelta(days=i)
-            daily.append(self._period_row(day, by_day.get(day, []), pays, d.cost, refunds_by_day.get(day, []), returned_by_day.get(day, [])))
+            daily.append(self._period_row(day, by_day.get(day, []), pays, d.cost, refunds_by_day.get(day, []), returned_by_day.get(day, []),
+                                            kept_by_day.get(day, [])))
         by_month = _group(d.orders, lambda o: month_start(o.day))
         monthly, mth = [], month_start(f.from_)
         while mth <= f.to:
-            monthly.append(self._period_row(mth, by_month.get(mth, []), pays, d.cost, refunds_by_month.get(mth, []), returned_by_month.get(mth, [])))
+            monthly.append(self._period_row(mth, by_month.get(mth, []), pays, d.cost, refunds_by_month.get(mth, []), returned_by_month.get(mth, []),
+                                              kept_by_month.get(mth, [])))
             mth = add_months(mth, 1)
         return {"filter": f.as_dict(), "heatmap": heatmap, "hours": hours, "weekdays": weekdays, "daily": daily, "monthly": monthly}
 
     @staticmethod
-    def _period_row(start, orders, pays, costs, refunds, returned):
+    def _period_row(start, orders, pays, costs, refunds, returned, kept):
         ps = [p for o in orders for p in pays.get(o.id, [])]
         revenue = sum((o.total for o in orders), ZERO)
         cost = rnd(sum((costs.get(o.id, ZERO) for o in orders), ZERO), 0)
@@ -448,7 +472,7 @@ class Analytics:
         return {"start": start, "orders": len(orders), "guests": sum((o.guests or 0 for o in orders), 0), "revenue": revenue,
                 "average_check": avg(revenue, len(orders)), "discounts": sum((o.discount for o in orders), ZERO),
                 "cash": by(m.PaymentMethod.CASH), "card": by(m.PaymentMethod.CARD), "transfer": by(m.PaymentMethod.TRANSFER),
-                "profit": profit_of(revenue, cost, refunds, returned), "refunds": sum((r.amount for r in refunds), ZERO)}
+                "profit": profit_of(revenue, cost, refunds, returned, kept), "refunds": sum((r.amount for r in refunds), ZERO)}
 
     # ================= payments =================
 
