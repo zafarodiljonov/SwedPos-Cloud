@@ -88,7 +88,7 @@ def apply_batch(restaurant, data: dict) -> int:
     rows = [dict(sid=o["Id"], table_sid=o.get("TableId"), waiter_sid=o["WaiterId"], status=o["Status"],
                  created_at=_dt(o["CreatedAt"]), paid_at=_dt(o.get("PaidAt")), discount_percent=_d(o.get("DiscountPercent")),
                  payment_method=o.get("PaymentMethod"), shift_sid=o.get("ShiftId"), type=o.get("Type", 0),
-                 customer_sid=o.get("CustomerId"), delivery_fee=_d(o.get("DeliveryFee")), courier_sid=o.get("CourierId"),
+                 customer_sid=o.get("CustomerId"), delivery_fee=_d(o.get("DeliveryFee")), service_percent=_d(o.get("ServicePercent")), courier_sid=o.get("CourierId"),
                  guests=o.get("Guests"), waiter_percent=_d(o.get("WaiterPercent")), waiter_earned=_d(o.get("WaiterEarned")),
                  cancelled_at=_dt(o.get("CancelledAt")), cancelled_by_sid=o.get("CancelledById"), cancel_reason=o.get("CancelReason"),
                  reopen_count=o.get("ReopenCount", 0), payment_edit_count=o.get("PaymentEditCount", 0),

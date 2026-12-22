@@ -235,6 +235,7 @@ class Order(Synced):
     type = models.IntegerField(choices=OrderType.choices, default=OrderType.DINE_IN)
     customer_sid = models.IntegerField(null=True)
     delivery_fee = models.DecimalField(default=0, **MONEY)
+    service_percent = models.DecimalField(default=0, **PCT)
     courier_sid = models.IntegerField(null=True)
     guests = models.IntegerField(null=True)
     waiter_percent = models.DecimalField(default=0, **PCT)

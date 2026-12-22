@@ -11,7 +11,7 @@ from __future__ import annotations
 from collections import defaultdict
 from dataclasses import dataclass, field, replace
 from datetime import date, datetime, time, timedelta
-from decimal import ROUND_HALF_EVEN, Decimal
+from decimal import ROUND_HALF_EVEN, ROUND_HALF_UP, Decimal
 from functools import cached_property
 from zoneinfo import ZoneInfo
 
@@ -120,6 +120,7 @@ class OrderFact:
     delivery_fee: Decimal
     waiter_percent: Decimal
     waiter_earned: Decimal
+    service_percent: Decimal = ZERO
 
     @cached_property
     def food(self) -> Decimal:
@@ -127,7 +128,8 @@ class OrderFact:
 
     @property
     def total(self) -> Decimal:
-        return self.food + self.delivery_fee
+        """Dishes after discount + service charge + delivery fee, like Order.Total."""
+        return self.food + service_of(self.food, self.service_percent) + self.delivery_fee
 
     @property
     def discount(self) -> Decimal:
@@ -196,6 +198,13 @@ class KeptFact:
     @property
     def day(self) -> date:
         return self.at.astimezone(tz()).date()
+
+
+def service_of(food: Decimal, percent: Decimal) -> Decimal:
+    """The service charge: a percent of the dishes after discount, whole sum, halves away from zero (like Order.ServiceOf)."""
+    if percent <= 0:
+        return ZERO
+    return (food * percent / Decimal(100)).quantize(Decimal(1), rounding=ROUND_HALF_UP)
 
 
 def profit_of(revenue: Decimal, cost: Decimal, refunds, returned, kept) -> Decimal:
@@ -273,7 +282,7 @@ class Analytics:
     def load(self, f: Filter) -> Data:
         orders = list(self._paid_in(f).order_by("sid").values(
             "id", "sid", "paid_at", "created_at", "table_sid", "waiter_sid", "type", "customer_sid", "courier_sid", "guests",
-            "discount_percent", "delivery_fee", "waiter_percent", "waiter_earned"))
+            "discount_percent", "delivery_fee", "waiter_percent", "waiter_earned", "service_percent"))
         pk_to_sid = {o["id"]: o["sid"] for o in orders}
         lines = [LineFact(pk_to_sid[l["order_id"]], l["dish_sid"], l["quantity"], l["unit_price"], l["sent_at"], l["ready_at"])
                  for l in m.OrderLine.objects.filter(order_id__in=pk_to_sid.keys()).order_by("order__sid", "sid")
@@ -290,7 +299,7 @@ class Analytics:
             cost[s["order_sid"]] += -s["quantity"] * s["unit_cost"]
         facts = [OrderFact(o["sid"], o["paid_at"], o["created_at"], o["table_sid"], o["waiter_sid"], o["type"], o["customer_sid"],
                            o["courier_sid"], o["guests"], subtotal[o["sid"]], o["discount_percent"], o["delivery_fee"],
-                           o["waiter_percent"], o["waiter_earned"]) for o in orders]
+                           o["waiter_percent"], o["waiter_earned"], o["service_percent"]) for o in orders]
         start, end = f.window()
         matching = list(self._filtered(f).values_list("sid", flat=True))
         refunds = [RefundFact(r.sid, r.order_sid, r.created_at, r.amount, r.method, r.user_sid, r.reason, r.return_to_stock)
@@ -544,11 +553,15 @@ class Analytics:
         for s in m.Shift.objects.filter(restaurant=self.r, opened_at__gte=start, opened_at__lt=end).order_by("opened_at"):
             order_ids = list(m.Order.objects.filter(restaurant=self.r, shift_sid=s.sid, status=m.OrderStatus.PAID).values_list("id", flat=True))
             subtotals, discounts, fees = defaultdict(lambda: ZERO), {}, {}
-            for o in m.Order.objects.filter(id__in=order_ids).values("id", "discount_percent", "delivery_fee"):
-                discounts[o["id"]], fees[o["id"]] = o["discount_percent"], o["delivery_fee"]
+            services = {}
+            for o in m.Order.objects.filter(id__in=order_ids).values("id", "discount_percent", "delivery_fee", "service_percent"):
+                discounts[o["id"]], fees[o["id"]], services[o["id"]] = o["discount_percent"], o["delivery_fee"], o["service_percent"]
             for l in m.OrderLine.objects.filter(order_id__in=order_ids).values("order_id", "quantity", "unit_price"):
                 subtotals[l["order_id"]] += l["unit_price"] * l["quantity"]
-            sales = sum((rnd(subtotals[i] * (1 - discounts[i] / Decimal(100)), 0) + fees[i] for i in order_ids), ZERO)
+            def _sale(i):
+                food = rnd(subtotals[i] * (1 - discounts[i] / Decimal(100)), 0)
+                return food + service_of(food, services[i]) + fees[i]
+            sales = sum((_sale(i) for i in order_ids), ZERO)
             cash = sum((p.amount for p in m.Payment.objects.filter(restaurant=self.r, shift_sid=s.sid, method=m.PaymentMethod.CASH)), ZERO)
             moves = list(m.CashMovement.objects.filter(restaurant=self.r, shift_sid=s.sid).values_list("amount", flat=True))
             cash_in = sum((a for a in moves if a > 0), ZERO)

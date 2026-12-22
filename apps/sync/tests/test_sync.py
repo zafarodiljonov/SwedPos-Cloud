@@ -22,7 +22,7 @@ class SyncApiTests(TestCase):
     def test_a_batch_with_the_right_key_is_stored(self):
         response = self.post(GOLDEN.read_bytes())
         self.assertEqual(response.status_code, 200, response.content)
-        self.assertEqual(response.json()["orders"], 32)
+        self.assertEqual(response.json()["orders"], 33)
         self.restaurant.refresh_from_db()
         self.assertEqual(self.restaurant.last_app_version, "1.3.0")
         self.assertIsNotNone(self.restaurant.last_sync_at)
@@ -102,7 +102,7 @@ class PagesTests(TestCase):
                     response = self.client.get(f"/r/{self.restaurant.pk}/{page}/{week}&month=2026-11-01")
                     self.assertEqual(response.status_code, 200)
             response = self.client.get(f"/r/{self.restaurant.pk}/overview/{week}")
-            self.assertContains(response, "1 857 000")   # the week's revenue, same as the desktop
+            self.assertContains(response, "1 910 750")   # the week's revenue, same as the desktop
         stock = self.client.get(f"/r/{self.restaurant.pk}/stock/{week}")
         for text in ("Distributor", "Cola 0.5", "Bar"):          # purchases by supplier / by item, value by warehouse
             self.assertContains(stock, text)

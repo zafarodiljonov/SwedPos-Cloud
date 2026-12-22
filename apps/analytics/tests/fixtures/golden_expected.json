@@ -18,14 +18,14 @@
       },
       "Kpis": {
         "Revenue": {
-          "Value": 1857000,
+          "Value": 1910750,
           "Previous": 125000,
-          "ChangePercent": 1385.6
+          "ChangePercent": 1428.6
         },
         "Orders": {
-          "Value": 27,
+          "Value": 28,
           "Previous": 3,
-          "ChangePercent": 800
+          "ChangePercent": 833.3
         },
         "Guests": {
           "Value": 59,
@@ -33,9 +33,9 @@
           "ChangePercent": 2850.0
         },
         "AverageCheck": {
-          "Value": 68778,
+          "Value": 68241,
           "Previous": 41667,
-          "ChangePercent": 65.1
+          "ChangePercent": 63.8
         },
         "AveragePerGuest": {
           "Value": 24864,
@@ -43,14 +43,14 @@
           "ChangePercent": 98.9
         },
         "Profit": {
-          "Value": 1725430,
+          "Value": 1779180,
           "Previous": 121137,
-          "ChangePercent": 1324.4
+          "ChangePercent": 1368.7
         },
         "MarginPercent": {
-          "Value": 96.3,
+          "Value": 96.4,
           "Previous": 96.9,
-          "ChangePercent": -0.6
+          "ChangePercent": -0.5
         },
         "Discounts": {
           "Value": 18000,
@@ -73,9 +73,9 @@
           "ChangePercent": null
         },
         "WaiterEarned": {
-          "Value": 104857,
+          "Value": 107357,
           "Previous": 6100,
-          "ChangePercent": 1619.0
+          "ChangePercent": 1660.0
         },
         "Refunds": {
           "Value": 65000,
@@ -83,9 +83,9 @@
           "ChangePercent": null
         },
         "NetRevenue": {
-          "Value": 1792000,
+          "Value": 1845750,
           "Previous": 125000,
-          "ChangePercent": 1333.6
+          "ChangePercent": 1376.6
         }
       },
       "Granularity": "Day",
@@ -106,9 +106,9 @@
         },
         {
           "Start": "2026-11-04",
-          "Orders": 5,
-          "Revenue": 340500,
-          "Profit": 297323,
+          "Orders": 6,
+          "Revenue": 394250,
+          "Profit": 351073,
           "PreviousRevenue": 0
         },
         {
@@ -143,47 +143,47 @@
       "Payments": [
         {
           "Key": "Cash",
-          "Count": 18,
-          "Amount": 1160000,
-          "Percent": 62.5
+          "Count": 19,
+          "Amount": 1213750,
+          "Percent": 63.5
         },
         {
           "Key": "Transfer",
           "Count": 8,
           "Amount": 285000,
-          "Percent": 15.3
+          "Percent": 14.9
         },
         {
           "Key": "Card",
           "Count": 7,
           "Amount": 282000,
-          "Percent": 15.2
+          "Percent": 14.8
         },
         {
           "Key": "Deposit",
           "Count": 1,
           "Amount": 90000,
-          "Percent": 4.8
+          "Percent": 4.7
         },
         {
           "Key": "Debt",
           "Count": 1,
           "Amount": 40000,
-          "Percent": 2.2
+          "Percent": 2.1
         }
       ],
       "OrderTypes": [
         {
           "Key": "DineIn",
-          "Count": 24,
-          "Amount": 1747000,
-          "Percent": 94.1
+          "Count": 25,
+          "Amount": 1800750,
+          "Percent": 94.2
         },
         {
           "Key": "Delivery",
           "Count": 2,
           "Amount": 105000,
-          "Percent": 5.7
+          "Percent": 5.5
         },
         {
           "Key": "Takeaway",
@@ -197,8 +197,8 @@
           "DishId": 1,
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 28,
-          "Revenue": 1260000
+          "Quantity": 29,
+          "Revenue": 1305000
         },
         {
           "DishId": 2,
@@ -211,16 +211,16 @@
           "DishId": 3,
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 15,
-          "Revenue": 73000
+          "Quantity": 16,
+          "Revenue": 78000
         }
       ],
       "TopWaiters": [
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 14,
-          "Revenue": 1072000
+          "Orders": 15,
+          "Revenue": 1125750
         },
         {
           "WaiterId": 2,
@@ -285,8 +285,8 @@
         {
           "Weekday": 2,
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Weekday": 2,
@@ -475,8 +475,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Hour": 16,
@@ -534,9 +534,9 @@
         },
         {
           "Weekday": 2,
-          "Orders": 5,
-          "Revenue": 340500,
-          "AveragePerDay": 340500
+          "Orders": 6,
+          "Revenue": 394250,
+          "AveragePerDay": 394250
         },
         {
           "Weekday": 3,
@@ -592,15 +592,15 @@
         },
         {
           "Start": "2026-11-04",
-          "Orders": 5,
+          "Orders": 6,
           "Guests": 11,
-          "Revenue": 340500,
-          "AverageCheck": 68100,
+          "Revenue": 394250,
+          "AverageCheck": 65708,
           "Discounts": 4500,
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 297323,
+          "Profit": 351073,
           "Refunds": 20000
         },
         {
@@ -659,15 +659,15 @@
       "Monthly": [
         {
           "Start": "2026-11-01",
-          "Orders": 27,
+          "Orders": 28,
           "Guests": 59,
-          "Revenue": 1857000,
-          "AverageCheck": 68778,
+          "Revenue": 1910750,
+          "AverageCheck": 68241,
           "Discounts": 18000,
-          "Cash": 1160000,
+          "Cash": 1213750,
           "Card": 282000,
           "Transfer": 285000,
-          "Profit": 1725430,
+          "Profit": 1779180,
           "Refunds": 65000
         }
       ]
@@ -684,33 +684,33 @@
       "Methods": [
         {
           "Method": "Cash",
-          "Payments": 18,
-          "Amount": 1160000,
-          "Percent": 62.5
+          "Payments": 19,
+          "Amount": 1213750,
+          "Percent": 63.5
         },
         {
           "Method": "Card",
           "Payments": 7,
           "Amount": 282000,
-          "Percent": 15.2
+          "Percent": 14.8
         },
         {
           "Method": "Transfer",
           "Payments": 8,
           "Amount": 285000,
-          "Percent": 15.3
+          "Percent": 14.9
         },
         {
           "Method": "Debt",
           "Payments": 1,
           "Amount": 40000,
-          "Percent": 2.2
+          "Percent": 2.1
         },
         {
           "Method": "Deposit",
           "Payments": 1,
           "Amount": 90000,
-          "Percent": 4.8
+          "Percent": 4.7
         }
       ],
       "SplitBills": 8,
@@ -731,10 +731,10 @@
         },
         {
           "Start": "2026-11-04",
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Total": 340500
+          "Total": 394250
         },
         {
           "Start": "2026-11-05",
@@ -768,10 +768,10 @@
       "Monthly": [
         {
           "Start": "2026-11-01",
-          "Cash": 1160000,
+          "Cash": 1213750,
           "Card": 282000,
           "Transfer": 285000,
-          "Total": 1727000
+          "Total": 1780750
         }
       ],
       "Shifts": [
@@ -780,10 +780,10 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
@@ -814,17 +814,17 @@
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 14,
+          "Orders": 15,
           "Guests": 31,
           "Tables": 2,
-          "Revenue": 1072000,
-          "AverageCheck": 76571,
+          "Revenue": 1125750,
+          "AverageCheck": 75050,
           "Discounts": 18000,
           "Cancelled": 1,
-          "AverageServiceMinutes": 48,
-          "FoodPaid": 1072000,
-          "Earned": 44782,
-          "EffectivePercent": 4.18
+          "AverageServiceMinutes": 47,
+          "FoodPaid": 1122000,
+          "Earned": 47282,
+          "EffectivePercent": 4.21
         },
         {
           "WaiterId": 2,
@@ -849,10 +849,10 @@
           "TableId": 1,
           "Table": "1",
           "Hall": "Main",
-          "Orders": 8,
-          "FoodPaid": 815000,
+          "Orders": 9,
+          "FoodPaid": 865000,
           "Percent": 5.00,
-          "Earned": 40750
+          "Earned": 43250
         },
         {
           "TableId": 2,
@@ -928,13 +928,13 @@
           "HallId": 1,
           "Hall": "Main",
           "Seats": 4,
-          "Orders": 10,
+          "Orders": 11,
           "Guests": 23,
-          "Revenue": 910000,
-          "AverageCheck": 91000,
-          "AverageMinutes": 49,
-          "OrdersPerDay": 1.4,
-          "RevenuePerSeat": 227500
+          "Revenue": 963750,
+          "AverageCheck": 87614,
+          "AverageMinutes": 48,
+          "OrdersPerDay": 1.6,
+          "RevenuePerSeat": 240938
         },
         {
           "TableId": 3,
@@ -970,9 +970,9 @@
           "HallId": 1,
           "Hall": "Main",
           "Tables": 2,
-          "Orders": 16,
-          "Revenue": 1207000,
-          "AverageCheck": 75438
+          "Orders": 17,
+          "Revenue": 1260750,
+          "AverageCheck": 74162
         },
         {
           "HallId": 2,
@@ -1001,14 +1001,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 28,
-          "Revenue": 1260000,
+          "Quantity": 29,
+          "Revenue": 1305000,
           "Cost": 0,
-          "SharePercent": 68.6,
+          "SharePercent": 69.2,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 13,
-          "Profit": 1260000,
+          "AveragePrepMinutes": 12.8,
+          "Profit": 1305000,
           "MarginPercent": 100
         },
         {
@@ -1021,10 +1021,10 @@
           "Quantity": 26,
           "Revenue": 504000,
           "Cost": 100433,
-          "SharePercent": 27.4,
+          "SharePercent": 26.7,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 12.9,
+          "AveragePrepMinutes": 12.8,
           "Profit": 403567,
           "MarginPercent": 80.1
         },
@@ -1035,14 +1035,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 15,
-          "Revenue": 73000,
+          "Quantity": 16,
+          "Revenue": 78000,
           "Cost": 0,
-          "SharePercent": 4.0,
+          "SharePercent": 4.1,
           "ByRevenue": "C",
           "ByProfit": "C",
           "AveragePrepMinutes": 13.3,
-          "Profit": 73000,
+          "Profit": 78000,
           "MarginPercent": 100
         }
       ],
@@ -1051,11 +1051,11 @@
           "CategoryId": 1,
           "NameUz": "Taomlar",
           "NameRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 43,
-          "Revenue": 1333000,
+          "Quantity": 45,
+          "Revenue": 1383000,
           "Cost": 0,
-          "SharePercent": 72.6,
-          "Profit": 1333000
+          "SharePercent": 73.3,
+          "Profit": 1383000
         },
         {
           "CategoryId": 2,
@@ -1064,7 +1064,7 @@
           "Quantity": 26,
           "Revenue": 504000,
           "Cost": 100433,
-          "SharePercent": 27.4,
+          "SharePercent": 26.7,
           "Profit": 403567
         }
       ],
@@ -1084,7 +1084,7 @@
           "Revenue": 0
         }
       ],
-      "AveragePrepMinutes": 13.0
+      "AveragePrepMinutes": 12.9
     },
     "customers": {
       "Filter": {
@@ -1194,17 +1194,17 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
       "Refunds": [
         {
           "RefundId": 2,
-          "OrderId": 29,
+          "OrderId": 30,
           "CreatedAtUtc": "2026-11-05T12:00:00Z",
           "By": "Owner",
           "Reason": "Noto\u0027g\u0027ri taom",
@@ -1214,7 +1214,7 @@
         },
         {
           "RefundId": 1,
-          "OrderId": 28,
+          "OrderId": 29,
           "CreatedAtUtc": "2026-11-04T11:00:00Z",
           "By": "Owner",
           "Reason": "Sifatsiz",
@@ -1225,7 +1225,7 @@
       ],
       "EditedOrders": [
         {
-          "OrderId": 32,
+          "OrderId": 33,
           "PaidAtUtc": "2026-11-07T09:00:00Z",
           "Waiter": "Bekzod",
           "Reopens": 1,
@@ -1239,16 +1239,16 @@
     "stock": {
       "From": "2026-11-02",
       "To": "2026-11-08",
-      "Orders": 27,
-      "Subtotal": 1855000,
+      "Orders": 28,
+      "Subtotal": 1905000,
       "Discounts": 18000,
       "DeliveryFees": 20000,
-      "Sales": 1857000,
-      "Cash": 1160000,
+      "Sales": 1910750,
+      "Cash": 1213750,
       "Card": 282000,
       "Transfer": 285000,
       "CostOfGoods": 100433,
-      "Profit": 1756567,
+      "Profit": 1810317,
       "Daily": [
         {
           "Date": "2026-11-02",
@@ -1262,8 +1262,8 @@
         },
         {
           "Date": "2026-11-04",
-          "Orders": 5,
-          "Sales": 340500
+          "Orders": 6,
+          "Sales": 394250
         },
         {
           "Date": "2026-11-05",
@@ -1290,10 +1290,10 @@
         {
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 28,
-          "Revenue": 1260000,
+          "Quantity": 29,
+          "Revenue": 1305000,
           "Cost": 0,
-          "Profit": 1260000
+          "Profit": 1305000
         },
         {
           "NameUz": "Salat",
@@ -1306,10 +1306,10 @@
         {
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 15,
-          "Revenue": 73000,
+          "Quantity": 16,
+          "Revenue": 78000,
           "Cost": 0,
-          "Profit": 73000
+          "Profit": 78000
         }
       ],
       "Hours": [
@@ -1335,8 +1335,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Sales": 45000
+          "Orders": 2,
+          "Sales": 98750
         },
         {
           "Hour": 16,
@@ -1367,8 +1367,8 @@
       "Staff": [
         {
           "Name": "Aziz",
-          "Orders": 14,
-          "Sales": 1072000
+          "Orders": 15,
+          "Sales": 1125750
         },
         {
           "Name": "Bekzod",
@@ -1379,8 +1379,8 @@
       "Types": [
         {
           "Type": "DineIn",
-          "Orders": 24,
-          "Sales": 1747000
+          "Orders": 25,
+          "Sales": 1800750
         },
         {
           "Type": "Delivery",
@@ -1414,8 +1414,8 @@
           "IsLow": false
         }
       ],
-      "AverageCheck": 68778,
-      "MarginPercent": 94.6,
+      "AverageCheck": 68241,
+      "MarginPercent": 94.7,
       "StockValue": 967571.0700
     },
     "purchases": {
@@ -2099,10 +2099,10 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
@@ -2220,7 +2220,7 @@
           "SharePercent": 66.7,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 13.4,
+          "AveragePrepMinutes": 13.6,
           "Profit": 360000,
           "MarginPercent": 100
         },
@@ -2254,7 +2254,7 @@
           "SharePercent": 7.4,
           "ByRevenue": "B",
           "ByProfit": "B",
-          "AveragePrepMinutes": 13.5,
+          "AveragePrepMinutes": 13.8,
           "Profit": 40000,
           "MarginPercent": 100
         }
@@ -2297,7 +2297,7 @@
           "Revenue": 0
         }
       ],
-      "AveragePrepMinutes": 13.1
+      "AveragePrepMinutes": 13.3
     },
     "customers": {
       "Filter": {
@@ -2335,10 +2335,10 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
@@ -2348,16 +2348,16 @@
     "stock": {
       "From": "2026-11-02",
       "To": "2026-11-08",
-      "Orders": 27,
-      "Subtotal": 1855000,
+      "Orders": 28,
+      "Subtotal": 1905000,
       "Discounts": 18000,
       "DeliveryFees": 20000,
-      "Sales": 1857000,
-      "Cash": 1160000,
+      "Sales": 1910750,
+      "Cash": 1213750,
       "Card": 282000,
       "Transfer": 285000,
       "CostOfGoods": 100433,
-      "Profit": 1756567,
+      "Profit": 1810317,
       "Daily": [
         {
           "Date": "2026-11-02",
@@ -2371,8 +2371,8 @@
         },
         {
           "Date": "2026-11-04",
-          "Orders": 5,
-          "Sales": 340500
+          "Orders": 6,
+          "Sales": 394250
         },
         {
           "Date": "2026-11-05",
@@ -2399,10 +2399,10 @@
         {
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 28,
-          "Revenue": 1260000,
+          "Quantity": 29,
+          "Revenue": 1305000,
           "Cost": 0,
-          "Profit": 1260000
+          "Profit": 1305000
         },
         {
           "NameUz": "Salat",
@@ -2415,10 +2415,10 @@
         {
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 15,
-          "Revenue": 73000,
+          "Quantity": 16,
+          "Revenue": 78000,
           "Cost": 0,
-          "Profit": 73000
+          "Profit": 78000
         }
       ],
       "Hours": [
@@ -2444,8 +2444,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Sales": 45000
+          "Orders": 2,
+          "Sales": 98750
         },
         {
           "Hour": 16,
@@ -2476,8 +2476,8 @@
       "Staff": [
         {
           "Name": "Aziz",
-          "Orders": 14,
-          "Sales": 1072000
+          "Orders": 15,
+          "Sales": 1125750
         },
         {
           "Name": "Bekzod",
@@ -2488,8 +2488,8 @@
       "Types": [
         {
           "Type": "DineIn",
-          "Orders": 24,
-          "Sales": 1747000
+          "Orders": 25,
+          "Sales": 1800750
         },
         {
           "Type": "Delivery",
@@ -2523,8 +2523,8 @@
           "IsLow": false
         }
       ],
-      "AverageCheck": 68778,
-      "MarginPercent": 94.6,
+      "AverageCheck": 68241,
+      "MarginPercent": 94.7,
       "StockValue": 967571.0700
     },
     "purchases": {
@@ -2590,14 +2590,14 @@
       },
       "Kpis": {
         "Revenue": {
-          "Value": 1072000,
+          "Value": 1125750,
           "Previous": 45000,
-          "ChangePercent": 2282.2
+          "ChangePercent": 2401.7
         },
         "Orders": {
-          "Value": 14,
+          "Value": 15,
           "Previous": 1,
-          "ChangePercent": 1300
+          "ChangePercent": 1400
         },
         "Guests": {
           "Value": 31,
@@ -2605,9 +2605,9 @@
           "ChangePercent": null
         },
         "AverageCheck": {
-          "Value": 76571,
+          "Value": 75050,
           "Previous": 45000,
-          "ChangePercent": 70.2
+          "ChangePercent": 66.8
         },
         "AveragePerGuest": {
           "Value": 31516,
@@ -2615,14 +2615,14 @@
           "ChangePercent": null
         },
         "Profit": {
-          "Value": 990195,
+          "Value": 1043945,
           "Previous": 45000,
-          "ChangePercent": 2100.4
+          "ChangePercent": 2219.9
         },
         "MarginPercent": {
-          "Value": 94.1,
+          "Value": 94.4,
           "Previous": 100,
-          "ChangePercent": -5.9
+          "ChangePercent": -5.6
         },
         "Discounts": {
           "Value": 18000,
@@ -2645,9 +2645,9 @@
           "ChangePercent": null
         },
         "WaiterEarned": {
-          "Value": 44782,
+          "Value": 47282,
           "Previous": 2250,
-          "ChangePercent": 1890.3
+          "ChangePercent": 2001.4
         },
         "Refunds": {
           "Value": 20000,
@@ -2655,9 +2655,9 @@
           "ChangePercent": null
         },
         "NetRevenue": {
-          "Value": 1052000,
+          "Value": 1105750,
           "Previous": 45000,
-          "ChangePercent": 2237.8
+          "ChangePercent": 2357.2
         }
       },
       "Granularity": "Day",
@@ -2678,9 +2678,9 @@
         },
         {
           "Start": "2026-11-04",
-          "Orders": 3,
-          "Revenue": 195500,
-          "Profit": 160049,
+          "Orders": 4,
+          "Revenue": 249250,
+          "Profit": 213799,
           "PreviousRevenue": 0
         },
         {
@@ -2715,35 +2715,35 @@
       "Payments": [
         {
           "Key": "Cash",
-          "Count": 9,
-          "Amount": 820000,
-          "Percent": 76.5
+          "Count": 10,
+          "Amount": 873750,
+          "Percent": 77.6
         },
         {
           "Key": "Card",
           "Count": 4,
           "Amount": 162000,
-          "Percent": 15.1
+          "Percent": 14.4
         },
         {
           "Key": "Deposit",
           "Count": 1,
           "Amount": 90000,
-          "Percent": 8.4
+          "Percent": 8.0
         }
       ],
       "OrderTypes": [
         {
           "Key": "DineIn",
-          "Count": 13,
-          "Amount": 1067000,
-          "Percent": 99.5
+          "Count": 14,
+          "Amount": 1120750,
+          "Percent": 99.6
         },
         {
           "Key": "Takeaway",
           "Count": 1,
           "Amount": 5000,
-          "Percent": 0.5
+          "Percent": 0.4
         }
       ],
       "TopDishes": [
@@ -2751,8 +2751,8 @@
           "DishId": 1,
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 16,
-          "Revenue": 720000
+          "Quantity": 17,
+          "Revenue": 765000
         },
         {
           "DishId": 2,
@@ -2765,16 +2765,16 @@
           "DishId": 3,
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 6,
-          "Revenue": 28000
+          "Quantity": 7,
+          "Revenue": 33000
         }
       ],
       "TopWaiters": [
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 14,
-          "Revenue": 1072000
+          "Orders": 15,
+          "Revenue": 1125750
         }
       ]
     },
@@ -2821,8 +2821,8 @@
         {
           "Weekday": 2,
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Weekday": 2,
@@ -2951,8 +2951,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Hour": 16,
@@ -3010,9 +3010,9 @@
         },
         {
           "Weekday": 2,
-          "Orders": 3,
-          "Revenue": 195500,
-          "AveragePerDay": 195500
+          "Orders": 4,
+          "Revenue": 249250,
+          "AveragePerDay": 249250
         },
         {
           "Weekday": 3,
@@ -3068,15 +3068,15 @@
         },
         {
           "Start": "2026-11-04",
-          "Orders": 3,
+          "Orders": 4,
           "Guests": 7,
-          "Revenue": 195500,
-          "AverageCheck": 65167,
+          "Revenue": 249250,
+          "AverageCheck": 62312,
           "Discounts": 4500,
-          "Cash": 155000,
+          "Cash": 208750,
           "Card": 40500,
           "Transfer": 0,
-          "Profit": 160049,
+          "Profit": 213799,
           "Refunds": 20000
         },
         {
@@ -3135,15 +3135,15 @@
       "Monthly": [
         {
           "Start": "2026-11-01",
-          "Orders": 14,
+          "Orders": 15,
           "Guests": 31,
-          "Revenue": 1072000,
-          "AverageCheck": 76571,
+          "Revenue": 1125750,
+          "AverageCheck": 75050,
           "Discounts": 18000,
-          "Cash": 820000,
+          "Cash": 873750,
           "Card": 162000,
           "Transfer": 0,
-          "Profit": 990195,
+          "Profit": 1043945,
           "Refunds": 20000
         }
       ]
@@ -3160,15 +3160,15 @@
       "Methods": [
         {
           "Method": "Cash",
-          "Payments": 9,
-          "Amount": 820000,
-          "Percent": 76.5
+          "Payments": 10,
+          "Amount": 873750,
+          "Percent": 77.6
         },
         {
           "Method": "Card",
           "Payments": 4,
           "Amount": 162000,
-          "Percent": 15.1
+          "Percent": 14.4
         },
         {
           "Method": "Transfer",
@@ -3180,7 +3180,7 @@
           "Method": "Deposit",
           "Payments": 1,
           "Amount": 90000,
-          "Percent": 8.4
+          "Percent": 8.0
         }
       ],
       "SplitBills": 0,
@@ -3201,10 +3201,10 @@
         },
         {
           "Start": "2026-11-04",
-          "Cash": 155000,
+          "Cash": 208750,
           "Card": 40500,
           "Transfer": 0,
-          "Total": 195500
+          "Total": 249250
         },
         {
           "Start": "2026-11-05",
@@ -3238,10 +3238,10 @@
       "Monthly": [
         {
           "Start": "2026-11-01",
-          "Cash": 820000,
+          "Cash": 873750,
           "Card": 162000,
           "Transfer": 0,
-          "Total": 982000
+          "Total": 1035750
         }
       ],
       "Shifts": [
@@ -3250,10 +3250,10 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
@@ -3284,17 +3284,17 @@
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 14,
+          "Orders": 15,
           "Guests": 31,
           "Tables": 2,
-          "Revenue": 1072000,
-          "AverageCheck": 76571,
+          "Revenue": 1125750,
+          "AverageCheck": 75050,
           "Discounts": 18000,
           "Cancelled": 1,
-          "AverageServiceMinutes": 48,
-          "FoodPaid": 1072000,
-          "Earned": 44782,
-          "EffectivePercent": 4.18
+          "AverageServiceMinutes": 47,
+          "FoodPaid": 1122000,
+          "Earned": 47282,
+          "EffectivePercent": 4.21
         }
       ]
     },
@@ -3304,10 +3304,10 @@
           "TableId": 1,
           "Table": "1",
           "Hall": "Main",
-          "Orders": 8,
-          "FoodPaid": 815000,
+          "Orders": 9,
+          "FoodPaid": 865000,
           "Percent": 5.00,
-          "Earned": 40750
+          "Earned": 43250
         },
         {
           "TableId": 2,
@@ -3383,13 +3383,13 @@
           "HallId": 1,
           "Hall": "Main",
           "Seats": 4,
-          "Orders": 8,
+          "Orders": 9,
           "Guests": 23,
-          "Revenue": 815000,
-          "AverageCheck": 101875,
-          "AverageMinutes": 50,
-          "OrdersPerDay": 1.1,
-          "RevenuePerSeat": 203750
+          "Revenue": 868750,
+          "AverageCheck": 96528,
+          "AverageMinutes": 49,
+          "OrdersPerDay": 1.3,
+          "RevenuePerSeat": 217188
         },
         {
           "TableId": 2,
@@ -3425,9 +3425,9 @@
           "HallId": 1,
           "Hall": "Main",
           "Tables": 2,
-          "Orders": 13,
-          "Revenue": 1067000,
-          "AverageCheck": 82077
+          "Orders": 14,
+          "Revenue": 1120750,
+          "AverageCheck": 80054
         },
         {
           "HallId": 2,
@@ -3456,14 +3456,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 16,
-          "Revenue": 720000,
+          "Quantity": 17,
+          "Revenue": 765000,
           "Cost": 0,
-          "SharePercent": 67.2,
+          "SharePercent": 68.2,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 12.8,
-          "Profit": 720000,
+          "AveragePrepMinutes": 12.1,
+          "Profit": 765000,
           "MarginPercent": 100
         },
         {
@@ -3476,10 +3476,10 @@
           "Quantity": 17,
           "Revenue": 324000,
           "Cost": 65668,
-          "SharePercent": 30.2,
+          "SharePercent": 28.9,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 12.8,
+          "AveragePrepMinutes": 13,
           "Profit": 258332,
           "MarginPercent": 79.7
         },
@@ -3490,14 +3490,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 6,
-          "Revenue": 28000,
+          "Quantity": 7,
+          "Revenue": 33000,
           "Cost": 0,
-          "SharePercent": 2.6,
+          "SharePercent": 2.9,
           "ByRevenue": "C",
           "ByProfit": "C",
-          "AveragePrepMinutes": 13.5,
-          "Profit": 28000,
+          "AveragePrepMinutes": 13,
+          "Profit": 33000,
           "MarginPercent": 100
         }
       ],
@@ -3506,11 +3506,11 @@
           "CategoryId": 1,
           "NameUz": "Taomlar",
           "NameRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 22,
-          "Revenue": 748000,
+          "Quantity": 24,
+          "Revenue": 798000,
           "Cost": 0,
-          "SharePercent": 69.8,
-          "Profit": 748000
+          "SharePercent": 71.1,
+          "Profit": 798000
         },
         {
           "CategoryId": 2,
@@ -3519,7 +3519,7 @@
           "Quantity": 17,
           "Revenue": 324000,
           "Cost": 65668,
-          "SharePercent": 30.2,
+          "SharePercent": 28.9,
           "Profit": 258332
         }
       ],
@@ -3539,7 +3539,7 @@
           "Revenue": 0
         }
       ],
-      "AveragePrepMinutes": 13.0
+      "AveragePrepMinutes": 12.7
     },
     "customers": {
       "Filter": {
@@ -3606,17 +3606,17 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
       "Refunds": [
         {
           "RefundId": 1,
-          "OrderId": 28,
+          "OrderId": 29,
           "CreatedAtUtc": "2026-11-04T11:00:00Z",
           "By": "Owner",
           "Reason": "Sifatsiz",
@@ -3630,16 +3630,16 @@
     "stock": {
       "From": "2026-11-02",
       "To": "2026-11-08",
-      "Orders": 27,
-      "Subtotal": 1855000,
+      "Orders": 28,
+      "Subtotal": 1905000,
       "Discounts": 18000,
       "DeliveryFees": 20000,
-      "Sales": 1857000,
-      "Cash": 1160000,
+      "Sales": 1910750,
+      "Cash": 1213750,
       "Card": 282000,
       "Transfer": 285000,
       "CostOfGoods": 100433,
-      "Profit": 1756567,
+      "Profit": 1810317,
       "Daily": [
         {
           "Date": "2026-11-02",
@@ -3653,8 +3653,8 @@
         },
         {
           "Date": "2026-11-04",
-          "Orders": 5,
-          "Sales": 340500
+          "Orders": 6,
+          "Sales": 394250
         },
         {
           "Date": "2026-11-05",
@@ -3681,10 +3681,10 @@
         {
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 28,
-          "Revenue": 1260000,
+          "Quantity": 29,
+          "Revenue": 1305000,
           "Cost": 0,
-          "Profit": 1260000
+          "Profit": 1305000
         },
         {
           "NameUz": "Salat",
@@ -3697,10 +3697,10 @@
         {
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 15,
-          "Revenue": 73000,
+          "Quantity": 16,
+          "Revenue": 78000,
           "Cost": 0,
-          "Profit": 73000
+          "Profit": 78000
         }
       ],
       "Hours": [
@@ -3726,8 +3726,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Sales": 45000
+          "Orders": 2,
+          "Sales": 98750
         },
         {
           "Hour": 16,
@@ -3758,8 +3758,8 @@
       "Staff": [
         {
           "Name": "Aziz",
-          "Orders": 14,
-          "Sales": 1072000
+          "Orders": 15,
+          "Sales": 1125750
         },
         {
           "Name": "Bekzod",
@@ -3770,8 +3770,8 @@
       "Types": [
         {
           "Type": "DineIn",
-          "Orders": 24,
-          "Sales": 1747000
+          "Orders": 25,
+          "Sales": 1800750
         },
         {
           "Type": "Delivery",
@@ -3805,8 +3805,8 @@
           "IsLow": false
         }
       ],
-      "AverageCheck": 68778,
-      "MarginPercent": 94.6,
+      "AverageCheck": 68241,
+      "MarginPercent": 94.7,
       "StockValue": 967571.0700
     },
     "purchases": {
@@ -4435,10 +4435,10 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
@@ -4592,7 +4592,7 @@
           "SharePercent": 52.9,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 13,
+          "AveragePrepMinutes": 15,
           "Profit": 45000,
           "MarginPercent": 100
         },
@@ -4609,7 +4609,7 @@
           "SharePercent": 47.1,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 14.5,
+          "AveragePrepMinutes": 13,
           "Profit": 32274,
           "MarginPercent": 80.7
         }
@@ -4659,7 +4659,7 @@
           "Revenue": 0
         }
       ],
-      "AveragePrepMinutes": 14
+      "AveragePrepMinutes": 13.7
     },
     "customers": {
       "Filter": {
@@ -4726,10 +4726,10 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
@@ -4739,16 +4739,16 @@
     "stock": {
       "From": "2026-11-02",
       "To": "2026-11-08",
-      "Orders": 27,
-      "Subtotal": 1855000,
+      "Orders": 28,
+      "Subtotal": 1905000,
       "Discounts": 18000,
       "DeliveryFees": 20000,
-      "Sales": 1857000,
-      "Cash": 1160000,
+      "Sales": 1910750,
+      "Cash": 1213750,
       "Card": 282000,
       "Transfer": 285000,
       "CostOfGoods": 100433,
-      "Profit": 1756567,
+      "Profit": 1810317,
       "Daily": [
         {
           "Date": "2026-11-02",
@@ -4762,8 +4762,8 @@
         },
         {
           "Date": "2026-11-04",
-          "Orders": 5,
-          "Sales": 340500
+          "Orders": 6,
+          "Sales": 394250
         },
         {
           "Date": "2026-11-05",
@@ -4790,10 +4790,10 @@
         {
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 28,
-          "Revenue": 1260000,
+          "Quantity": 29,
+          "Revenue": 1305000,
           "Cost": 0,
-          "Profit": 1260000
+          "Profit": 1305000
         },
         {
           "NameUz": "Salat",
@@ -4806,10 +4806,10 @@
         {
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 15,
-          "Revenue": 73000,
+          "Quantity": 16,
+          "Revenue": 78000,
           "Cost": 0,
-          "Profit": 73000
+          "Profit": 78000
         }
       ],
       "Hours": [
@@ -4835,8 +4835,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Sales": 45000
+          "Orders": 2,
+          "Sales": 98750
         },
         {
           "Hour": 16,
@@ -4867,8 +4867,8 @@
       "Staff": [
         {
           "Name": "Aziz",
-          "Orders": 14,
-          "Sales": 1072000
+          "Orders": 15,
+          "Sales": 1125750
         },
         {
           "Name": "Bekzod",
@@ -4879,8 +4879,8 @@
       "Types": [
         {
           "Type": "DineIn",
-          "Orders": 24,
-          "Sales": 1747000
+          "Orders": 25,
+          "Sales": 1800750
         },
         {
           "Type": "Delivery",
@@ -4914,8 +4914,8 @@
           "IsLow": false
         }
       ],
-      "AverageCheck": 68778,
-      "MarginPercent": 94.6,
+      "AverageCheck": 68241,
+      "MarginPercent": 94.7,
       "StockValue": 967571.0700
     },
     "purchases": {
@@ -4981,12 +4981,12 @@
       },
       "Kpis": {
         "Revenue": {
-          "Value": 1982000,
+          "Value": 2035750,
           "Previous": 0,
           "ChangePercent": null
         },
         "Orders": {
-          "Value": 30,
+          "Value": 31,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -4996,7 +4996,7 @@
           "ChangePercent": null
         },
         "AverageCheck": {
-          "Value": 66067,
+          "Value": 65669,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -5006,12 +5006,12 @@
           "ChangePercent": null
         },
         "Profit": {
-          "Value": 1846567,
+          "Value": 1900317,
           "Previous": 0,
           "ChangePercent": null
         },
         "MarginPercent": {
-          "Value": 96.3,
+          "Value": 96.4,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -5036,7 +5036,7 @@
           "ChangePercent": null
         },
         "WaiterEarned": {
-          "Value": 110957,
+          "Value": 113457,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -5046,7 +5046,7 @@
           "ChangePercent": null
         },
         "NetRevenue": {
-          "Value": 1917000,
+          "Value": 1970750,
           "Previous": 0,
           "ChangePercent": null
         }
@@ -5090,9 +5090,9 @@
         },
         {
           "Start": "2026-11-02",
-          "Orders": 27,
-          "Revenue": 1857000,
-          "Profit": 1725430,
+          "Orders": 28,
+          "Revenue": 1910750,
+          "Profit": 1779180,
           "PreviousRevenue": 0
         },
         {
@@ -5155,27 +5155,27 @@
       "Payments": [
         {
           "Key": "Cash",
-          "Count": 21,
-          "Amount": 1285000,
-          "Percent": 64.8
+          "Count": 22,
+          "Amount": 1338750,
+          "Percent": 65.8
         },
         {
           "Key": "Transfer",
           "Count": 8,
           "Amount": 285000,
-          "Percent": 14.4
+          "Percent": 14.0
         },
         {
           "Key": "Card",
           "Count": 7,
           "Amount": 282000,
-          "Percent": 14.2
+          "Percent": 13.9
         },
         {
           "Key": "Deposit",
           "Count": 1,
           "Amount": 90000,
-          "Percent": 4.5
+          "Percent": 4.4
         },
         {
           "Key": "Debt",
@@ -5187,21 +5187,21 @@
       "OrderTypes": [
         {
           "Key": "DineIn",
-          "Count": 26,
-          "Amount": 1817000,
-          "Percent": 91.7
+          "Count": 27,
+          "Amount": 1870750,
+          "Percent": 91.9
         },
         {
           "Key": "Delivery",
           "Count": 3,
           "Amount": 160000,
-          "Percent": 8.1
+          "Percent": 7.9
         },
         {
           "Key": "Takeaway",
           "Count": 1,
           "Amount": 5000,
-          "Percent": 0.3
+          "Percent": 0.2
         }
       ],
       "TopDishes": [
@@ -5209,8 +5209,8 @@
           "DishId": 1,
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 30,
-          "Revenue": 1350000
+          "Quantity": 31,
+          "Revenue": 1395000
         },
         {
           "DishId": 2,
@@ -5223,16 +5223,16 @@
           "DishId": 3,
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 16,
-          "Revenue": 78000
+          "Quantity": 17,
+          "Revenue": 83000
         }
       ],
       "TopWaiters": [
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 15,
-          "Revenue": 1117000
+          "Orders": 16,
+          "Revenue": 1170750
         },
         {
           "WaiterId": 2,
@@ -5303,8 +5303,8 @@
         {
           "Weekday": 2,
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Weekday": 2,
@@ -5499,8 +5499,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Hour": 16,
@@ -5558,9 +5558,9 @@
         },
         {
           "Weekday": 2,
-          "Orders": 5,
-          "Revenue": 340500,
-          "AveragePerDay": 26192
+          "Orders": 6,
+          "Revenue": 394250,
+          "AveragePerDay": 30327
         },
         {
           "Weekday": 3,
@@ -6032,15 +6032,15 @@
         },
         {
           "Start": "2026-11-04",
-          "Orders": 5,
+          "Orders": 6,
           "Guests": 11,
-          "Revenue": 340500,
-          "AverageCheck": 68100,
+          "Revenue": 394250,
+          "AverageCheck": 65708,
           "Discounts": 4500,
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 297323,
+          "Profit": 351073,
           "Refunds": 20000
         },
         {
@@ -6801,15 +6801,15 @@
         },
         {
           "Start": "2026-11-01",
-          "Orders": 27,
+          "Orders": 28,
           "Guests": 59,
-          "Revenue": 1857000,
-          "AverageCheck": 68778,
+          "Revenue": 1910750,
+          "AverageCheck": 68241,
           "Discounts": 18000,
-          "Cash": 1160000,
+          "Cash": 1213750,
           "Card": 282000,
           "Transfer": 285000,
-          "Profit": 1725430,
+          "Profit": 1779180,
           "Refunds": 65000
         },
         {
@@ -6839,21 +6839,21 @@
       "Methods": [
         {
           "Method": "Cash",
-          "Payments": 21,
-          "Amount": 1285000,
-          "Percent": 64.8
+          "Payments": 22,
+          "Amount": 1338750,
+          "Percent": 65.8
         },
         {
           "Method": "Card",
           "Payments": 7,
           "Amount": 282000,
-          "Percent": 14.2
+          "Percent": 13.9
         },
         {
           "Method": "Transfer",
           "Payments": 8,
           "Amount": 285000,
-          "Percent": 14.4
+          "Percent": 14.0
         },
         {
           "Method": "Debt",
@@ -6865,7 +6865,7 @@
           "Method": "Deposit",
           "Payments": 1,
           "Amount": 90000,
-          "Percent": 4.5
+          "Percent": 4.4
         }
       ],
       "SplitBills": 8,
@@ -7110,10 +7110,10 @@
         },
         {
           "Start": "2026-11-04",
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Total": 340500
+          "Total": 394250
         },
         {
           "Start": "2026-11-05",
@@ -7525,10 +7525,10 @@
         },
         {
           "Start": "2026-11-01",
-          "Cash": 1160000,
+          "Cash": 1213750,
           "Card": 282000,
           "Transfer": 285000,
-          "Total": 1727000
+          "Total": 1780750
         },
         {
           "Start": "2026-12-01",
@@ -7544,10 +7544,10 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
@@ -7578,17 +7578,17 @@
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 15,
+          "Orders": 16,
           "Guests": 31,
           "Tables": 2,
-          "Revenue": 1117000,
-          "AverageCheck": 74467,
+          "Revenue": 1170750,
+          "AverageCheck": 73172,
           "Discounts": 18000,
           "Cancelled": 1,
           "AverageServiceMinutes": 47,
-          "FoodPaid": 1117000,
-          "Earned": 47032,
-          "EffectivePercent": 4.21
+          "FoodPaid": 1167000,
+          "Earned": 49532,
+          "EffectivePercent": 4.24
         },
         {
           "WaiterId": 2,
@@ -7613,10 +7613,10 @@
           "TableId": 1,
           "Table": "1",
           "Hall": "Main",
-          "Orders": 9,
-          "FoodPaid": 860000,
+          "Orders": 10,
+          "FoodPaid": 910000,
           "Percent": 5.00,
-          "Earned": 43000
+          "Earned": 45500
         },
         {
           "TableId": 2,
@@ -7692,13 +7692,13 @@
           "HallId": 1,
           "Hall": "Main",
           "Seats": 4,
-          "Orders": 11,
+          "Orders": 12,
           "Guests": 23,
-          "Revenue": 955000,
-          "AverageCheck": 86818,
+          "Revenue": 1008750,
+          "AverageCheck": 84062,
           "AverageMinutes": 48,
           "OrdersPerDay": 0.1,
-          "RevenuePerSeat": 238750
+          "RevenuePerSeat": 252188
         },
         {
           "TableId": 3,
@@ -7734,9 +7734,9 @@
           "HallId": 1,
           "Hall": "Main",
           "Tables": 2,
-          "Orders": 17,
-          "Revenue": 1252000,
-          "AverageCheck": 73647
+          "Orders": 18,
+          "Revenue": 1305750,
+          "AverageCheck": 72542
         },
         {
           "HallId": 2,
@@ -7765,14 +7765,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 30,
-          "Revenue": 1350000,
+          "Quantity": 31,
+          "Revenue": 1395000,
           "Cost": 0,
-          "SharePercent": 69.2,
+          "SharePercent": 69.7,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 12.9,
-          "Profit": 1350000,
+          "AveragePrepMinutes": 12.7,
+          "Profit": 1395000,
           "MarginPercent": 100
         },
         {
@@ -7785,7 +7785,7 @@
           "Quantity": 27,
           "Revenue": 524000,
           "Cost": 104296,
-          "SharePercent": 26.8,
+          "SharePercent": 26.2,
           "ByRevenue": "A",
           "ByProfit": "A",
           "AveragePrepMinutes": 12.8,
@@ -7799,14 +7799,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 16,
-          "Revenue": 78000,
+          "Quantity": 17,
+          "Revenue": 83000,
           "Cost": 0,
-          "SharePercent": 4.0,
+          "SharePercent": 4.1,
           "ByRevenue": "C",
           "ByProfit": "C",
-          "AveragePrepMinutes": 13.2,
-          "Profit": 78000,
+          "AveragePrepMinutes": 13.3,
+          "Profit": 83000,
           "MarginPercent": 100
         }
       ],
@@ -7815,11 +7815,11 @@
           "CategoryId": 1,
           "NameUz": "Taomlar",
           "NameRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 46,
-          "Revenue": 1428000,
+          "Quantity": 48,
+          "Revenue": 1478000,
           "Cost": 0,
-          "SharePercent": 73.2,
-          "Profit": 1428000
+          "SharePercent": 73.8,
+          "Profit": 1478000
         },
         {
           "CategoryId": 2,
@@ -7828,7 +7828,7 @@
           "Quantity": 27,
           "Revenue": 524000,
           "Cost": 104296,
-          "SharePercent": 26.8,
+          "SharePercent": 26.2,
           "Profit": 419704
         }
       ],
@@ -7848,7 +7848,7 @@
           "Revenue": 0
         }
       ],
-      "AveragePrepMinutes": 13.0
+      "AveragePrepMinutes": 12.9
     },
     "customers": {
       "Filter": {
@@ -7958,17 +7958,17 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
       "Refunds": [
         {
           "RefundId": 2,
-          "OrderId": 29,
+          "OrderId": 30,
           "CreatedAtUtc": "2026-11-05T12:00:00Z",
           "By": "Owner",
           "Reason": "Noto\u0027g\u0027ri taom",
@@ -7978,7 +7978,7 @@
         },
         {
           "RefundId": 1,
-          "OrderId": 28,
+          "OrderId": 29,
           "CreatedAtUtc": "2026-11-04T11:00:00Z",
           "By": "Owner",
           "Reason": "Sifatsiz",
@@ -7989,7 +7989,7 @@
       ],
       "EditedOrders": [
         {
-          "OrderId": 32,
+          "OrderId": 33,
           "PaidAtUtc": "2026-11-07T09:00:00Z",
           "Waiter": "Bekzod",
           "Reopens": 1,
@@ -8003,16 +8003,16 @@
     "stock": {
       "From": "2026-10-01",
       "To": "2026-12-31",
-      "Orders": 30,
-      "Subtotal": 1970000,
+      "Orders": 31,
+      "Subtotal": 2020000,
       "Discounts": 18000,
       "DeliveryFees": 30000,
-      "Sales": 1982000,
-      "Cash": 1285000,
+      "Sales": 2035750,
+      "Cash": 1338750,
       "Card": 282000,
       "Transfer": 285000,
       "CostOfGoods": 104296,
-      "Profit": 1877704,
+      "Profit": 1931454,
       "Daily": [
         {
           "Date": "2026-10-01",
@@ -8186,8 +8186,8 @@
         },
         {
           "Date": "2026-11-04",
-          "Orders": 5,
-          "Sales": 340500
+          "Orders": 6,
+          "Sales": 394250
         },
         {
           "Date": "2026-11-05",
@@ -8479,10 +8479,10 @@
         {
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 30,
-          "Revenue": 1350000,
+          "Quantity": 31,
+          "Revenue": 1395000,
           "Cost": 0,
-          "Profit": 1350000
+          "Profit": 1395000
         },
         {
           "NameUz": "Salat",
@@ -8495,10 +8495,10 @@
         {
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 16,
-          "Revenue": 78000,
+          "Quantity": 17,
+          "Revenue": 83000,
           "Cost": 0,
-          "Profit": 78000
+          "Profit": 83000
         }
       ],
       "Hours": [
@@ -8524,8 +8524,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Sales": 45000
+          "Orders": 2,
+          "Sales": 98750
         },
         {
           "Hour": 16,
@@ -8556,8 +8556,8 @@
       "Staff": [
         {
           "Name": "Aziz",
-          "Orders": 15,
-          "Sales": 1117000
+          "Orders": 16,
+          "Sales": 1170750
         },
         {
           "Name": "Bekzod",
@@ -8568,8 +8568,8 @@
       "Types": [
         {
           "Type": "DineIn",
-          "Orders": 26,
-          "Sales": 1817000
+          "Orders": 27,
+          "Sales": 1870750
         },
         {
           "Type": "Delivery",
@@ -8603,8 +8603,8 @@
           "IsLow": false
         }
       ],
-      "AverageCheck": 66067,
-      "MarginPercent": 94.7,
+      "AverageCheck": 65669,
+      "MarginPercent": 94.9,
       "StockValue": 967571.0700
     },
     "purchases": {
@@ -8670,12 +8670,12 @@
       },
       "Kpis": {
         "Revenue": {
-          "Value": 1982000,
+          "Value": 2035750,
           "Previous": 0,
           "ChangePercent": null
         },
         "Orders": {
-          "Value": 30,
+          "Value": 31,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -8685,7 +8685,7 @@
           "ChangePercent": null
         },
         "AverageCheck": {
-          "Value": 66067,
+          "Value": 65669,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -8695,12 +8695,12 @@
           "ChangePercent": null
         },
         "Profit": {
-          "Value": 1846567,
+          "Value": 1900317,
           "Previous": 0,
           "ChangePercent": null
         },
         "MarginPercent": {
-          "Value": 96.3,
+          "Value": 96.4,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -8725,7 +8725,7 @@
           "ChangePercent": null
         },
         "WaiterEarned": {
-          "Value": 110957,
+          "Value": 113457,
           "Previous": 0,
           "ChangePercent": null
         },
@@ -8735,7 +8735,7 @@
           "ChangePercent": null
         },
         "NetRevenue": {
-          "Value": 1917000,
+          "Value": 1970750,
           "Previous": 0,
           "ChangePercent": null
         }
@@ -8814,9 +8814,9 @@
         },
         {
           "Start": "2026-11-01",
-          "Orders": 27,
-          "Revenue": 1857000,
-          "Profit": 1725430,
+          "Orders": 28,
+          "Revenue": 1910750,
+          "Profit": 1779180,
           "PreviousRevenue": 0
         },
         {
@@ -8830,27 +8830,27 @@
       "Payments": [
         {
           "Key": "Cash",
-          "Count": 21,
-          "Amount": 1285000,
-          "Percent": 64.8
+          "Count": 22,
+          "Amount": 1338750,
+          "Percent": 65.8
         },
         {
           "Key": "Transfer",
           "Count": 8,
           "Amount": 285000,
-          "Percent": 14.4
+          "Percent": 14.0
         },
         {
           "Key": "Card",
           "Count": 7,
           "Amount": 282000,
-          "Percent": 14.2
+          "Percent": 13.9
         },
         {
           "Key": "Deposit",
           "Count": 1,
           "Amount": 90000,
-          "Percent": 4.5
+          "Percent": 4.4
         },
         {
           "Key": "Debt",
@@ -8862,21 +8862,21 @@
       "OrderTypes": [
         {
           "Key": "DineIn",
-          "Count": 26,
-          "Amount": 1817000,
-          "Percent": 91.7
+          "Count": 27,
+          "Amount": 1870750,
+          "Percent": 91.9
         },
         {
           "Key": "Delivery",
           "Count": 3,
           "Amount": 160000,
-          "Percent": 8.1
+          "Percent": 7.9
         },
         {
           "Key": "Takeaway",
           "Count": 1,
           "Amount": 5000,
-          "Percent": 0.3
+          "Percent": 0.2
         }
       ],
       "TopDishes": [
@@ -8884,8 +8884,8 @@
           "DishId": 1,
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 30,
-          "Revenue": 1350000
+          "Quantity": 31,
+          "Revenue": 1395000
         },
         {
           "DishId": 2,
@@ -8898,16 +8898,16 @@
           "DishId": 3,
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 16,
-          "Revenue": 78000
+          "Quantity": 17,
+          "Revenue": 83000
         }
       ],
       "TopWaiters": [
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 15,
-          "Revenue": 1117000
+          "Orders": 16,
+          "Revenue": 1170750
         },
         {
           "WaiterId": 2,
@@ -8978,8 +8978,8 @@
         {
           "Weekday": 2,
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Weekday": 2,
@@ -9174,8 +9174,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Hour": 16,
@@ -9233,9 +9233,9 @@
         },
         {
           "Weekday": 2,
-          "Orders": 5,
-          "Revenue": 340500,
-          "AveragePerDay": 6548
+          "Orders": 6,
+          "Revenue": 394250,
+          "AveragePerDay": 7582
         },
         {
           "Weekday": 3,
@@ -13256,15 +13256,15 @@
         },
         {
           "Start": "2026-11-04",
-          "Orders": 5,
+          "Orders": 6,
           "Guests": 11,
-          "Revenue": 340500,
-          "AverageCheck": 68100,
+          "Revenue": 394250,
+          "AverageCheck": 65708,
           "Discounts": 4500,
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 297323,
+          "Profit": 351073,
           "Refunds": 20000
         },
         {
@@ -14142,15 +14142,15 @@
         },
         {
           "Start": "2026-11-01",
-          "Orders": 27,
+          "Orders": 28,
           "Guests": 59,
-          "Revenue": 1857000,
-          "AverageCheck": 68778,
+          "Revenue": 1910750,
+          "AverageCheck": 68241,
           "Discounts": 18000,
-          "Cash": 1160000,
+          "Cash": 1213750,
           "Card": 282000,
           "Transfer": 285000,
-          "Profit": 1725430,
+          "Profit": 1779180,
           "Refunds": 65000
         },
         {
@@ -14180,21 +14180,21 @@
       "Methods": [
         {
           "Method": "Cash",
-          "Payments": 21,
-          "Amount": 1285000,
-          "Percent": 64.8
+          "Payments": 22,
+          "Amount": 1338750,
+          "Percent": 65.8
         },
         {
           "Method": "Card",
           "Payments": 7,
           "Amount": 282000,
-          "Percent": 14.2
+          "Percent": 13.9
         },
         {
           "Method": "Transfer",
           "Payments": 8,
           "Amount": 285000,
-          "Percent": 14.4
+          "Percent": 14.0
         },
         {
           "Method": "Debt",
@@ -14206,7 +14206,7 @@
           "Method": "Deposit",
           "Payments": 1,
           "Amount": 90000,
-          "Percent": 4.5
+          "Percent": 4.4
         }
       ],
       "SplitBills": 8,
@@ -16362,10 +16362,10 @@
         },
         {
           "Start": "2026-11-04",
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Total": 340500
+          "Total": 394250
         },
         {
           "Start": "2026-11-05",
@@ -16840,10 +16840,10 @@
         },
         {
           "Start": "2026-11-01",
-          "Cash": 1160000,
+          "Cash": 1213750,
           "Card": 282000,
           "Transfer": 285000,
-          "Total": 1727000
+          "Total": 1780750
         },
         {
           "Start": "2026-12-01",
@@ -16859,10 +16859,10 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
@@ -16893,17 +16893,17 @@
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 15,
+          "Orders": 16,
           "Guests": 31,
           "Tables": 2,
-          "Revenue": 1117000,
-          "AverageCheck": 74467,
+          "Revenue": 1170750,
+          "AverageCheck": 73172,
           "Discounts": 18000,
           "Cancelled": 1,
           "AverageServiceMinutes": 47,
-          "FoodPaid": 1117000,
-          "Earned": 47032,
-          "EffectivePercent": 4.21
+          "FoodPaid": 1167000,
+          "Earned": 49532,
+          "EffectivePercent": 4.24
         },
         {
           "WaiterId": 2,
@@ -16928,10 +16928,10 @@
           "TableId": 1,
           "Table": "1",
           "Hall": "Main",
-          "Orders": 9,
-          "FoodPaid": 860000,
+          "Orders": 10,
+          "FoodPaid": 910000,
           "Percent": 5.00,
-          "Earned": 43000
+          "Earned": 45500
         },
         {
           "TableId": 2,
@@ -17007,13 +17007,13 @@
           "HallId": 1,
           "Hall": "Main",
           "Seats": 4,
-          "Orders": 11,
+          "Orders": 12,
           "Guests": 23,
-          "Revenue": 955000,
-          "AverageCheck": 86818,
+          "Revenue": 1008750,
+          "AverageCheck": 84062,
           "AverageMinutes": 48,
           "OrdersPerDay": 0.0,
-          "RevenuePerSeat": 238750
+          "RevenuePerSeat": 252188
         },
         {
           "TableId": 3,
@@ -17049,9 +17049,9 @@
           "HallId": 1,
           "Hall": "Main",
           "Tables": 2,
-          "Orders": 17,
-          "Revenue": 1252000,
-          "AverageCheck": 73647
+          "Orders": 18,
+          "Revenue": 1305750,
+          "AverageCheck": 72542
         },
         {
           "HallId": 2,
@@ -17080,14 +17080,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 30,
-          "Revenue": 1350000,
+          "Quantity": 31,
+          "Revenue": 1395000,
           "Cost": 0,
-          "SharePercent": 69.2,
+          "SharePercent": 69.7,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 12.9,
-          "Profit": 1350000,
+          "AveragePrepMinutes": 12.7,
+          "Profit": 1395000,
           "MarginPercent": 100
         },
         {
@@ -17100,7 +17100,7 @@
           "Quantity": 27,
           "Revenue": 524000,
           "Cost": 104296,
-          "SharePercent": 26.8,
+          "SharePercent": 26.2,
           "ByRevenue": "A",
           "ByProfit": "A",
           "AveragePrepMinutes": 12.8,
@@ -17114,14 +17114,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 16,
-          "Revenue": 78000,
+          "Quantity": 17,
+          "Revenue": 83000,
           "Cost": 0,
-          "SharePercent": 4.0,
+          "SharePercent": 4.1,
           "ByRevenue": "C",
           "ByProfit": "C",
-          "AveragePrepMinutes": 13.2,
-          "Profit": 78000,
+          "AveragePrepMinutes": 13.3,
+          "Profit": 83000,
           "MarginPercent": 100
         }
       ],
@@ -17130,11 +17130,11 @@
           "CategoryId": 1,
           "NameUz": "Taomlar",
           "NameRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 46,
-          "Revenue": 1428000,
+          "Quantity": 48,
+          "Revenue": 1478000,
           "Cost": 0,
-          "SharePercent": 73.2,
-          "Profit": 1428000
+          "SharePercent": 73.8,
+          "Profit": 1478000
         },
         {
           "CategoryId": 2,
@@ -17143,7 +17143,7 @@
           "Quantity": 27,
           "Revenue": 524000,
           "Cost": 104296,
-          "SharePercent": 26.8,
+          "SharePercent": 26.2,
           "Profit": 419704
         }
       ],
@@ -17163,7 +17163,7 @@
           "Revenue": 0
         }
       ],
-      "AveragePrepMinutes": 13.0
+      "AveragePrepMinutes": 12.9
     },
     "customers": {
       "Filter": {
@@ -17273,17 +17273,17 @@
           "OpenedAtUtc": "2026-11-02T04:00:00Z",
           "ClosedAtUtc": "2026-11-08T18:00:00Z",
           "OpenedBy": "Aziz",
-          "Sales": 1982000,
-          "Cash": 1285000,
-          "ExpectedCash": 1465000,
-          "CountedCash": 1458000,
+          "Sales": 2035750,
+          "Cash": 1338750,
+          "ExpectedCash": 1518750,
+          "CountedCash": 1511750,
           "Difference": -7000
         }
       ],
       "Refunds": [
         {
           "RefundId": 2,
-          "OrderId": 29,
+          "OrderId": 30,
           "CreatedAtUtc": "2026-11-05T12:00:00Z",
           "By": "Owner",
           "Reason": "Noto\u0027g\u0027ri taom",
@@ -17293,7 +17293,7 @@
         },
         {
           "RefundId": 1,
-          "OrderId": 28,
+          "OrderId": 29,
           "CreatedAtUtc": "2026-11-04T11:00:00Z",
           "By": "Owner",
           "Reason": "Sifatsiz",
@@ -17304,7 +17304,7 @@
       ],
       "EditedOrders": [
         {
-          "OrderId": 32,
+          "OrderId": 33,
           "PaidAtUtc": "2026-11-07T09:00:00Z",
           "Waiter": "Bekzod",
           "Reopens": 1,
@@ -17318,16 +17318,16 @@
     "stock": {
       "From": "2026-01-01",
       "To": "2026-12-31",
-      "Orders": 30,
-      "Subtotal": 1970000,
+      "Orders": 31,
+      "Subtotal": 2020000,
       "Discounts": 18000,
       "DeliveryFees": 30000,
-      "Sales": 1982000,
-      "Cash": 1285000,
+      "Sales": 2035750,
+      "Cash": 1338750,
       "Card": 282000,
       "Transfer": 285000,
       "CostOfGoods": 104296,
-      "Profit": 1877704,
+      "Profit": 1931454,
       "Daily": [
         {
           "Date": "2026-01-01",
@@ -18866,8 +18866,8 @@
         },
         {
           "Date": "2026-11-04",
-          "Orders": 5,
-          "Sales": 340500
+          "Orders": 6,
+          "Sales": 394250
         },
         {
           "Date": "2026-11-05",
@@ -19159,10 +19159,10 @@
         {
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 30,
-          "Revenue": 1350000,
+          "Quantity": 31,
+          "Revenue": 1395000,
           "Cost": 0,
-          "Profit": 1350000
+          "Profit": 1395000
         },
         {
           "NameUz": "Salat",
@@ -19175,10 +19175,10 @@
         {
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 16,
-          "Revenue": 78000,
+          "Quantity": 17,
+          "Revenue": 83000,
           "Cost": 0,
-          "Profit": 78000
+          "Profit": 83000
         }
       ],
       "Hours": [
@@ -19204,8 +19204,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Sales": 45000
+          "Orders": 2,
+          "Sales": 98750
         },
         {
           "Hour": 16,
@@ -19236,8 +19236,8 @@
       "Staff": [
         {
           "Name": "Aziz",
-          "Orders": 15,
-          "Sales": 1117000
+          "Orders": 16,
+          "Sales": 1170750
         },
         {
           "Name": "Bekzod",
@@ -19248,8 +19248,8 @@
       "Types": [
         {
           "Type": "DineIn",
-          "Orders": 26,
-          "Sales": 1817000
+          "Orders": 27,
+          "Sales": 1870750
         },
         {
           "Type": "Delivery",
@@ -19283,8 +19283,8 @@
           "IsLow": false
         }
       ],
-      "AverageCheck": 66067,
-      "MarginPercent": 94.7,
+      "AverageCheck": 65669,
+      "MarginPercent": 94.9,
       "StockValue": 967571.0700
     },
     "purchases": {
@@ -19350,14 +19350,14 @@
       },
       "Kpis": {
         "Revenue": {
-          "Value": 340500,
+          "Value": 394250,
           "Previous": 185000,
-          "ChangePercent": 84.1
+          "ChangePercent": 113.1
         },
         "Orders": {
-          "Value": 5,
+          "Value": 6,
           "Previous": 3,
-          "ChangePercent": 66.7
+          "ChangePercent": 100
         },
         "Guests": {
           "Value": 11,
@@ -19365,9 +19365,9 @@
           "ChangePercent": 57.1
         },
         "AverageCheck": {
-          "Value": 68100,
+          "Value": 65708,
           "Previous": 61667,
-          "ChangePercent": 10.4
+          "ChangePercent": 6.6
         },
         "AveragePerGuest": {
           "Value": 24136,
@@ -19375,14 +19375,14 @@
           "ChangePercent": -6.1
         },
         "Profit": {
-          "Value": 297323,
+          "Value": 351073,
           "Previous": 177274,
-          "ChangePercent": 67.7
+          "ChangePercent": 98.0
         },
         "MarginPercent": {
-          "Value": 92.8,
+          "Value": 93.8,
           "Previous": 95.8,
-          "ChangePercent": -3.1
+          "ChangePercent": -2.1
         },
         "Discounts": {
           "Value": 4500,
@@ -19405,9 +19405,9 @@
           "ChangePercent": null
         },
         "WaiterEarned": {
-          "Value": 17308,
+          "Value": 19808,
           "Previous": 12750,
-          "ChangePercent": 35.7
+          "ChangePercent": 55.4
         },
         "Refunds": {
           "Value": 20000,
@@ -19415,53 +19415,53 @@
           "ChangePercent": null
         },
         "NetRevenue": {
-          "Value": 320500,
+          "Value": 374250,
           "Previous": 185000,
-          "ChangePercent": 73.2
+          "ChangePercent": 102.3
         }
       },
       "Granularity": "Day",
       "Series": [
         {
           "Start": "2026-11-04",
-          "Orders": 5,
-          "Revenue": 340500,
-          "Profit": 297323,
+          "Orders": 6,
+          "Revenue": 394250,
+          "Profit": 351073,
           "PreviousRevenue": 185000
         }
       ],
       "Payments": [
         {
           "Key": "Cash",
-          "Count": 3,
-          "Amount": 195000,
-          "Percent": 57.3
+          "Count": 4,
+          "Amount": 248750,
+          "Percent": 63.1
         },
         {
           "Key": "Transfer",
           "Count": 2,
           "Amount": 105000,
-          "Percent": 30.8
+          "Percent": 26.6
         },
         {
           "Key": "Card",
           "Count": 1,
           "Amount": 40500,
-          "Percent": 11.9
+          "Percent": 10.3
         }
       ],
       "OrderTypes": [
         {
           "Key": "DineIn",
-          "Count": 4,
-          "Amount": 265500,
-          "Percent": 78.0
+          "Count": 5,
+          "Amount": 319250,
+          "Percent": 81.0
         },
         {
           "Key": "Delivery",
           "Count": 1,
           "Amount": 75000,
-          "Percent": 22.0
+          "Percent": 19.0
         }
       ],
       "TopDishes": [
@@ -19469,8 +19469,8 @@
           "DishId": 1,
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 4,
-          "Revenue": 180000
+          "Quantity": 5,
+          "Revenue": 225000
         },
         {
           "DishId": 2,
@@ -19483,16 +19483,16 @@
           "DishId": 3,
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 3,
-          "Revenue": 14500
+          "Quantity": 4,
+          "Revenue": 19500
         }
       ],
       "TopWaiters": [
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 3,
-          "Revenue": 195500
+          "Orders": 4,
+          "Revenue": 249250
         },
         {
           "WaiterId": 2,
@@ -19521,8 +19521,8 @@
         {
           "Weekday": 2,
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Weekday": 2,
@@ -19615,8 +19615,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Revenue": 45000
+          "Orders": 2,
+          "Revenue": 98750
         },
         {
           "Hour": 16,
@@ -19674,9 +19674,9 @@
         },
         {
           "Weekday": 2,
-          "Orders": 5,
-          "Revenue": 340500,
-          "AveragePerDay": 340500
+          "Orders": 6,
+          "Revenue": 394250,
+          "AveragePerDay": 394250
         },
         {
           "Weekday": 3,
@@ -19706,30 +19706,30 @@
       "Daily": [
         {
           "Start": "2026-11-04",
-          "Orders": 5,
+          "Orders": 6,
           "Guests": 11,
-          "Revenue": 340500,
-          "AverageCheck": 68100,
+          "Revenue": 394250,
+          "AverageCheck": 65708,
           "Discounts": 4500,
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 297323,
+          "Profit": 351073,
           "Refunds": 20000
         }
       ],
       "Monthly": [
         {
           "Start": "2026-11-01",
-          "Orders": 5,
+          "Orders": 6,
           "Guests": 11,
-          "Revenue": 340500,
-          "AverageCheck": 68100,
+          "Revenue": 394250,
+          "AverageCheck": 65708,
           "Discounts": 4500,
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Profit": 297323,
+          "Profit": 351073,
           "Refunds": 20000
         }
       ]
@@ -19746,40 +19746,40 @@
       "Methods": [
         {
           "Method": "Cash",
-          "Payments": 3,
-          "Amount": 195000,
-          "Percent": 57.3
+          "Payments": 4,
+          "Amount": 248750,
+          "Percent": 63.1
         },
         {
           "Method": "Card",
           "Payments": 1,
           "Amount": 40500,
-          "Percent": 11.9
+          "Percent": 10.3
         },
         {
           "Method": "Transfer",
           "Payments": 2,
           "Amount": 105000,
-          "Percent": 30.8
+          "Percent": 26.6
         }
       ],
       "SplitBills": 1,
       "Daily": [
         {
           "Start": "2026-11-04",
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Total": 340500
+          "Total": 394250
         }
       ],
       "Monthly": [
         {
           "Start": "2026-11-01",
-          "Cash": 195000,
+          "Cash": 248750,
           "Card": 40500,
           "Transfer": 105000,
-          "Total": 340500
+          "Total": 394250
         }
       ],
       "Shifts": [],
@@ -19810,17 +19810,17 @@
         {
           "WaiterId": 1,
           "Name": "Aziz",
-          "Orders": 3,
+          "Orders": 4,
           "Guests": 7,
           "Tables": 2,
-          "Revenue": 195500,
-          "AverageCheck": 65167,
+          "Revenue": 249250,
+          "AverageCheck": 62312,
           "Discounts": 4500,
           "Cancelled": 0,
           "AverageServiceMinutes": 39,
-          "FoodPaid": 195500,
-          "Earned": 8358,
-          "EffectivePercent": 4.28
+          "FoodPaid": 245500,
+          "Earned": 10858,
+          "EffectivePercent": 4.42
         },
         {
           "WaiterId": 2,
@@ -19845,10 +19845,10 @@
           "TableId": 1,
           "Table": "1",
           "Hall": "Main",
-          "Orders": 2,
-          "FoodPaid": 155000,
+          "Orders": 3,
+          "FoodPaid": 205000,
           "Percent": 5.00,
-          "Earned": 7750
+          "Earned": 10250
         },
         {
           "TableId": 2,
@@ -19897,13 +19897,13 @@
           "HallId": 1,
           "Hall": "Main",
           "Seats": 4,
-          "Orders": 2,
+          "Orders": 3,
           "Guests": 5,
-          "Revenue": 155000,
-          "AverageCheck": 77500,
+          "Revenue": 208750,
+          "AverageCheck": 69583,
           "AverageMinutes": 41,
-          "OrdersPerDay": 2,
-          "RevenuePerSeat": 38750
+          "OrdersPerDay": 3,
+          "RevenuePerSeat": 52188
         },
         {
           "TableId": 3,
@@ -19939,9 +19939,9 @@
           "HallId": 1,
           "Hall": "Main",
           "Tables": 2,
-          "Orders": 3,
-          "Revenue": 195500,
-          "AverageCheck": 65167
+          "Orders": 4,
+          "Revenue": 249250,
+          "AverageCheck": 62312
         },
         {
           "HallId": 2,
@@ -19970,14 +19970,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 4,
-          "Revenue": 180000,
+          "Quantity": 5,
+          "Revenue": 225000,
           "Cost": 0,
-          "SharePercent": 54.5,
+          "SharePercent": 59.1,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 13,
-          "Profit": 180000,
+          "AveragePrepMinutes": 13.2,
+          "Profit": 225000,
           "MarginPercent": 100
         },
         {
@@ -19990,10 +19990,10 @@
           "Quantity": 7,
           "Revenue": 136000,
           "Cost": 27040,
-          "SharePercent": 41.1,
+          "SharePercent": 35.7,
           "ByRevenue": "A",
           "ByProfit": "A",
-          "AveragePrepMinutes": 12.4,
+          "AveragePrepMinutes": 13.2,
           "Profit": 108960,
           "MarginPercent": 80.1
         },
@@ -20004,14 +20004,14 @@
           "CategoryId": 1,
           "CategoryUz": "Taomlar",
           "CategoryRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 3,
-          "Revenue": 14500,
+          "Quantity": 4,
+          "Revenue": 19500,
           "Cost": 0,
-          "SharePercent": 4.4,
-          "ByRevenue": "C",
-          "ByProfit": "C",
-          "AveragePrepMinutes": 12.7,
-          "Profit": 14500,
+          "SharePercent": 5.1,
+          "ByRevenue": "B",
+          "ByProfit": "B",
+          "AveragePrepMinutes": 13.2,
+          "Profit": 19500,
           "MarginPercent": 100
         }
       ],
@@ -20020,11 +20020,11 @@
           "CategoryId": 1,
           "NameUz": "Taomlar",
           "NameRu": "\u0411\u043B\u044E\u0434\u0430",
-          "Quantity": 7,
-          "Revenue": 194500,
+          "Quantity": 9,
+          "Revenue": 244500,
           "Cost": 0,
-          "SharePercent": 58.9,
-          "Profit": 194500
+          "SharePercent": 64.3,
+          "Profit": 244500
         },
         {
           "CategoryId": 2,
@@ -20033,7 +20033,7 @@
           "Quantity": 7,
           "Revenue": 136000,
           "Cost": 27040,
-          "SharePercent": 41.1,
+          "SharePercent": 35.7,
           "Profit": 108960
         }
       ],
@@ -20053,7 +20053,7 @@
           "Revenue": 0
         }
       ],
-      "AveragePrepMinutes": 12.6
+      "AveragePrepMinutes": 13.2
     },
     "customers": {
       "Filter": {
@@ -20115,7 +20115,7 @@
       "Refunds": [
         {
           "RefundId": 1,
-          "OrderId": 28,
+          "OrderId": 29,
           "CreatedAtUtc": "2026-11-04T11:00:00Z",
           "By": "Owner",
           "Reason": "Sifatsiz",
@@ -20129,31 +20129,31 @@
     "stock": {
       "From": "2026-11-04",
       "To": "2026-11-04",
-      "Orders": 5,
-      "Subtotal": 335000,
+      "Orders": 6,
+      "Subtotal": 385000,
       "Discounts": 4500,
       "DeliveryFees": 10000,
-      "Sales": 340500,
-      "Cash": 195000,
+      "Sales": 394250,
+      "Cash": 248750,
       "Card": 40500,
       "Transfer": 105000,
       "CostOfGoods": 27040,
-      "Profit": 313460,
+      "Profit": 367210,
       "Daily": [
         {
           "Date": "2026-11-04",
-          "Orders": 5,
-          "Sales": 340500
+          "Orders": 6,
+          "Sales": 394250
         }
       ],
       "Dishes": [
         {
           "NameUz": "Osh",
           "NameRu": "\u041F\u043B\u043E\u0432",
-          "Quantity": 4,
-          "Revenue": 180000,
+          "Quantity": 5,
+          "Revenue": 225000,
           "Cost": 0,
-          "Profit": 180000
+          "Profit": 225000
         },
         {
           "NameUz": "Salat",
@@ -20166,10 +20166,10 @@
         {
           "NameUz": "Choy",
           "NameRu": "\u0427\u0430\u0439",
-          "Quantity": 3,
-          "Revenue": 14500,
+          "Quantity": 4,
+          "Revenue": 19500,
           "Cost": 0,
-          "Profit": 14500
+          "Profit": 19500
         }
       ],
       "Hours": [
@@ -20180,8 +20180,8 @@
         },
         {
           "Hour": 15,
-          "Orders": 1,
-          "Sales": 45000
+          "Orders": 2,
+          "Sales": 98750
         },
         {
           "Hour": 19,
@@ -20197,8 +20197,8 @@
       "Staff": [
         {
           "Name": "Aziz",
-          "Orders": 3,
-          "Sales": 195500
+          "Orders": 4,
+          "Sales": 249250
         },
         {
           "Name": "Bekzod",
@@ -20209,8 +20209,8 @@
       "Types": [
         {
           "Type": "DineIn",
-          "Orders": 4,
-          "Sales": 265500
+          "Orders": 5,
+          "Sales": 319250
         },
         {
           "Type": "Delivery",
@@ -20239,8 +20239,8 @@
           "IsLow": false
         }
       ],
-      "AverageCheck": 68100,
-      "MarginPercent": 92.1,
+      "AverageCheck": 65708,
+      "MarginPercent": 93.1,
       "StockValue": 967571.0700
     },
     "purchases": {
@@ -20328,18 +20328,18 @@
       {
         "WaiterId": 1,
         "Name": "Aziz",
-        "Orders": 14,
-        "FoodPaid": 1072000,
-        "Earned": 44782,
+        "Orders": 15,
+        "FoodPaid": 1122000,
+        "Earned": 47282,
         "Tables": [
           {
             "TableId": 1,
             "Table": "1",
             "Hall": "Main",
-            "Orders": 8,
-            "FoodPaid": 815000,
+            "Orders": 9,
+            "FoodPaid": 865000,
             "Percent": 5.00,
-            "Earned": 40750
+            "Earned": 43250
           },
           {
             "TableId": 2,
@@ -20362,7 +20362,7 @@
         ]
       }
     ],
-    "TotalEarned": 104857
+    "TotalEarned": 107357
   },
   "payroll_2026_10": {
     "Year": 2026,
